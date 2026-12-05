@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kerfmark: LaTeX math to SVG</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <header>
+    <h1>Kerfmark</h1>
+    <p>TeX's math layout rules driven by the OpenType MATH table of STIX Two Math, drawn as SVG glyph outlines.</p>
+  </header>
+  <main>
+    <section class="panel" aria-labelledby="editor-h">
+      <h2 id="editor-h">Editor</h2>
+      <label for="tex">LaTeX</label>
+      <textarea id="tex" rows="3" spellcheck="false" autocomplete="off"></textarea>
+      <div class="row">
+        <label class="check"><input type="checkbox" id="display" checked> Display style</label>
+        <label class="check"><input type="checkbox" id="showml"> Show MathML</label>
+        <span id="timing" aria-live="polite"></span>
+      </div>
+      <div id="out" class="out" aria-label="Rendered formula"></div>
+      <ul id="errors" class="errors"></ul>
+      <p id="metrics" class="muted"></p>
+      <pre id="mathml" class="mathml" hidden></pre>
+    </section>
+    <section class="panel" aria-labelledby="insp-h">
+      <h2 id="insp-h">Box inspector</h2>
+      <p class="muted">Hover the formula or a line of the tree to outline that box: <span class="key k-h">hlist</span> <span class="key k-v">vlist</span> <span class="key k-k">kern</span></p>
+      <div id="insp" class="out insp"></div>
+      <p id="crumb" class="crumb" aria-live="polite">&nbsp;</p>
+      <ol id="tree" class="tree"></ol>
+    </section>
+    <section class="panel" aria-labelledby="gal-h">
+      <h2 id="gal-h">Gallery</h2>
+      <div id="gallery" class="gallery"></div>
+    </section>
+  </main>
+  <footer>MIT licensed engine. Glyph outlines from STIX Two Math, SIL Open Font License 1.1.</footer>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

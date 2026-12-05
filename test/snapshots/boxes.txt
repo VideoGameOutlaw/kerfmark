@@ -1,0 +1,3847 @@
+== display: x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+hlist 8.8442x1.7429+0.652 formula
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 6.9997x1.7429+0.652 frac
+    kern 0.12 nulldelimiter
+    vlist 6.7597x1.7429+0.652 fraction
+      @0,0.258 rule 6.7597x0.034+0.034 fraction-rule
+      @0,0.64 hlist 6.7597x1.1029+0.1622 numerator
+      @0,0.64   glyph U+2212#1197@1 0.72x0.293+0
+      @0,0.64   hlist 0.523x0.705+0.012 char
+      @0,0.64     glyph U+1D44F#3327@1 0.518x0.705+0.012
+      @0,0.64     kern 0.005 italic-correction
+      @0,0.64   kern 0.2222 space:ord-bin
+      @0,0.64   glyph U+00B1#1199@1 0.72x0.576+0.031
+      @0,0.64   kern 0.2222 space:bin-ord
+      @0,0.64   hlist 4.3522x1.1029+0.1622 radical
+      @0,0.64     ^0.1029 glyph U+221A#1657@1 0.794x0.922+0.265
+      @0,0.64     vlist 3.5582x1.1029+0.012 radical-body
+      @0,0.64       @0,0 hlist 3.5582x0.7217+0.012 radicand
+      @0,0.64       @0,0   hlist 0.9298x0.7217+0.012 scripts
+      @0,0.64       @0,0     glyph U+1D44F#3327@1 0.518x0.705+0.012
+      @0,0.64       @0,0     kern 0.005 italic-correction
+      @0,0.64       @0,0     ^0.252 hlist 0.3668x0.4697+0 superscript
+      @0,0.64       @0,0     ^0.252   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      @0,0.64       @0,0     kern 0.04 space-after-script
+      @0,0.64       @0,0   kern 0.2222 space:ord-bin
+      @0,0.64       @0,0   glyph U+2212#1197@1 0.72x0.293+0
+      @0,0.64       @0,0   kern 0.2222 space:bin-ord
+      @0,0.64       @0,0   glyph U+0034#1141@1 0.495x0.645+0
+      @0,0.64       @0,0   glyph U+1D44E#3326@1 0.555x0.479+0.012
+      @0,0.64       @0,0   glyph U+1D450#3328@1 0.414x0.479+0.012
+      @0,0.64       @0,0.9569 rule 3.5582x0.068+0 radical-rule
+      @0,0.64       @0,1.1029 kern 0
+      @2.8548,-0.64 hlist 1.05x0.644+0.012 denominator
+      @2.8548,-0.64   glyph U+0032#1139@1 0.495x0.644+0
+      @2.8548,-0.64   glyph U+1D44E#3326@1 0.555x0.479+0.012
+    kern 0.12 nulldelimiter
+
+== display: \int_{-\infty}^{\infty} e^{-x^2}\,dx = \sqrt{\pi}
+hlist 7.7523x1.5293+1.075 formula
+  hlist 1.7983x1.5293+1.075 scripts
+    hlist 1.032x1.431+0.915 axis-centered
+      ^0.002 glyph U+222B#1699@1 1.032x1.429+0.917 big-operator
+    kern -0.54 script-kern
+    vlist 1.2663x1.5293+1.075 scripts
+      @0.54,1.201 hlist 0.7259x0.3283+0 superscript
+      @0.54,1.201   glyph U+221E#6126@0.7 0.7259x0.3283+0
+      @0,-1.075 hlist 1.2663x0.3283+0 subscript
+      @0,-1.075   glyph U+2212#4284@0.7 0.5404x0.2135+0
+      @0,-1.075   glyph U+221E#6126@0.7 0.7259x0.3283+0
+    kern 0.04 space-after-script
+  kern 0.1667 space:op-ord
+  hlist 1.7721x0.9811+0.012 scripts
+    glyph U+1D452#3330@1 0.424x0.479+0.012
+    kern 0 italic-correction
+    ^0.36 hlist 1.3081x0.6211+0.007 superscript
+    ^0.36   glyph U+2212#4284@0.7 0.5404x0.2135+0
+    ^0.36   hlist 0.7677x0.6211+0.007 scripts
+    ^0.36     glyph U+1D465#4450@0.7 0.4445x0.3619+0.007
+    ^0.36     kern 0.007 italic-correction
+    ^0.36     ^0.252 hlist 0.2882x0.3691+0 superscript
+    ^0.36     ^0.252   glyph U+0032#4275@0.55 0.2882x0.3691+0
+    ^0.36     kern 0.028 space-after-script
+    kern 0.04 space-after-script
+  kern 0.1667 space
+  hlist 0.576x0.705+0.012 char
+    glyph U+1D451#3329@1 0.556x0.705+0.012
+    kern 0.02 italic-correction
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-ord
+  hlist 1.428x1.0225+0.2425 radical
+    ^0.0225 glyph U+221A#1657@1 0.794x0.922+0.265
+    vlist 0.634x1.0225+0.009 radical-body
+      @0,0 hlist 0.634x0.473+0.009 radicand
+      @0,0   glyph U+1D70B#4030@1 0.634x0.473+0.009
+      @0,0.8765 rule 0.634x0.068+0 radical-rule
+      @0,1.0225 kern 0
+
+== display: e^{i\pi} + 1 = 0
+hlist 4.6409x0.8633+0.04 formula
+  hlist 1.2109x0.8633+0.012 scripts
+    glyph U+1D452#3330@1 0.424x0.479+0.012
+    kern 0 italic-correction
+    ^0.36 hlist 0.7469x0.5033+0.007 superscript
+    ^0.36   hlist 0.2422x0.5033+0.0063 char
+    ^0.36     glyph U+1D456#4430@0.7 0.2282x0.5033+0.0063
+    ^0.36     kern 0.014 italic-correction
+    ^0.36   glyph U+1D70B#4495@0.7 0.5047x0.3626+0.007
+    kern 0.04 space-after-script
+  kern 0.2222 space:ord-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-ord
+  glyph U+0031#1138@1 0.495x0.639+0
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-ord
+  glyph U+0030#1137@1 0.495x0.642+0.011
+
+== display: \begin{aligned} \nabla \cdot \mathbf{E} &= \frac{\rho}{\varepsilon_0} \\ \nabla \cdot \mathbf{B} &= 0 \\ \nabla \times \mathbf{E} &= -\frac{\partial \mathbf{B}}{\partial t} \\ \nabla \times \mathbf{B} &= \mu_0 \mathbf{J} + \mu_0 \varepsilon_0 \frac{\partial \mathbf{E}}{\partial t} \end{aligned}
+hlist 9.9791x4.312+3.7961 formula
+  hlist 9.9791x4.312+3.7961 aligned
+    hlist 9.9791x4.312+3.7961 array-body
+      ^3.173 vlist 9.9791x1.139+6.9691 array
+      ^3.173   @0,0 hlist 9.9791x1.139+0.8591 row
+      ^3.173   @0,0   kern 0.439 cell-pad
+      ^3.173   @0,0   hlist 2.1454x0.678+0.013 cell
+      ^3.173   @0,0     glyph U+2207#1628@1 0.748x0.678+0.013
+      ^3.173   @0,0     kern 0.2222 space:ord-bin
+      ^3.173   @0,0     glyph U+22C5#1938@1 0.293x0.32+0
+      ^3.173   @0,0     kern 0.2222 space:bin-ord
+      ^3.173   @0,0     glyph U+1D404#3250@1 0.66x0.657+0
+      ^3.173   @0,0   kern 0 cell-pad
+      ^3.173   @0,0   kern 0 column-sep
+      ^3.173   @0,0   kern 0 cell-pad
+      ^3.173   @0,0   hlist 2.3556x1.139+0.8591 cell
+      ^3.173   @0,0     hlist 0x0+0 group
+      ^3.173   @0,0     kern 0.2778 space:ord-rel
+      ^3.173   @0,0     glyph U+003D#1202@1 0.72x0.395+0
+      ^3.173   @0,0     kern 0.2778 space:rel-inner
+      ^3.173   @0,0     hlist 1.08x1.139+0.8591 frac
+      ^3.173   @0,0       kern 0.12 nulldelimiter
+      ^3.173   @0,0       vlist 0.84x1.139+0.8591 fraction
+      ^3.173   @0,0         @0,0.258 rule 0.84x0.034+0.034 fraction-rule
+      ^3.173   @0,0         @0.1465,0.658 hlist 0.547x0.481+0.216 numerator
+      ^3.173   @0,0         @0.1465,0.658   glyph U+1D70C#4031@1 0.547x0.481+0.216
+      ^3.173   @0,0         @0,-0.64 hlist 0.84x0.481+0.2191 denominator
+      ^3.173   @0,0         @0,-0.64   hlist 0.84x0.481+0.2191 scripts
+      ^3.173   @0,0         @0,-0.64     glyph U+1D700#4019@1 0.394x0.481+0.014
+      ^3.173   @0,0         @0,-0.64     kern 0 script-kern
+      ^3.173   @0,0         @0,-0.64     ^-0.21 hlist 0.406x0.4683+0.0091 subscript
+      ^3.173   @0,0         @0,-0.64     ^-0.21   glyph U+0030#4273@0.7 0.406x0.4683+0.0091
+      ^3.173   @0,0         @0,-0.64     kern 0.04 space-after-script
+      ^3.173   @0,0       kern 0.12 nulldelimiter
+      ^3.173   @0,0   kern 5.0391 cell-pad
+      ^3.173   @0,-1.9991 hlist 9.9791x0.84+0.36 row
+      ^3.173   @0,-1.9991   kern 0.427 cell-pad
+      ^3.173   @0,-1.9991   hlist 2.1574x0.678+0.013 cell
+      ^3.173   @0,-1.9991     glyph U+2207#1628@1 0.748x0.678+0.013
+      ^3.173   @0,-1.9991     kern 0.2222 space:ord-bin
+      ^3.173   @0,-1.9991     glyph U+22C5#1938@1 0.293x0.32+0
+      ^3.173   @0,-1.9991     kern 0.2222 space:bin-ord
+      ^3.173   @0,-1.9991     glyph U+1D401#3247@1 0.672x0.657+0
+      ^3.173   @0,-1.9991   kern 0 cell-pad
+      ^3.173   @0,-1.9991   kern 0 column-sep
+      ^3.173   @0,-1.9991   kern 0 cell-pad
+      ^3.173   @0,-1.9991   hlist 1.7706x0.642+0.011 cell
+      ^3.173   @0,-1.9991     hlist 0x0+0 group
+      ^3.173   @0,-1.9991     kern 0.2778 space:ord-rel
+      ^3.173   @0,-1.9991     glyph U+003D#1202@1 0.72x0.395+0
+      ^3.173   @0,-1.9991     kern 0.2778 space:rel-ord
+      ^3.173   @0,-1.9991     glyph U+0030#1137@1 0.495x0.642+0.011
+      ^3.173   @0,-1.9991   kern 5.6241 cell-pad
+      ^3.173   @0,-4.0101 hlist 9.9791x1.351+0.654 row
+      ^3.173   @0,-4.0101   kern 0.012 cell-pad
+      ^3.173   @0,-4.0101   hlist 2.5724x0.678+0.026 cell
+      ^3.173   @0,-4.0101     glyph U+2207#1628@1 0.748x0.678+0.013
+      ^3.173   @0,-4.0101     kern 0.2222 space:ord-bin
+      ^3.173   @0,-4.0101     glyph U+00D7#1200@1 0.72x0.541+0.026
+      ^3.173   @0,-4.0101     kern 0.2222 space:bin-ord
+      ^3.173   @0,-4.0101     glyph U+1D404#3250@1 0.66x0.657+0
+      ^3.173   @0,-4.0101   kern 0 cell-pad
+      ^3.173   @0,-4.0101   kern 0 column-sep
+      ^3.173   @0,-4.0101   kern 0 cell-pad
+      ^3.173   @0,-4.0101   hlist 3.5842x1.351+0.654 cell
+      ^3.173   @0,-4.0101     hlist 0x0+0 group
+      ^3.173   @0,-4.0101     kern 0.2778 space:ord-rel
+      ^3.173   @0,-4.0101     glyph U+003D#1202@1 0.72x0.395+0
+      ^3.173   @0,-4.0101     kern 0.2778 space:rel-ord
+      ^3.173   @0,-4.0101     glyph U+2212#1197@1 0.72x0.293+0
+      ^3.173   @0,-4.0101     kern 0.1667 space:ord-inner
+      ^3.173   @0,-4.0101     hlist 1.422x1.351+0.654 frac
+      ^3.173   @0,-4.0101       kern 0.12 nulldelimiter
+      ^3.173   @0,-4.0101       vlist 1.182x1.351+0.654 fraction
+      ^3.173   @0,-4.0101         @0,0.258 rule 1.182x0.034+0.034 fraction-rule
+      ^3.173   @0,-4.0101         @0,0.64 hlist 1.182x0.711+0.014 numerator
+      ^3.173   @0,-4.0101         @0,0.64   hlist 0.51x0.711+0.014 char
+      ^3.173   @0,-4.0101         @0,0.64     glyph U+1D715#4040@1 0.495x0.711+0.014
+      ^3.173   @0,-4.0101         @0,0.64     kern 0.015 italic-correction
+      ^3.173   @0,-4.0101         @0,0.64   glyph U+1D401#3247@1 0.672x0.657+0
+      ^3.173   @0,-4.0101         @0.1595,-0.64 hlist 0.863x0.711+0.014 denominator
+      ^3.173   @0,-4.0101         @0.1595,-0.64   hlist 0.51x0.711+0.014 char
+      ^3.173   @0,-4.0101         @0.1595,-0.64     glyph U+1D715#4040@1 0.495x0.711+0.014
+      ^3.173   @0,-4.0101         @0.1595,-0.64     kern 0.015 italic-correction
+      ^3.173   @0,-4.0101         @0.1595,-0.64   hlist 0.353x0.593+0.009 char
+      ^3.173   @0,-4.0101         @0.1595,-0.64     glyph U+1D461#3347@1 0.338x0.593+0.009
+      ^3.173   @0,-4.0101         @0.1595,-0.64     kern 0.015 italic-correction
+      ^3.173   @0,-4.0101       kern 0.12 nulldelimiter
+      ^3.173   @0,-4.0101   kern 3.8104 cell-pad
+      ^3.173   @0,-6.3151 hlist 9.9791x1.351+0.654 row
+      ^3.173   @0,-6.3151   kern 0 cell-pad
+      ^3.173   @0,-6.3151   hlist 2.5844x0.678+0.026 cell
+      ^3.173   @0,-6.3151     glyph U+2207#1628@1 0.748x0.678+0.013
+      ^3.173   @0,-6.3151     kern 0.2222 space:ord-bin
+      ^3.173   @0,-6.3151     glyph U+00D7#1200@1 0.72x0.541+0.026
+      ^3.173   @0,-6.3151     kern 0.2222 space:bin-ord
+      ^3.173   @0,-6.3151     glyph U+1D401#3247@1 0.672x0.657+0
+      ^3.173   @0,-6.3151   kern 0 cell-pad
+      ^3.173   @0,-6.3151   kern 0 column-sep
+      ^3.173   @0,-6.3151   kern 0 cell-pad
+      ^3.173   @0,-6.3151   hlist 7.3947x1.351+0.654 cell
+      ^3.173   @0,-6.3151     hlist 0x0+0 group
+      ^3.173   @0,-6.3151     kern 0.2778 space:ord-rel
+      ^3.173   @0,-6.3151     glyph U+003D#1202@1 0.72x0.395+0
+      ^3.173   @0,-6.3151     kern 0.2778 space:rel-ord
+      ^3.173   @0,-6.3151     hlist 1.034x0.473+0.2191 scripts
+      ^3.173   @0,-6.3151       glyph U+1D707#4026@1 0.588x0.473+0.217
+      ^3.173   @0,-6.3151       kern 0 script-kern
+      ^3.173   @0,-6.3151       ^-0.21 hlist 0.406x0.4683+0.0091 subscript
+      ^3.173   @0,-6.3151       ^-0.21   glyph U+0030#4273@0.7 0.406x0.4683+0.0091
+      ^3.173   @0,-6.3151       kern 0.04 space-after-script
+      ^3.173   @0,-6.3151     glyph U+1D409#3255@1 0.47x0.657+0.013
+      ^3.173   @0,-6.3151     kern 0.2222 space:ord-bin
+      ^3.173   @0,-6.3151     glyph U+002B#1196@1 0.72x0.558+0.04
+      ^3.173   @0,-6.3151     kern 0.2222 space:bin-ord
+      ^3.173   @0,-6.3151     hlist 1.034x0.473+0.2191 scripts
+      ^3.173   @0,-6.3151       glyph U+1D707#4026@1 0.588x0.473+0.217
+      ^3.173   @0,-6.3151       kern 0 script-kern
+      ^3.173   @0,-6.3151       ^-0.21 hlist 0.406x0.4683+0.0091 subscript
+      ^3.173   @0,-6.3151       ^-0.21   glyph U+0030#4273@0.7 0.406x0.4683+0.0091
+      ^3.173   @0,-6.3151       kern 0.04 space-after-script
+      ^3.173   @0,-6.3151     hlist 0.84x0.481+0.2191 scripts
+      ^3.173   @0,-6.3151       glyph U+1D700#4019@1 0.394x0.481+0.014
+      ^3.173   @0,-6.3151       kern 0 script-kern
+      ^3.173   @0,-6.3151       ^-0.21 hlist 0.406x0.4683+0.0091 subscript
+      ^3.173   @0,-6.3151       ^-0.21   glyph U+0030#4273@0.7 0.406x0.4683+0.0091
+      ^3.173   @0,-6.3151       kern 0.04 space-after-script
+      ^3.173   @0,-6.3151     kern 0.1667 space:ord-inner
+      ^3.173   @0,-6.3151     hlist 1.41x1.351+0.654 frac
+      ^3.173   @0,-6.3151       kern 0.12 nulldelimiter
+      ^3.173   @0,-6.3151       vlist 1.17x1.351+0.654 fraction
+      ^3.173   @0,-6.3151         @0,0.258 rule 1.17x0.034+0.034 fraction-rule
+      ^3.173   @0,-6.3151         @0,0.64 hlist 1.17x0.711+0.014 numerator
+      ^3.173   @0,-6.3151         @0,0.64   hlist 0.51x0.711+0.014 char
+      ^3.173   @0,-6.3151         @0,0.64     glyph U+1D715#4040@1 0.495x0.711+0.014
+      ^3.173   @0,-6.3151         @0,0.64     kern 0.015 italic-correction
+      ^3.173   @0,-6.3151         @0,0.64   glyph U+1D404#3250@1 0.66x0.657+0
+      ^3.173   @0,-6.3151         @0.1535,-0.64 hlist 0.863x0.711+0.014 denominator
+      ^3.173   @0,-6.3151         @0.1535,-0.64   hlist 0.51x0.711+0.014 char
+      ^3.173   @0,-6.3151         @0.1535,-0.64     glyph U+1D715#4040@1 0.495x0.711+0.014
+      ^3.173   @0,-6.3151         @0.1535,-0.64     kern 0.015 italic-correction
+      ^3.173   @0,-6.3151         @0.1535,-0.64   hlist 0.353x0.593+0.009 char
+      ^3.173   @0,-6.3151         @0.1535,-0.64     glyph U+1D461#3347@1 0.338x0.593+0.009
+      ^3.173   @0,-6.3151         @0.1535,-0.64     kern 0.015 italic-correction
+      ^3.173   @0,-6.3151       kern 0.12 nulldelimiter
+      ^3.173   @0,-6.3151   kern 0 cell-pad
+
+== display: A = \begin{pmatrix} a_{11} & a_{12} & \cdots & a_{1n} \\ a_{21} & a_{22} & \cdots & a_{2n} \\ \vdots & \vdots & \ddots & \vdots \\ a_{m1} & a_{m2} & \cdots & a_{mn} \end{pmatrix}
+hlist 11.8538x2.658+2.142 formula
+  glyph U+1D434#3300@1 0.681x0.661+0
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 9.8972x2.658+2.142 pmatrix
+    hlist 0.484x2.4204+1.9044 axis-centered
+      ^-1.9044 vlist 0.484x4.3248+0 assembly
+      ^-1.9044   @0,0 glyph U+0028#4862@1 0.484x1.272+0
+      ^-1.9044   @0,1.0323 glyph U+0028#4861@1 0.484x1.25+0.001
+      ^-1.9044   @0,2.0425 glyph U+0028#4861@1 0.484x1.25+0.001
+      ^-1.9044   @0,3.0518 glyph U+0028#4860@1 0.484x1.272+0
+    kern 0
+    hlist 8.9292x2.658+2.142 array-body
+      ^1.818 vlist 8.9292x0.84+3.96 array
+      ^1.818   @0,0 hlist 8.9292x0.84+0.36 row
+      ^1.818   @0,0   kern 0.1554 cell-pad
+      ^1.818   @0,0   hlist 1.3076x0.479+0.21 cell
+      ^1.818   @0,0     hlist 1.3076x0.479+0.21 scripts
+      ^1.818   @0,0       glyph U+1D44E#3326@1 0.555x0.479+0.012
+      ^1.818   @0,0       kern 0 script-kern
+      ^1.818   @0,0       ^-0.21 hlist 0.7126x0.4669+0 subscript
+      ^1.818   @0,0       ^-0.21   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      ^1.818   @0,0       ^-0.21   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      ^1.818   @0,0       kern 0.04 space-after-script
+      ^1.818   @0,0   kern 0.1554 cell-pad
+      ^1.818   @0,0   kern 1 column-sep
+      ^1.818   @0,0   kern 0.1554 cell-pad
+      ^1.818   @0,0   hlist 1.3181x0.479+0.21 cell
+      ^1.818   @0,0     hlist 1.3181x0.479+0.21 scripts
+      ^1.818   @0,0       glyph U+1D44E#3326@1 0.555x0.479+0.012
+      ^1.818   @0,0       kern 0 script-kern
+      ^1.818   @0,0       ^-0.21 hlist 0.7231x0.4697+0 subscript
+      ^1.818   @0,0       ^-0.21   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      ^1.818   @0,0       ^-0.21   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      ^1.818   @0,0       kern 0.04 space-after-script
+      ^1.818   @0,0   kern 0.1554 cell-pad
+      ^1.818   @0,0   kern 1 column-sep
+      ^1.818   @0,0   kern 0.0045 cell-pad
+      ^1.818   @0,0   hlist 0.953x0.318+0 cell
+      ^1.818   @0,0     glyph U+22EF#1986@1 0.953x0.318+0
+      ^1.818   @0,0   kern 0.0045 cell-pad
+      ^1.818   @0,0   kern 1 column-sep
+      ^1.818   @0,0   kern 0.1554 cell-pad
+      ^1.818   @0,0   hlist 1.4091x0.479+0.217 cell
+      ^1.818   @0,0     hlist 1.4091x0.479+0.217 scripts
+      ^1.818   @0,0       glyph U+1D44E#3326@1 0.555x0.479+0.012
+      ^1.818   @0,0       kern 0 script-kern
+      ^1.818   @0,0       ^-0.21 hlist 0.8141x0.4669+0.007 subscript
+      ^1.818   @0,0       ^-0.21   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      ^1.818   @0,0       ^-0.21   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+      ^1.818   @0,0       kern 0.04 space-after-script
+      ^1.818   @0,0   kern 0.1554 cell-pad
+      ^1.818   @0,-1.2 hlist 8.9292x0.84+0.36 row
+      ^1.818   @0,-1.2   kern 0.1501 cell-pad
+      ^1.818   @0,-1.2   hlist 1.3181x0.479+0.21 cell
+      ^1.818   @0,-1.2     hlist 1.3181x0.479+0.21 scripts
+      ^1.818   @0,-1.2       glyph U+1D44E#3326@1 0.555x0.479+0.012
+      ^1.818   @0,-1.2       kern 0 script-kern
+      ^1.818   @0,-1.2       ^-0.21 hlist 0.7231x0.4697+0 subscript
+      ^1.818   @0,-1.2       ^-0.21   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      ^1.818   @0,-1.2       ^-0.21   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      ^1.818   @0,-1.2       kern 0.04 space-after-script
+      ^1.818   @0,-1.2   kern 0.1501 cell-pad
+      ^1.818   @0,-1.2   kern 1 column-sep
+      ^1.818   @0,-1.2   kern 0.1502 cell-pad
+      ^1.818   @0,-1.2   hlist 1.3286x0.479+0.21 cell
+      ^1.818   @0,-1.2     hlist 1.3286x0.479+0.21 scripts
+      ^1.818   @0,-1.2       glyph U+1D44E#3326@1 0.555x0.479+0.012
+      ^1.818   @0,-1.2       kern 0 script-kern
+      ^1.818   @0,-1.2       ^-0.21 hlist 0.7336x0.4697+0 subscript
+      ^1.818   @0,-1.2       ^-0.21   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      ^1.818   @0,-1.2       ^-0.21   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      ^1.818   @0,-1.2       kern 0.04 space-after-script
+      ^1.818   @0,-1.2   kern 0.1502 cell-pad
+      ^1.818   @0,-1.2   kern 1 column-sep
+      ^1.818   @0,-1.2   kern 0.0045 cell-pad
+      ^1.818   @0,-1.2   hlist 0.953x0.318+0 cell
+      ^1.818   @0,-1.2     glyph U+22EF#1986@1 0.953x0.318+0
+      ^1.818   @0,-1.2   kern 0.0045 cell-pad
+      ^1.818   @0,-1.2   kern 1 column-sep
+      ^1.818   @0,-1.2   kern 0.1502 cell-pad
+      ^1.818   @0,-1.2   hlist 1.4196x0.479+0.217 cell
+      ^1.818   @0,-1.2     hlist 1.4196x0.479+0.217 scripts
+      ^1.818   @0,-1.2       glyph U+1D44E#3326@1 0.555x0.479+0.012
+      ^1.818   @0,-1.2       kern 0 script-kern
+      ^1.818   @0,-1.2       ^-0.21 hlist 0.8246x0.4697+0.007 subscript
+      ^1.818   @0,-1.2       ^-0.21   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      ^1.818   @0,-1.2       ^-0.21   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+      ^1.818   @0,-1.2       kern 0.04 space-after-script
+      ^1.818   @0,-1.2   kern 0.1502 cell-pad
+      ^1.818   @0,-2.4 hlist 8.9292x0.84+0.36 row
+      ^1.818   @0,-2.4   kern 0.5497 cell-pad
+      ^1.818   @0,-2.4   hlist 0.519x0.626+0.107 cell
+      ^1.818   @0,-2.4     glyph U+22EE#1985@1 0.519x0.626+0.107
+      ^1.818   @0,-2.4   kern 0.5497 cell-pad
+      ^1.818   @0,-2.4   kern 1 column-sep
+      ^1.818   @0,-2.4   kern 0.555 cell-pad
+      ^1.818   @0,-2.4   hlist 0.519x0.626+0.107 cell
+      ^1.818   @0,-2.4     glyph U+22EE#1985@1 0.519x0.626+0.107
+      ^1.818   @0,-2.4   kern 0.555 cell-pad
+      ^1.818   @0,-2.4   kern 1 column-sep
+      ^1.818   @0,-2.4   kern 0 cell-pad
+      ^1.818   @0,-2.4   hlist 0.962x0.536+0.017 cell
+      ^1.818   @0,-2.4     glyph U+22F1#1988@1 0.962x0.536+0.017
+      ^1.818   @0,-2.4   kern 0 cell-pad
+      ^1.818   @0,-2.4   kern 1 column-sep
+      ^1.818   @0,-2.4   kern 0.6004 cell-pad
+      ^1.818   @0,-2.4   hlist 0.519x0.626+0.107 cell
+      ^1.818   @0,-2.4     glyph U+22EE#1985@1 0.519x0.626+0.107
+      ^1.818   @0,-2.4   kern 0.6004 cell-pad
+      ^1.818   @0,-3.6 hlist 8.9292x0.84+0.36 row
+      ^1.818   @0,-3.6   kern 0 cell-pad
+      ^1.818   @0,-3.6   hlist 1.6184x0.479+0.217 cell
+      ^1.818   @0,-3.6     hlist 1.6184x0.479+0.217 scripts
+      ^1.818   @0,-3.6       glyph U+1D44E#3326@1 0.555x0.479+0.012
+      ^1.818   @0,-3.6       kern 0 script-kern
+      ^1.818   @0,-3.6       ^-0.21 hlist 1.0234x0.4669+0.007 subscript
+      ^1.818   @0,-3.6       ^-0.21   glyph U+1D45A#4436@0.7 0.6671x0.3619+0.007
+      ^1.818   @0,-3.6       ^-0.21   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      ^1.818   @0,-3.6       kern 0.04 space-after-script
+      ^1.818   @0,-3.6   kern 0 cell-pad
+      ^1.818   @0,-3.6   kern 1 column-sep
+      ^1.818   @0,-3.6   kern 0 cell-pad
+      ^1.818   @0,-3.6   hlist 1.6289x0.479+0.217 cell
+      ^1.818   @0,-3.6     hlist 1.6289x0.479+0.217 scripts
+      ^1.818   @0,-3.6       glyph U+1D44E#3326@1 0.555x0.479+0.012
+      ^1.818   @0,-3.6       kern 0 script-kern
+      ^1.818   @0,-3.6       ^-0.21 hlist 1.0339x0.4697+0.007 subscript
+      ^1.818   @0,-3.6       ^-0.21   glyph U+1D45A#4436@0.7 0.6671x0.3619+0.007
+      ^1.818   @0,-3.6       ^-0.21   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      ^1.818   @0,-3.6       kern 0.04 space-after-script
+      ^1.818   @0,-3.6   kern 0 cell-pad
+      ^1.818   @0,-3.6   kern 1 column-sep
+      ^1.818   @0,-3.6   kern 0.0045 cell-pad
+      ^1.818   @0,-3.6   hlist 0.953x0.318+0 cell
+      ^1.818   @0,-3.6     glyph U+22EF#1986@1 0.953x0.318+0
+      ^1.818   @0,-3.6   kern 0.0045 cell-pad
+      ^1.818   @0,-3.6   kern 1 column-sep
+      ^1.818   @0,-3.6   kern 0 cell-pad
+      ^1.818   @0,-3.6   hlist 1.7199x0.479+0.217 cell
+      ^1.818   @0,-3.6     hlist 1.7199x0.479+0.217 scripts
+      ^1.818   @0,-3.6       glyph U+1D44E#3326@1 0.555x0.479+0.012
+      ^1.818   @0,-3.6       kern 0 script-kern
+      ^1.818   @0,-3.6       ^-0.21 hlist 1.1249x0.3619+0.007 subscript
+      ^1.818   @0,-3.6       ^-0.21   glyph U+1D45A#4436@0.7 0.6671x0.3619+0.007
+      ^1.818   @0,-3.6       ^-0.21   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+      ^1.818   @0,-3.6       kern 0.04 space-after-script
+      ^1.818   @0,-3.6   kern 0 cell-pad
+    kern 0
+    hlist 0.484x2.4204+1.9044 axis-centered
+      ^-1.9044 vlist 0.484x4.3248+0 assembly
+      ^-1.9044   @0,0 glyph U+0029#4865@1 0.484x1.272+0
+      ^-1.9044   @0,1.0323 glyph U+0029#4864@1 0.484x1.25+0.001
+      ^-1.9044   @0,2.0425 glyph U+0029#4864@1 0.484x1.25+0.001
+      ^-1.9044   @0,3.0518 glyph U+0029#4863@1 0.484x1.272+0
+
+== display: x = a_0 + \cfrac{1}{a_1 + \cfrac{1}{a_2 + \cfrac{1}{a_3 + \cfrac{1}{a_4}}}}
+hlist 12.328x1.279+4.465 formula
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-ord
+  hlist 1.001x0.479+0.2191 scripts
+    glyph U+1D44E#3326@1 0.555x0.479+0.012
+    kern 0 script-kern
+    ^-0.21 hlist 0.406x0.4683+0.0091 subscript
+    ^-0.21   glyph U+0030#4273@0.7 0.406x0.4683+0.0091
+    kern 0.04 space-after-script
+  kern 0.2222 space:ord-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-inner
+  hlist 8.318x1.279+4.465 frac
+    kern 0.12 nulldelimiter
+    vlist 8.078x1.279+4.465 fraction
+      @0,0.258 rule 8.078x0.034+0.034 fraction-rule
+      @3.7915,0.64 hlist 0.495x0.639+0 numerator
+      @3.7915,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-1.205 hlist 8.078x1.279+3.26 denominator
+      @0,-1.205   hlist 0.9513x0.479+0.21 scripts
+      @0,-1.205     glyph U+1D44E#3326@1 0.555x0.479+0.012
+      @0,-1.205     kern 0 script-kern
+      @0,-1.205     ^-0.21 hlist 0.3563x0.4669+0 subscript
+      @0,-1.205     ^-0.21   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      @0,-1.205     kern 0.04 space-after-script
+      @0,-1.205   kern 0.2222 space:ord-bin
+      @0,-1.205   glyph U+002B#1196@1 0.72x0.558+0.04
+      @0,-1.205   kern 0.2222 space:bin-inner
+      @0,-1.205   hlist 5.9623x1.279+3.26 frac
+      @0,-1.205     kern 0.12 nulldelimiter
+      @0,-1.205     vlist 5.7223x1.279+3.26 fraction
+      @0,-1.205       @0,0.258 rule 5.7223x0.034+0.034 fraction-rule
+      @0,-1.205       @2.6136,0.64 hlist 0.495x0.639+0 numerator
+      @0,-1.205       @2.6136,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-1.205       @0,-1.205 hlist 5.7223x1.279+2.055 denominator
+      @0,-1.205       @0,-1.205   hlist 0.9618x0.479+0.21 scripts
+      @0,-1.205       @0,-1.205     glyph U+1D44E#3326@1 0.555x0.479+0.012
+      @0,-1.205       @0,-1.205     kern 0 script-kern
+      @0,-1.205       @0,-1.205     ^-0.21 hlist 0.3668x0.4697+0 subscript
+      @0,-1.205       @0,-1.205     ^-0.21   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      @0,-1.205       @0,-1.205     kern 0.04 space-after-script
+      @0,-1.205       @0,-1.205   kern 0.2222 space:ord-bin
+      @0,-1.205       @0,-1.205   glyph U+002B#1196@1 0.72x0.558+0.04
+      @0,-1.205       @0,-1.205   kern 0.2222 space:bin-inner
+      @0,-1.205       @0,-1.205   hlist 3.596x1.279+2.055 frac
+      @0,-1.205       @0,-1.205     kern 0.12 nulldelimiter
+      @0,-1.205       @0,-1.205     vlist 3.356x1.279+2.055 fraction
+      @0,-1.205       @0,-1.205       @0,0.258 rule 3.356x0.034+0.034 fraction-rule
+      @0,-1.205       @0,-1.205       @1.4305,0.64 hlist 0.495x0.639+0 numerator
+      @0,-1.205       @0,-1.205       @1.4305,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-1.205       @0,-1.205       @0,-1.205 hlist 3.356x1.279+0.85 denominator
+      @0,-1.205       @0,-1.205       @0,-1.205   hlist 0.9618x0.479+0.2191 scripts
+      @0,-1.205       @0,-1.205       @0,-1.205     glyph U+1D44E#3326@1 0.555x0.479+0.012
+      @0,-1.205       @0,-1.205       @0,-1.205     kern 0 script-kern
+      @0,-1.205       @0,-1.205       @0,-1.205     ^-0.21 hlist 0.3668x0.4697+0.0091 subscript
+      @0,-1.205       @0,-1.205       @0,-1.205     ^-0.21   glyph U+0033#4276@0.7 0.3668x0.4697+0.0091
+      @0,-1.205       @0,-1.205       @0,-1.205     kern 0.04 space-after-script
+      @0,-1.205       @0,-1.205       @0,-1.205   kern 0.2222 space:ord-bin
+      @0,-1.205       @0,-1.205       @0,-1.205   glyph U+002B#1196@1 0.72x0.558+0.04
+      @0,-1.205       @0,-1.205       @0,-1.205   kern 0.2222 space:bin-inner
+      @0,-1.205       @0,-1.205       @0,-1.205   hlist 1.2298x1.279+0.85 frac
+      @0,-1.205       @0,-1.205       @0,-1.205     kern 0.12 nulldelimiter
+      @0,-1.205       @0,-1.205       @0,-1.205     vlist 0.9898x1.279+0.85 fraction
+      @0,-1.205       @0,-1.205       @0,-1.205       @0,0.258 rule 0.9898x0.034+0.034 fraction-rule
+      @0,-1.205       @0,-1.205       @0,-1.205       @0.2474,0.64 hlist 0.495x0.639+0 numerator
+      @0,-1.205       @0,-1.205       @0,-1.205       @0.2474,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-1.205       @0,-1.205       @0,-1.205       @0,-0.64 hlist 0.9898x0.479+0.21 denominator
+      @0,-1.205       @0,-1.205       @0,-1.205       @0,-0.64   hlist 0.9898x0.479+0.21 scripts
+      @0,-1.205       @0,-1.205       @0,-1.205       @0,-0.64     glyph U+1D44E#3326@1 0.555x0.479+0.012
+      @0,-1.205       @0,-1.205       @0,-1.205       @0,-0.64     kern 0 script-kern
+      @0,-1.205       @0,-1.205       @0,-1.205       @0,-0.64     ^-0.21 hlist 0.3948x0.469+0 subscript
+      @0,-1.205       @0,-1.205       @0,-1.205       @0,-0.64     ^-0.21   glyph U+0034#4277@0.7 0.3948x0.469+0
+      @0,-1.205       @0,-1.205       @0,-1.205       @0,-0.64     kern 0.04 space-after-script
+      @0,-1.205       @0,-1.205       @0,-1.205     kern 0.12 nulldelimiter
+      @0,-1.205       @0,-1.205     kern 0.12 nulldelimiter
+      @0,-1.205     kern 0.12 nulldelimiter
+    kern 0.12 nulldelimiter
+
+== display: f(a) = \frac{1}{2\pi i} \oint_\gamma \frac{f(z)}{z - a}\,dz
+hlist 9.9187x1.431+1.2346 formula
+  hlist 0.597x0.711+0.225 char
+    glyph U+1D453#3331@1 0.577x0.711+0.225
+    kern 0.02 italic-correction
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  glyph U+1D44E#3326@1 0.555x0.479+0.012
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.2778 space:close-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 1.663x1.279+0.649 frac
+    kern 0.12 nulldelimiter
+    vlist 1.423x1.279+0.649 fraction
+      @0,0.258 rule 1.423x0.034+0.034 fraction-rule
+      @0.464,0.64 hlist 0.495x0.639+0 numerator
+      @0.464,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-0.64 hlist 1.423x0.665+0.009 denominator
+      @0,-0.64   glyph U+0032#1139@1 0.495x0.644+0
+      @0,-0.64   glyph U+1D70B#4030@1 0.634x0.473+0.009
+      @0,-0.64   hlist 0.294x0.665+0.009 char
+      @0,-0.64     glyph U+1D456#3334@1 0.274x0.665+0.009
+      @0,-0.64     kern 0.02 italic-correction
+    kern 0.12 nulldelimiter
+  kern 0.1667 space:inner-op
+  hlist 0.906x1.431+1.2346 scripts
+    hlist 1.007x1.431+0.915 axis-centered
+      ^0.002 glyph U+222E#1717@1 1.007x1.429+0.917 big-operator
+    kern -0.54 script-kern
+    ^-1.075 hlist 0.399x0.3647+0.1596 subscript
+    ^-1.075   glyph U+1D6FE#4482@0.7 0.399x0.3647+0.1596
+    kern 0.04 space-after-script
+  kern 0.1667 space:op-inner
+  hlist 2.4624x1.403+0.652 frac
+    kern 0.12 nulldelimiter
+    vlist 2.2224x1.403+0.652 fraction
+      @0,0.258 rule 2.2224x0.034+0.034 fraction-rule
+      @0.2042,0.667 hlist 1.814x0.736+0.225 numerator
+      @0.2042,0.667   hlist 0.597x0.711+0.225 char
+      @0.2042,0.667     glyph U+1D453#3331@1 0.577x0.711+0.225
+      @0.2042,0.667     kern 0.02 italic-correction
+      @0.2042,0.667   glyph U+0028#1064@1 0.357x0.736+0.196
+      @0.2042,0.667   hlist 0.503x0.467+0 char
+      @0.2042,0.667     glyph U+1D467#3356@1 0.493x0.467+0
+      @0.2042,0.667     kern 0.01 italic-correction
+      @0.2042,0.667   glyph U+0029#1065@1 0.357x0.736+0.196
+      @0,-0.64 hlist 2.2224x0.479+0.012 denominator
+      @0,-0.64   hlist 0.503x0.467+0 char
+      @0,-0.64     glyph U+1D467#3356@1 0.493x0.467+0
+      @0,-0.64     kern 0.01 italic-correction
+      @0,-0.64   kern 0.2222 space:ord-bin
+      @0,-0.64   glyph U+2212#1197@1 0.72x0.293+0
+      @0,-0.64   kern 0.2222 space:bin-ord
+      @0,-0.64   glyph U+1D44E#3326@1 0.555x0.479+0.012
+    kern 0.12 nulldelimiter
+  kern 0.1667 space
+  kern 0.1667 space:inner-ord
+  hlist 0.576x0.705+0.012 char
+    glyph U+1D451#3329@1 0.556x0.705+0.012
+    kern 0.02 italic-correction
+  hlist 0.503x0.467+0 char
+    glyph U+1D467#3356@1 0.493x0.467+0
+    kern 0.01 italic-correction
+
+== display: (x + y)^n = \sum_{k=0}^{n} \binom{n}{k} x^{n-k} y^k
+hlist 11.0922x1.5824+1.0836 formula
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  kern 0.2222 space:ord-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-ord
+  hlist 0.525x0.482+0.22 char
+    glyph U+1D466#3355@1 0.51x0.482+0.22
+    kern 0.015 italic-correction
+  hlist 0.8548x0.736+0.196 scripts
+    glyph U+0029#1065@1 0.357x0.736+0.196
+    kern 0 italic-correction
+    ^0.36 hlist 0.4578x0.3619+0.007 superscript
+    ^0.36   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    kern 0.04 space-after-script
+  kern 0.2778 space:close-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-op
+  vlist 1.3769x1.5824+1.0836 limits
+    @0.1324,0 hlist 1.112x0.9205+0.4045 axis-centered
+    @0.1324,0   ^0.0015 glyph U+2211#1647@1 1.112x0.919+0.406 big-operator
+    @0.4596,1.2205 hlist 0.4578x0.3619+0.007 superscript
+    @0.4596,1.2205   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    @0,-1.0745 hlist 1.3769x0.5222+0.0091 subscript
+    @0,-1.0745   glyph U+1D458#4434@0.7 0.4305x0.5222+0.0091
+    @0,-1.0745   glyph U+003D#4285@0.7 0.5404x0.2989+0
+    @0,-1.0745   glyph U+0030#4273@0.7 0.406x0.4683+0.0091
+  kern 0.1667 space:op-inner
+  hlist 1.603x1.57+1.054 stack
+    hlist 0.519x1.57+1.054 axis-centered
+      ^-0.012 glyph U+0028#1307@1 0.519x1.582+1.042
+    vlist 0.565x1.259+0.7 fraction
+      @0,0.78 hlist 0.565x0.479+0.01 numerator
+      @0,0.78   glyph U+1D45B#3341@1 0.565x0.479+0.01
+      @0.0135,-0.69 hlist 0.538x0.705+0.01 denominator
+      @0.0135,-0.69   hlist 0.538x0.705+0.01 char
+      @0.0135,-0.69     glyph U+1D458#3338@1 0.533x0.705+0.01
+      @0.0135,-0.69     kern 0.005 italic-correction
+    hlist 0.519x1.57+1.054 axis-centered
+      ^-0.012 glyph U+0029#1319@1 0.519x1.582+1.042
+  kern 0.1667 space:inner-ord
+  hlist 2.0377x0.8822+0.01 scripts
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+    ^0.36 hlist 1.4287x0.5222+0.0091 superscript
+    ^0.36   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    ^0.36   glyph U+2212#4284@0.7 0.5404x0.2135+0
+    ^0.36   glyph U+1D458#4434@0.7 0.4305x0.5222+0.0091
+    kern 0.04 space-after-script
+  hlist 0.9955x0.8822+0.22 scripts
+    glyph U+1D466#3355@1 0.51x0.482+0.22
+    kern 0.015 italic-correction
+    ^0.36 hlist 0.4305x0.5222+0.0091 superscript
+    ^0.36   glyph U+1D458#4434@0.7 0.4305x0.5222+0.0091
+    kern 0.04 space-after-script
+
+== display: n! \sim \sqrt{2\pi n}\left(\frac{n}{e}\right)^n
+hlist 6.935x1.2509+0.652 formula
+  glyph U+1D45B#3341@1 0.565x0.479+0.01
+  glyph U+0021#1054@1 0.283x0.669+0.008
+  kern 0.2778 space:close-rel
+  glyph U+223C#1760@1 0.72x0.37+0
+  kern 0.2778 space:rel-ord
+  hlist 2.488x1.1075+0.1575 radical
+    ^0.1075 glyph U+221A#1657@1 0.794x0.922+0.265
+    vlist 1.694x1.1075+0.01 radical-body
+      @0,0 hlist 1.694x0.644+0.01 radicand
+      @0,0   glyph U+0032#1139@1 0.495x0.644+0
+      @0,0   glyph U+1D70B#4030@1 0.634x0.473+0.009
+      @0,0   glyph U+1D45B#3341@1 0.565x0.479+0.01
+      @0,0.9615 rule 1.694x0.068+0 radical-rule
+      @0,1.1075 kern 0
+  kern 0.1667 space:ord-inner
+  hlist 2.1568x1.2509+0.652 scripts
+    hlist 1.659x1.119+0.652 leftright
+      hlist 0.427x1.091+0.575 left
+        ^-0.012 glyph U+0028#1303@1 0.427x1.103+0.563
+      hlist 0.805x1.119+0.652 delimited
+        hlist 0.805x1.119+0.652 frac
+          kern 0.12 nulldelimiter
+          vlist 0.565x1.119+0.652 fraction
+            @0,0.258 rule 0.565x0.034+0.034 fraction-rule
+            @0,0.64 hlist 0.565x0.479+0.01 numerator
+            @0,0.64   glyph U+1D45B#3341@1 0.565x0.479+0.01
+            @0.0705,-0.64 hlist 0.424x0.479+0.012 denominator
+            @0.0705,-0.64   glyph U+1D452#3330@1 0.424x0.479+0.012
+          kern 0.12 nulldelimiter
+      hlist 0.427x1.091+0.575 right
+        ^-0.012 glyph U+0029#1315@1 0.427x1.103+0.563
+    kern 0 italic-correction
+    ^0.889 hlist 0.4578x0.3619+0.007 superscript
+    ^0.889   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    kern 0.04 space-after-script
+
+== display: \sum_{n=1}^\infty \frac{1}{n^2} = \frac{\pi^2}{6}
+hlist 5.2893x1.5488+1.0815 formula
+  vlist 1.3545x1.5488+1.0815 limits
+    @0.1212,0 hlist 1.112x0.9205+0.4045 axis-centered
+    @0.1212,0   ^0.0015 glyph U+2211#1647@1 1.112x0.919+0.406 big-operator
+    @0.3143,1.2205 hlist 0.7259x0.3283+0 superscript
+    @0.3143,1.2205   glyph U+221E#6126@0.7 0.7259x0.3283+0
+    @0,-1.0745 hlist 1.3545x0.4669+0.007 subscript
+    @0,-1.0745   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    @0,-1.0745   glyph U+003D#4285@0.7 0.5404x0.2989+0
+    @0,-1.0745   glyph U+0031#4274@0.7 0.3563x0.4669+0
+  kern 0.1667 space:op-inner
+  hlist 1.2118x1.279+0.6577 frac
+    kern 0.12 nulldelimiter
+    vlist 0.9718x1.279+0.6577 fraction
+      @0,0.258 rule 0.9718x0.034+0.034 fraction-rule
+      @0.2384,0.64 hlist 0.495x0.639+0 numerator
+      @0.2384,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-0.6477 hlist 0.9718x0.7217+0.01 denominator
+      @0,-0.6477   hlist 0.9718x0.7217+0.01 scripts
+      @0,-0.6477     glyph U+1D45B#3341@1 0.565x0.479+0.01
+      @0,-0.6477     kern 0 italic-correction
+      @0,-0.6477     ^0.252 hlist 0.3668x0.4697+0 superscript
+      @0,-0.6477     ^0.252   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      @0,-0.6477     kern 0.04 space-after-script
+    kern 0.12 nulldelimiter
+  kern 0.2778 space:inner-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 1.2808x1.4697+0.652 frac
+    kern 0.12 nulldelimiter
+    vlist 1.0408x1.4697+0.652 fraction
+      @0,0.258 rule 1.0408x0.034+0.034 fraction-rule
+      @0,0.64 hlist 1.0408x0.8297+0.009 numerator
+      @0,0.64   hlist 1.0408x0.8297+0.009 scripts
+      @0,0.64     glyph U+1D70B#4030@1 0.634x0.473+0.009
+      @0,0.64     kern 0 italic-correction
+      @0,0.64     ^0.36 hlist 0.3668x0.4697+0 superscript
+      @0,0.64     ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      @0,0.64     kern 0.04 space-after-script
+      @0.2729,-0.64 hlist 0.495x0.646+0.012 denominator
+      @0.2729,-0.64   glyph U+0036#1143@1 0.495x0.646+0.012
+    kern 0.12 nulldelimiter
+
+== display: \hat{f}(\xi) = \int_{-\infty}^{\infty} f(x)\, e^{-2\pi i x \xi}\,dx
+hlist 11.3826x1.5293+1.075 formula
+  vlist 0.577x0.905+0.225 accent
+    @0,0 glyph U+1D453#3331@1 0.577x0.711+0.225
+    @0.7,0.231 glyph U+0302#732@1 0x0.674+0
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.515x0.764+0.22 char
+    glyph U+1D709#4028@1 0.49x0.764+0.22
+    kern 0.025 italic-correction
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.2778 space:close-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-op
+  hlist 1.7983x1.5293+1.075 scripts
+    hlist 1.032x1.431+0.915 axis-centered
+      ^0.002 glyph U+222B#1699@1 1.032x1.429+0.917 big-operator
+    kern -0.54 script-kern
+    vlist 1.2663x1.5293+1.075 scripts
+      @0.54,1.201 hlist 0.7259x0.3283+0 superscript
+      @0.54,1.201   glyph U+221E#6126@0.7 0.7259x0.3283+0
+      @0,-1.075 hlist 1.2663x0.3283+0 subscript
+      @0,-1.075   glyph U+2212#4284@0.7 0.5404x0.2135+0
+      @0,-1.075   glyph U+221E#6126@0.7 0.7259x0.3283+0
+    kern 0.04 space-after-script
+  kern 0.1667 space:op-ord
+  hlist 0.597x0.711+0.225 char
+    glyph U+1D453#3331@1 0.577x0.711+0.225
+    kern 0.02 italic-correction
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.1667 space
+  hlist 2.9777x0.9249+0.012 scripts
+    glyph U+1D452#3330@1 0.424x0.479+0.012
+    kern 0 italic-correction
+    ^0.36 hlist 2.5137x0.5649+0.1631 superscript
+    ^0.36   glyph U+2212#4284@0.7 0.5404x0.2135+0
+    ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    ^0.36   glyph U+1D70B#4495@0.7 0.5047x0.3626+0.007
+    ^0.36   hlist 0.2422x0.5033+0.0063 char
+    ^0.36     glyph U+1D456#4430@0.7 0.2282x0.5033+0.0063
+    ^0.36     kern 0.014 italic-correction
+    ^0.36   hlist 0.4515x0.3619+0.007 char
+    ^0.36     glyph U+1D465#4450@0.7 0.4445x0.3619+0.007
+    ^0.36     kern 0.007 italic-correction
+    ^0.36   hlist 0.4081x0.5649+0.1631 char
+    ^0.36     glyph U+1D709#4493@0.7 0.3906x0.5649+0.1631
+    ^0.36     kern 0.0175 italic-correction
+    kern 0.04 space-after-script
+  kern 0.1667 space
+  hlist 0.576x0.705+0.012 char
+    glyph U+1D451#3329@1 0.556x0.705+0.012
+    kern 0.02 italic-correction
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+
+== display: i\hbar \frac{\partial}{\partial t}\Psi(\mathbf{r},t) = \left[-\frac{\hbar^2}{2m}\nabla^2 + V(\mathbf{r},t)\right]\Psi(\mathbf{r},t)
+hlist 17.5331x1.4697+0.9345 formula
+  hlist 0.294x0.665+0.009 char
+    glyph U+1D456#3334@1 0.274x0.665+0.009
+    kern 0.02 italic-correction
+  hlist 0.579x0.706+0.01 char
+    glyph U+210F#1225@1 0.569x0.706+0.01
+    kern 0.01 italic-correction
+  kern 0.1667 space:ord-inner
+  hlist 1.103x1.351+0.654 frac
+    kern 0.12 nulldelimiter
+    vlist 0.863x1.351+0.654 fraction
+      @0,0.258 rule 0.863x0.034+0.034 fraction-rule
+      @0.1765,0.64 hlist 0.51x0.711+0.014 numerator
+      @0.1765,0.64   hlist 0.51x0.711+0.014 char
+      @0.1765,0.64     glyph U+1D715#4040@1 0.495x0.711+0.014
+      @0.1765,0.64     kern 0.015 italic-correction
+      @0,-0.64 hlist 0.863x0.711+0.014 denominator
+      @0,-0.64   hlist 0.51x0.711+0.014 char
+      @0,-0.64     glyph U+1D715#4040@1 0.495x0.711+0.014
+      @0,-0.64     kern 0.015 italic-correction
+      @0,-0.64   hlist 0.353x0.593+0.009 char
+      @0,-0.64     glyph U+1D461#3347@1 0.338x0.593+0.009
+      @0,-0.64     kern 0.015 italic-correction
+    kern 0.12 nulldelimiter
+  kern 0.1667 space:inner-ord
+  glyph U+03A8#867@1 0.72x0.657+0
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  glyph U+1D42B#3291@1 0.43x0.488+0
+  glyph U+002C#1048@1 0.245x0.121+0.132
+  kern 0.1667 space:punct-ord
+  hlist 0.353x0.593+0.009 char
+    glyph U+1D461#3347@1 0.338x0.593+0.009
+    kern 0.015 italic-correction
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.2778 space:close-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 8.5242x1.4697+0.9345 leftright
+    hlist 0.469x1.4505+0.9345 left
+      ^-0.0115 glyph U+005B#1330@1 0.469x1.462+0.923
+    hlist 7.5862x1.4697+0.65 delimited
+      glyph U+2212#1197@1 0.72x0.293+0
+      kern 0.1667 space:ord-inner
+      hlist 1.565x1.4697+0.65 frac
+        kern 0.12 nulldelimiter
+        vlist 1.325x1.4697+0.65 fraction
+          @0,0.258 rule 1.325x0.034+0.034 fraction-rule
+          @0.1696,0.64 hlist 0.9858x0.8297+0.01 numerator
+          @0.1696,0.64   hlist 0.9858x0.8297+0.01 scripts
+          @0.1696,0.64     glyph U+210F#1225@1 0.569x0.706+0.01
+          @0.1696,0.64     kern 0.01 italic-correction
+          @0.1696,0.64     ^0.36 hlist 0.3668x0.4697+0 superscript
+          @0.1696,0.64     ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+          @0.1696,0.64     kern 0.04 space-after-script
+          @0,-0.64 hlist 1.325x0.644+0.01 denominator
+          @0,-0.64   glyph U+0032#1139@1 0.495x0.644+0
+          @0,-0.64   glyph U+1D45A#3340@1 0.83x0.479+0.01
+        kern 0.12 nulldelimiter
+      kern 0.1667 space:inner-ord
+      hlist 1.1548x0.8297+0.013 scripts
+        glyph U+2207#1628@1 0.748x0.678+0.013
+        kern 0 italic-correction
+        ^0.36 hlist 0.3668x0.4697+0 superscript
+        ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+        kern 0.04 space-after-script
+      kern 0.2222 space:ord-bin
+      glyph U+002B#1196@1 0.72x0.558+0.04
+      kern 0.2222 space:bin-ord
+      hlist 0.74x0.657+0.005 char
+        glyph U+1D449#3321@1 0.64x0.657+0.005
+        kern 0.1 italic-correction
+      glyph U+0028#1064@1 0.357x0.736+0.196
+      glyph U+1D42B#3291@1 0.43x0.488+0
+      glyph U+002C#1048@1 0.245x0.121+0.132
+      kern 0.1667 space:punct-ord
+      hlist 0.353x0.593+0.009 char
+        glyph U+1D461#3347@1 0.338x0.593+0.009
+        kern 0.015 italic-correction
+      glyph U+0029#1065@1 0.357x0.736+0.196
+    hlist 0.469x1.4505+0.9345 right
+      ^-0.0115 glyph U+005D#1342@1 0.469x1.462+0.923
+  kern 0.1667 space:inner-ord
+  glyph U+03A8#867@1 0.72x0.657+0
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  glyph U+1D42B#3291@1 0.43x0.488+0
+  glyph U+002C#1048@1 0.245x0.121+0.132
+  kern 0.1667 space:punct-ord
+  hlist 0.353x0.593+0.009 char
+    glyph U+1D461#3347@1 0.338x0.593+0.009
+    kern 0.015 italic-correction
+  glyph U+0029#1065@1 0.357x0.736+0.196
+
+== display: a^2 + b^2 = c^2
+hlist 5.1524x0.8297+0.04 formula
+  hlist 0.9618x0.8297+0.012 scripts
+    glyph U+1D44E#3326@1 0.555x0.479+0.012
+    kern 0 italic-correction
+    ^0.36 hlist 0.3668x0.4697+0 superscript
+    ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.04 space-after-script
+  kern 0.2222 space:ord-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-ord
+  hlist 0.9298x0.8297+0.012 scripts
+    glyph U+1D44F#3327@1 0.518x0.705+0.012
+    kern 0.005 italic-correction
+    ^0.36 hlist 0.3668x0.4697+0 superscript
+    ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.04 space-after-script
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-ord
+  hlist 0.8208x0.8297+0.012 scripts
+    glyph U+1D450#3328@1 0.414x0.479+0.012
+    kern 0 italic-correction
+    ^0.36 hlist 0.3668x0.4697+0 superscript
+    ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.04 space-after-script
+
+== display: \varphi = \frac{1 + \sqrt{5}}{2} = 1 + \cfrac{1}{1 + \cfrac{1}{1 + \cdots}}
+hlist 12.7579x1.707+1.885 formula
+  glyph U+1D711#4036@1 0.607x0.49+0.217
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 3.1884x1.707+0.64 frac
+    kern 0.12 nulldelimiter
+    vlist 2.9484x1.707+0.64 fraction
+      @0,0.258 rule 2.9484x0.034+0.034 fraction-rule
+      @0,0.6505 hlist 2.9484x1.0565+0.2085 numerator
+      @0,0.6505   glyph U+0031#1138@1 0.495x0.639+0
+      @0,0.6505   kern 0.2222 space:ord-bin
+      @0,0.6505   glyph U+002B#1196@1 0.72x0.558+0.04
+      @0,0.6505   kern 0.2222 space:bin-ord
+      @0,0.6505   hlist 1.289x1.0565+0.2085 radical
+      @0,0.6505     ^0.0565 glyph U+221A#1657@1 0.794x0.922+0.265
+      @0,0.6505     vlist 0.495x1.0565+0.013 radical-body
+      @0,0.6505       @0,0 hlist 0.495x0.63+0.013 radicand
+      @0,0.6505       @0,0   glyph U+0035#1142@1 0.495x0.63+0.013
+      @0,0.6505       @0,0.9105 rule 0.495x0.068+0 radical-rule
+      @0,0.6505       @0,1.0565 kern 0
+      @1.2267,-0.64 hlist 0.495x0.644+0 denominator
+      @1.2267,-0.64   glyph U+0032#1139@1 0.495x0.644+0
+    kern 0.12 nulldelimiter
+  kern 0.2778 space:inner-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-ord
+  glyph U+0031#1138@1 0.495x0.639+0
+  kern 0.2222 space:ord-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-inner
+  hlist 4.7519x1.279+1.885 frac
+    kern 0.12 nulldelimiter
+    vlist 4.5119x1.279+1.885 fraction
+      @0,0.258 rule 4.5119x0.034+0.034 fraction-rule
+      @2.0084,0.64 hlist 0.495x0.639+0 numerator
+      @2.0084,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-1.205 hlist 4.5119x1.279+0.68 denominator
+      @0,-1.205   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-1.205   kern 0.2222 space:ord-bin
+      @0,-1.205   glyph U+002B#1196@1 0.72x0.558+0.04
+      @0,-1.205   kern 0.2222 space:bin-inner
+      @0,-1.205   hlist 2.8524x1.279+0.68 frac
+      @0,-1.205     kern 0.12 nulldelimiter
+      @0,-1.205     vlist 2.6124x1.279+0.68 fraction
+      @0,-1.205       @0,0.258 rule 2.6124x0.034+0.034 fraction-rule
+      @0,-1.205       @1.0587,0.64 hlist 0.495x0.639+0 numerator
+      @0,-1.205       @1.0587,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-1.205       @0,-0.64 hlist 2.6124x0.639+0.04 denominator
+      @0,-1.205       @0,-0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-1.205       @0,-0.64   kern 0.2222 space:ord-bin
+      @0,-1.205       @0,-0.64   glyph U+002B#1196@1 0.72x0.558+0.04
+      @0,-1.205       @0,-0.64   kern 0.2222 space:bin-ord
+      @0,-1.205       @0,-0.64   glyph U+22EF#1986@1 0.953x0.318+0
+      @0,-1.205     kern 0.12 nulldelimiter
+    kern 0.12 nulldelimiter
+
+== display: e = \lim_{n \to \infty} \left(1 + \frac{1}{n}\right)^n
+hlist 7.615x1.4109+0.695 formula
+  glyph U+1D452#3330@1 0.424x0.479+0.012
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-op
+  vlist 1.8865x0.706+0.677 limits
+    @0.2332,0 hlist 1.42x0.706+0 operator-name
+    @0.2332,0   glyph U+006C#267@1 0.283x0.706+0
+    @0.2332,0   glyph U+0069#263@1 0.285x0.673+0
+    @0.2332,0   glyph U+006D#268@1 0.852x0.485+0
+    @0,-0.67 hlist 1.8865x0.3661+0.007 subscript
+    @0,-0.67   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    @0,-0.67   glyph U+2192#6096@0.7 0.7028x0.3661+0
+    @0,-0.67   glyph U+221E#6126@0.7 0.7259x0.3283+0
+  kern 0.1667 space:op-inner
+  hlist 3.8622x1.4109+0.695 scripts
+    hlist 3.3644x1.279+0.695 leftright
+      hlist 0.45x1.211+0.695 left
+        ^-0.012 glyph U+0028#1304@1 0.45x1.223+0.683
+      hlist 2.4644x1.279+0.65 delimited
+        glyph U+0031#1138@1 0.495x0.639+0
+        kern 0.2222 space:ord-bin
+        glyph U+002B#1196@1 0.72x0.558+0.04
+        kern 0.2222 space:bin-inner
+        hlist 0.805x1.279+0.65 frac
+          kern 0.12 nulldelimiter
+          vlist 0.565x1.279+0.65 fraction
+            @0,0.258 rule 0.565x0.034+0.034 fraction-rule
+            @0.035,0.64 hlist 0.495x0.639+0 numerator
+            @0.035,0.64   glyph U+0031#1138@1 0.495x0.639+0
+            @0,-0.64 hlist 0.565x0.479+0.01 denominator
+            @0,-0.64   glyph U+1D45B#3341@1 0.565x0.479+0.01
+          kern 0.12 nulldelimiter
+      hlist 0.45x1.211+0.695 right
+        ^-0.012 glyph U+0029#1316@1 0.45x1.223+0.683
+    kern 0 italic-correction
+    ^1.049 hlist 0.4578x0.3619+0.007 superscript
+    ^1.049   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    kern 0.04 space-after-script
+
+== display: f(x) = \sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!} (x - a)^n
+hlist 11.5809x1.5779+1.0836 formula
+  hlist 0.597x0.711+0.225 char
+    glyph U+1D453#3331@1 0.577x0.711+0.225
+    kern 0.02 italic-correction
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.2778 space:close-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-op
+  vlist 1.4042x1.5488+1.0836 limits
+    @0.1461,0 hlist 1.112x0.9205+0.4045 axis-centered
+    @0.1461,0   ^0.0015 glyph U+2211#1647@1 1.112x0.919+0.406 big-operator
+    @0.3392,1.2205 hlist 0.7259x0.3283+0 superscript
+    @0.3392,1.2205   glyph U+221E#6126@0.7 0.7259x0.3283+0
+    @0,-1.0745 hlist 1.4042x0.4683+0.0091 subscript
+    @0,-1.0745   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    @0,-1.0745   glyph U+003D#4285@0.7 0.5404x0.2989+0
+    @0,-1.0745   glyph U+0030#4273@0.7 0.406x0.4683+0.0091
+  kern 0.1667 space:op-inner
+  hlist 3.1876x1.5779+0.65 frac
+    kern 0.12 nulldelimiter
+    vlist 2.9476x1.5779+0.65 fraction
+      @0,0.258 rule 2.9476x0.034+0.034 fraction-rule
+      @0,0.667 hlist 2.9476x0.9109+0.225 numerator
+      @0,0.667   hlist 1.6786x0.9109+0.225 scripts
+      @0,0.667     glyph U+1D453#3331@1 0.577x0.711+0.225
+      @0,0.667     kern 0.02 italic-correction
+      @0,0.667     ^0.36 hlist 1.0416x0.5509+0.1435 superscript
+      @0,0.667     ^0.36   glyph U+0028#4286@0.7 0.2919x0.5509+0.1435
+      @0,0.667     ^0.36   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+      @0,0.667     ^0.36   glyph U+0029#4287@0.7 0.2919x0.5509+0.1435
+      @0,0.667     kern 0.04 space-after-script
+      @0,0.667   glyph U+0028#1064@1 0.357x0.736+0.196
+      @0,0.667   glyph U+1D44E#3326@1 0.555x0.479+0.012
+      @0,0.667   glyph U+0029#1065@1 0.357x0.736+0.196
+      @1.0498,-0.64 hlist 0.848x0.669+0.01 denominator
+      @1.0498,-0.64   glyph U+1D45B#3341@1 0.565x0.479+0.01
+      @1.0498,-0.64   glyph U+0021#1054@1 0.283x0.669+0.008
+    kern 0.12 nulldelimiter
+  kern 0.1667 space:inner-open
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  kern 0.2222 space:ord-bin
+  glyph U+2212#1197@1 0.72x0.293+0
+  kern 0.2222 space:bin-ord
+  glyph U+1D44E#3326@1 0.555x0.479+0.012
+  hlist 0.8548x0.736+0.196 scripts
+    glyph U+0029#1065@1 0.357x0.736+0.196
+    kern 0 italic-correction
+    ^0.36 hlist 0.4578x0.3619+0.007 superscript
+    ^0.36   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    kern 0.04 space-after-script
+
+== display: |x| = \begin{cases} x & \text{if } x \geq 0 \\ -x & \text{if } x < 0 \end{cases}
+hlist 8.7521x1.458+0.942 formula
+  glyph U+007C#1062@1 0.267x0.706+0.22
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  glyph U+007C#1062@1 0.267x0.706+0.22
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 6.3736x1.458+0.942 cases
+    hlist 0.458x1.4505+0.9345 axis-centered
+      ^-0.0115 glyph U+007B#1354@1 0.458x1.462+0.923
+    kern 0.17
+    hlist 5.4556x1.458+0.942 array-body
+      ^0.618 vlist 5.4556x0.84+1.56 array
+      ^0.618   @0,0 hlist 5.4556x0.84+0.36 row
+      ^0.618   @0,0   kern 0 cell-pad
+      ^0.618   @0,0   hlist 0.569x0.479+0.01 cell
+      ^0.618   @0,0     hlist 0.569x0.479+0.01 char
+      ^0.618   @0,0       glyph U+1D465#3354@1 0.559x0.479+0.01
+      ^0.618   @0,0       kern 0.01 italic-correction
+      ^0.618   @0,0   kern 0.72 cell-pad
+      ^0.618   @0,0   kern 1 column-sep
+      ^0.618   @0,0   kern 0 cell-pad
+      ^0.618   @0,0   hlist 3.1666x0.713+0.106 cell
+      ^0.618   @0,0     hlist 0.827x0.713+0 text
+      ^0.618   @0,0       glyph U+0069#263@1 0.285x0.673+0
+      ^0.618   @0,0       glyph U+0066#260@1 0.307x0.713+0
+      ^0.618   @0,0       kern 0.235 space
+      ^0.618   @0,0     hlist 0.569x0.479+0.01 char
+      ^0.618   @0,0       glyph U+1D465#3354@1 0.559x0.479+0.01
+      ^0.618   @0,0       kern 0.01 italic-correction
+      ^0.618   @0,0     kern 0.2778 space:ord-rel
+      ^0.618   @0,0     glyph U+2265#1812@1 0.72x0.623+0.106
+      ^0.618   @0,0     kern 0.2778 space:rel-ord
+      ^0.618   @0,0     glyph U+0030#1137@1 0.495x0.642+0.011
+      ^0.618   @0,0   kern 0 cell-pad
+      ^0.618   @0,-1.2 hlist 5.4556x0.84+0.36 row
+      ^0.618   @0,-1.2   kern 0 cell-pad
+      ^0.618   @0,-1.2   hlist 1.289x0.479+0.01 cell
+      ^0.618   @0,-1.2     glyph U+2212#1197@1 0.72x0.293+0
+      ^0.618   @0,-1.2     hlist 0.569x0.479+0.01 char
+      ^0.618   @0,-1.2       glyph U+1D465#3354@1 0.559x0.479+0.01
+      ^0.618   @0,-1.2       kern 0.01 italic-correction
+      ^0.618   @0,-1.2   kern 0 cell-pad
+      ^0.618   @0,-1.2   kern 1 column-sep
+      ^0.618   @0,-1.2   kern 0 cell-pad
+      ^0.618   @0,-1.2   hlist 3.1666x0.713+0.025 cell
+      ^0.618   @0,-1.2     hlist 0.827x0.713+0 text
+      ^0.618   @0,-1.2       glyph U+0069#263@1 0.285x0.673+0
+      ^0.618   @0,-1.2       glyph U+0066#260@1 0.307x0.713+0
+      ^0.618   @0,-1.2       kern 0.235 space
+      ^0.618   @0,-1.2     hlist 0.569x0.479+0.01 char
+      ^0.618   @0,-1.2       glyph U+1D465#3354@1 0.559x0.479+0.01
+      ^0.618   @0,-1.2       kern 0.01 italic-correction
+      ^0.618   @0,-1.2     kern 0.2778 space:ord-rel
+      ^0.618   @0,-1.2     glyph U+003C#1203@1 0.72x0.547+0.025
+      ^0.618   @0,-1.2     kern 0.2778 space:rel-ord
+      ^0.618   @0,-1.2     glyph U+0030#1137@1 0.495x0.642+0.011
+      ^0.618   @0,-1.2   kern 0 cell-pad
+    kern 0.17
+    kern 0.12 nulldelimiter
+
+== display: \det A = \begin{vmatrix} a & b \\ c & d \end{vmatrix} = ad - bc
+hlist 10.6142x1.458+0.942 formula
+  hlist 1.318x0.706+0.01 operator-name
+    glyph U+0064#258@1 0.539x0.706+0.008
+    glyph U+0065#259@1 0.464x0.485+0.01
+    glyph U+0074#275@1 0.315x0.61+0.01
+  kern 0.1667 space:op-ord
+  glyph U+1D434#3300@1 0.681x0.661+0
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 2.665x1.458+0.942 vmatrix
+    hlist 0.267x1.3392+0.8232 axis-centered
+      ^-0.8232 vlist 0.267x2.1624+0 assembly
+      ^-0.8232   @0,0.22 glyph U+007C#1062@1 0.267x0.706+0.22
+      ^-0.8232   @0,0.8377 glyph U+007C#1062@1 0.267x0.706+0.22
+      ^-0.8232   @0,1.4554 glyph U+007C#1062@1 0.267x0.706+0.22
+    kern 0
+    hlist 2.131x1.458+0.942 array-body
+      ^0.618 vlist 2.131x0.84+1.56 array
+      ^0.618   @0,0 hlist 2.131x0.84+0.36 row
+      ^0.618   @0,0   kern 0 cell-pad
+      ^0.618   @0,0   hlist 0.555x0.479+0.012 cell
+      ^0.618   @0,0     glyph U+1D44E#3326@1 0.555x0.479+0.012
+      ^0.618   @0,0   kern 0 cell-pad
+      ^0.618   @0,0   kern 1 column-sep
+      ^0.618   @0,0   kern 0.0265 cell-pad
+      ^0.618   @0,0   hlist 0.523x0.705+0.012 cell
+      ^0.618   @0,0     hlist 0.523x0.705+0.012 char
+      ^0.618   @0,0       glyph U+1D44F#3327@1 0.518x0.705+0.012
+      ^0.618   @0,0       kern 0.005 italic-correction
+      ^0.618   @0,0   kern 0.0265 cell-pad
+      ^0.618   @0,-1.2 hlist 2.131x0.84+0.36 row
+      ^0.618   @0,-1.2   kern 0.0705 cell-pad
+      ^0.618   @0,-1.2   hlist 0.414x0.479+0.012 cell
+      ^0.618   @0,-1.2     glyph U+1D450#3328@1 0.414x0.479+0.012
+      ^0.618   @0,-1.2   kern 0.0705 cell-pad
+      ^0.618   @0,-1.2   kern 1 column-sep
+      ^0.618   @0,-1.2   kern 0 cell-pad
+      ^0.618   @0,-1.2   hlist 0.576x0.705+0.012 cell
+      ^0.618   @0,-1.2     hlist 0.576x0.705+0.012 char
+      ^0.618   @0,-1.2       glyph U+1D451#3329@1 0.556x0.705+0.012
+      ^0.618   @0,-1.2       kern 0.02 italic-correction
+      ^0.618   @0,-1.2   kern 0 cell-pad
+    kern 0
+    hlist 0.267x1.3392+0.8232 axis-centered
+      ^-0.8232 vlist 0.267x2.1624+0 assembly
+      ^-0.8232   @0,0.22 glyph U+007C#1062@1 0.267x0.706+0.22
+      ^-0.8232   @0,0.8377 glyph U+007C#1062@1 0.267x0.706+0.22
+      ^-0.8232   @0,1.4554 glyph U+007C#1062@1 0.267x0.706+0.22
+  kern 0.2778 space:inner-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-ord
+  glyph U+1D44E#3326@1 0.555x0.479+0.012
+  hlist 0.576x0.705+0.012 char
+    glyph U+1D451#3329@1 0.556x0.705+0.012
+    kern 0.02 italic-correction
+  kern 0.2222 space:ord-bin
+  glyph U+2212#1197@1 0.72x0.293+0
+  kern 0.2222 space:bin-ord
+  hlist 0.523x0.705+0.012 char
+    glyph U+1D44F#3327@1 0.518x0.705+0.012
+    kern 0.005 italic-correction
+  glyph U+1D450#3328@1 0.414x0.479+0.012
+
+== display: \sqrt{1 + \sqrt{1 + \sqrt{1 + \sqrt{1 + x}}}}
+hlist 11.3888x2.416+0.553 formula
+  hlist 11.3888x2.416+0.553 radical
+    ^-0.288 glyph U+221A#1660@1 1.17x2.626+0.265
+    vlist 10.2188x2.416+0.4505 radical-body
+      @0,0 hlist 10.2188x1.9975+0.4505 radicand
+      @0,0   glyph U+0031#1138@1 0.495x0.639+0
+      @0,0   kern 0.2222 space:ord-bin
+      @0,0   glyph U+002B#1196@1 0.72x0.558+0.04
+      @0,0   kern 0.2222 space:bin-ord
+      @0,0   hlist 8.5593x1.9975+0.4505 radical
+      @0,0     ^-0.1855 glyph U+221A#1659@1 1.177x2.105+0.265
+      @0,0     vlist 7.3823x1.9975+0.3505 radical-body
+      @0,0       @0,0 hlist 7.3823x1.5815+0.3505 radicand
+      @0,0       @0,0   glyph U+0031#1138@1 0.495x0.639+0
+      @0,0       @0,0   kern 0.2222 space:ord-bin
+      @0,0       @0,0   glyph U+002B#1196@1 0.72x0.558+0.04
+      @0,0       @0,0   kern 0.2222 space:bin-ord
+      @0,0       @0,0   hlist 5.7229x1.5815+0.3505 radical
+      @0,0       @0,0     ^-0.0855 glyph U+221A#1658@1 1.041x1.589+0.265
+      @0,0       @0,0     vlist 4.6819x1.5815+0.175 radical-body
+      @0,0       @0,0       @0,0 hlist 4.6819x1.09+0.175 radicand
+      @0,0       @0,0       @0,0   glyph U+0031#1138@1 0.495x0.639+0
+      @0,0       @0,0       @0,0   kern 0.2222 space:ord-bin
+      @0,0       @0,0       @0,0   glyph U+002B#1196@1 0.72x0.558+0.04
+      @0,0       @0,0       @0,0   kern 0.2222 space:bin-ord
+      @0,0       @0,0       @0,0   hlist 3.0224x1.09+0.175 radical
+      @0,0       @0,0       @0,0     ^0.09 glyph U+221A#1657@1 0.794x0.922+0.265
+      @0,0       @0,0       @0,0     vlist 2.2284x1.09+0.04 radical-body
+      @0,0       @0,0       @0,0       @0,0 hlist 2.2284x0.639+0.04 radicand
+      @0,0       @0,0       @0,0       @0,0   glyph U+0031#1138@1 0.495x0.639+0
+      @0,0       @0,0       @0,0       @0,0   kern 0.2222 space:ord-bin
+      @0,0       @0,0       @0,0       @0,0   glyph U+002B#1196@1 0.72x0.558+0.04
+      @0,0       @0,0       @0,0       @0,0   kern 0.2222 space:bin-ord
+      @0,0       @0,0       @0,0       @0,0   hlist 0.569x0.479+0.01 char
+      @0,0       @0,0       @0,0       @0,0     glyph U+1D465#3354@1 0.559x0.479+0.01
+      @0,0       @0,0       @0,0       @0,0     kern 0.01 italic-correction
+      @0,0       @0,0       @0,0       @0,0.944 rule 2.2284x0.068+0 radical-rule
+      @0,0       @0,0       @0,0       @0,1.09 kern 0
+      @0,0       @0,0       @0,1.4355 rule 4.6819x0.068+0 radical-rule
+      @0,0       @0,0       @0,1.5815 kern 0
+      @0,0       @0,1.8515 rule 7.3823x0.068+0 radical-rule
+      @0,0       @0,1.9975 kern 0
+      @0,2.27 rule 10.2188x0.068+0 radical-rule
+      @0,2.416 kern 0
+
+== display: \sqrt[3]{x^3 + y^3} \neq x + y
+hlist 7.4182x1.0414+0.2236 formula
+  hlist 3.8842x1.0414+0.2236 radical
+    kern 0.065 kern-before-degree
+    ^0.4364 hlist 0.2882x0.3691+0.0072 degree
+    ^0.4364   glyph U+0033#4276@0.55 0.2882x0.3691+0.0072
+    kern -0.335 kern-after-degree
+    ^0.0414 glyph U+221A#1657@1 0.794x0.922+0.265
+    vlist 3.072x1.0414+0.22 radical-body
+      @0,0 hlist 3.072x0.7217+0.22 radicand
+      @0,0   hlist 0.9758x0.7217+0.01 scripts
+      @0,0     glyph U+1D465#3354@1 0.559x0.479+0.01
+      @0,0     kern 0.01 italic-correction
+      @0,0     ^0.252 hlist 0.3668x0.4697+0.0091 superscript
+      @0,0     ^0.252   glyph U+0033#4276@0.7 0.3668x0.4697+0.0091
+      @0,0     kern 0.04 space-after-script
+      @0,0   kern 0.2222 space:ord-bin
+      @0,0   glyph U+002B#1196@1 0.72x0.558+0.04
+      @0,0   kern 0.2222 space:bin-ord
+      @0,0   hlist 0.9318x0.7217+0.22 scripts
+      @0,0     glyph U+1D466#3355@1 0.51x0.482+0.22
+      @0,0     kern 0.015 italic-correction
+      @0,0     ^0.252 hlist 0.3668x0.4697+0.0091 superscript
+      @0,0     ^0.252   glyph U+0033#4276@0.7 0.3668x0.4697+0.0091
+      @0,0     kern 0.04 space-after-script
+      @0,0.8954 rule 3.072x0.068+0 radical-rule
+      @0,1.0414 kern 0
+  kern 0.2778 space:ord-rel
+  glyph U+2260#1805@1 0.72x0.678+0.16
+  kern 0.2778 space:rel-ord
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  kern 0.2222 space:ord-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-ord
+  hlist 0.525x0.482+0.22 char
+    glyph U+1D466#3355@1 0.51x0.482+0.22
+    kern 0.015 italic-correction
+
+== display: \Gamma(z) = \int_0^\infty t^{z-1} e^{-t}\,dt
+hlist 9.1271x1.5293+1.0841 formula
+  glyph U+0393#847@1 0.569x0.657+0
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.503x0.467+0 char
+    glyph U+1D467#3356@1 0.493x0.467+0
+    kern 0.01 italic-correction
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.2778 space:close-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-op
+  hlist 1.7979x1.5293+1.0841 scripts
+    hlist 1.032x1.431+0.915 axis-centered
+      ^0.002 glyph U+222B#1699@1 1.032x1.429+0.917 big-operator
+    kern -0.54 script-kern
+    vlist 1.2659x1.5293+1.0841 scripts
+      @0.54,1.201 hlist 0.7259x0.3283+0 superscript
+      @0.54,1.201   glyph U+221E#6126@0.7 0.7259x0.3283+0
+      @0,-1.075 hlist 0.406x0.4683+0.0091 subscript
+      @0,-1.075   glyph U+0030#4273@0.7 0.406x0.4683+0.0091
+    kern 0.04 space-after-script
+  kern 0.1667 space:op-ord
+  hlist 1.7055x0.8269+0.009 scripts
+    glyph U+1D461#3347@1 0.338x0.593+0.009
+    kern 0.015 italic-correction
+    ^0.36 hlist 1.3125x0.4669+0 superscript
+    ^0.36   hlist 0.4158x0.3584+0 char
+    ^0.36     glyph U+1D467#4452@0.7 0.4088x0.3584+0
+    ^0.36     kern 0.007 italic-correction
+    ^0.36   glyph U+2212#4284@0.7 0.5404x0.2135+0
+    ^0.36   glyph U+0031#4274@0.7 0.3563x0.4669+0
+    kern 0.04 space-after-script
+  hlist 1.2998x0.8059+0.012 scripts
+    glyph U+1D452#3330@1 0.424x0.479+0.012
+    kern 0 italic-correction
+    ^0.36 hlist 0.8358x0.4459+0.0063 superscript
+    ^0.36   glyph U+2212#4284@0.7 0.5404x0.2135+0
+    ^0.36   hlist 0.2954x0.4459+0.0063 char
+    ^0.36     glyph U+1D461#4443@0.7 0.2849x0.4459+0.0063
+    ^0.36     kern 0.0105 italic-correction
+    kern 0.04 space-after-script
+  kern 0.1667 space
+  hlist 0.576x0.705+0.012 char
+    glyph U+1D451#3329@1 0.556x0.705+0.012
+    kern 0.02 italic-correction
+  hlist 0.353x0.593+0.009 char
+    glyph U+1D461#3347@1 0.338x0.593+0.009
+    kern 0.015 italic-correction
+
+== display: \zeta(s) = \sum_{n=1}^\infty \frac{1}{n^s} = \prod_{p} \frac{1}{1 - p^{-s}}
+hlist 11.8208x1.5488+1.2387 formula
+  hlist 0.498x0.75+0.22 char
+    glyph U+1D701#4020@1 0.478x0.75+0.22
+    kern 0.02 italic-correction
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  glyph U+1D460#3346@1 0.386x0.479+0.011
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.2778 space:close-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-op
+  vlist 1.3545x1.5488+1.0815 limits
+    @0.1212,0 hlist 1.112x0.9205+0.4045 axis-centered
+    @0.1212,0   ^0.0015 glyph U+2211#1647@1 1.112x0.919+0.406 big-operator
+    @0.3143,1.2205 hlist 0.7259x0.3283+0 superscript
+    @0.3143,1.2205   glyph U+221E#6126@0.7 0.7259x0.3283+0
+    @0,-1.0745 hlist 1.3545x0.4669+0.007 subscript
+    @0,-1.0745   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    @0,-1.0745   glyph U+003D#4285@0.7 0.5404x0.2989+0
+    @0,-1.0745   glyph U+0031#4274@0.7 0.3563x0.4669+0
+  kern 0.1667 space:op-inner
+  hlist 1.167x1.279+0.65 frac
+    kern 0.12 nulldelimiter
+    vlist 0.927x1.279+0.65 fraction
+      @0,0.258 rule 0.927x0.034+0.034 fraction-rule
+      @0.216,0.64 hlist 0.495x0.639+0 numerator
+      @0.216,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-0.64 hlist 0.927x0.6139+0.01 denominator
+      @0,-0.64   hlist 0.927x0.6139+0.01 scripts
+      @0,-0.64     glyph U+1D45B#3341@1 0.565x0.479+0.01
+      @0,-0.64     kern 0 italic-correction
+      @0,-0.64     ^0.252 hlist 0.322x0.3619+0.0091 superscript
+      @0,-0.64     ^0.252   glyph U+1D460#4442@0.7 0.322x0.3619+0.0091
+      @0,-0.64     kern 0.04 space-after-script
+    kern 0.12 nulldelimiter
+  kern 0.2778 space:inner-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-op
+  vlist 1.417x0.923+1.2387 limits
+    @0,0 hlist 1.417x0.923+0.407 axis-centered
+    @0,0   ^0.004 glyph U+220F#1641@1 1.417x0.919+0.411 big-operator
+    @0.4964,-1.077 hlist 0.4242x0.3619+0.1617 subscript
+    @0.4964,-1.077   glyph U+1D45D#4439@0.7 0.4242x0.3619+0.1617
+  kern 0.1667 space:op-inner
+  hlist 3.3998x1.279+0.86 frac
+    kern 0.12 nulldelimiter
+    vlist 3.1598x1.279+0.86 fraction
+      @0,0.258 rule 3.1598x0.034+0.034 fraction-rule
+      @1.3324,0.64 hlist 0.495x0.639+0 numerator
+      @1.3324,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-0.64 hlist 3.1598x0.639+0.22 denominator
+      @0,-0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-0.64   kern 0.2222 space:ord-bin
+      @0,-0.64   glyph U+2212#1197@1 0.72x0.293+0
+      @0,-0.64   kern 0.2222 space:bin-ord
+      @0,-0.64   hlist 1.5004x0.6139+0.22 scripts
+      @0,-0.64     glyph U+1D45D#3343@1 0.598x0.479+0.22
+      @0,-0.64     kern 0 italic-correction
+      @0,-0.64     ^0.252 hlist 0.8624x0.3619+0.0091 superscript
+      @0,-0.64     ^0.252   glyph U+2212#4284@0.7 0.5404x0.2135+0
+      @0,-0.64     ^0.252   glyph U+1D460#4442@0.7 0.322x0.3619+0.0091
+      @0,-0.64     kern 0.04 space-after-script
+    kern 0.12 nulldelimiter
+
+== display: f(x) = \frac{1}{\sigma\sqrt{2\pi}} e^{-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^2}
+hlist 9.744x1.5095+1.191 formula
+  hlist 0.597x0.711+0.225 char
+    glyph U+1D453#3331@1 0.577x0.711+0.225
+    kern 0.02 italic-correction
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.2778 space:close-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 2.733x1.279+1.191 frac
+    kern 0.12 nulldelimiter
+    vlist 2.493x1.279+1.191 fraction
+      @0,0.258 rule 2.493x0.034+0.034 fraction-rule
+      @0.999,0.64 hlist 0.495x0.639+0 numerator
+      @0.999,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-0.9915 hlist 2.493x1.0655+0.1995 denominator
+      @0,-0.9915   glyph U+1D70E#4033@1 0.57x0.473+0.014
+      @0,-0.9915   hlist 1.923x1.0655+0.1995 radical
+      @0,-0.9915     ^0.0655 glyph U+221A#1657@1 0.794x0.922+0.265
+      @0,-0.9915     vlist 1.129x1.0655+0.009 radical-body
+      @0,-0.9915       @0,0 hlist 1.129x0.644+0.009 radicand
+      @0,-0.9915       @0,0   glyph U+0032#1139@1 0.495x0.644+0
+      @0,-0.9915       @0,0   glyph U+1D70B#4030@1 0.634x0.473+0.009
+      @0,-0.9915       @0,0.9195 rule 1.129x0.068+0 radical-rule
+      @0,-0.9915       @0,1.0655 kern 0
+    kern 0.12 nulldelimiter
+  kern 0.1667 space:inner-ord
+  hlist 3.6888x1.5095+0.012 scripts
+    glyph U+1D452#3330@1 0.424x0.479+0.012
+    kern 0 italic-correction
+    ^0.5377 hlist 3.2248x0.9717+0.4178 superscript
+    ^0.5377   glyph U+2212#4284@0.7 0.5404x0.2135+0
+    ^0.5377   hlist 0.4562x0.7764+0.4095 frac
+    ^0.5377     kern 0.084 nulldelimiter
+    ^0.5377     vlist 0.2882x0.7764+0.4095 fraction
+    ^0.5377       @0,0.1806 rule 0.2882x0.0238+0.0238 fraction-rule
+    ^0.5377       @0.0041,0.4095 hlist 0.28x0.3669+0 numerator
+    ^0.5377       @0.0041,0.4095   glyph U+0031#4274@0.55 0.28x0.3669+0
+    ^0.5377       @0,-0.4095 hlist 0.2882x0.3691+0 denominator
+    ^0.5377       @0,-0.4095   glyph U+0032#4275@0.55 0.2882x0.3691+0
+    ^0.5377     kern 0.084 nulldelimiter
+    ^0.5377   hlist 2.2282x0.9717+0.4178 scripts
+    ^0.5377     hlist 1.912x0.7637+0.4178 leftright
+    ^0.5377       hlist 0.2989x0.7637+0.4025 left
+    ^0.5377         ^-0.0084 glyph U+0028#1303@0.7 0.2989x0.7721+0.3941
+    ^0.5377       hlist 1.3142x0.6944+0.4178 delimited
+    ^0.5377         hlist 1.3142x0.6944+0.4178 frac
+    ^0.5377           kern 0.084 nulldelimiter
+    ^0.5377           vlist 1.1462x0.6944+0.4178 fraction
+    ^0.5377             @0,0.1806 rule 1.1462x0.0238+0.0238 fraction-rule
+    ^0.5377             @0,0.4095 hlist 1.1462x0.2849+0.1265 numerator
+    ^0.5377             @0,0.4095   hlist 0.3548x0.2844+0.0055 char
+    ^0.5377             @0,0.4095     glyph U+1D465#4450@0.55 0.3493x0.2844+0.0055
+    ^0.5377             @0,0.4095     kern 0.0055 italic-correction
+    ^0.5377             @0,0.4095   glyph U+2212#4284@0.55 0.4246x0.1678+0
+    ^0.5377             @0,0.4095   glyph U+1D707#4491@0.55 0.3669x0.2849+0.1265
+    ^0.5377             @0.3913,-0.4095 hlist 0.3636x0.2849+0.0083 denominator
+    ^0.5377             @0.3913,-0.4095   glyph U+1D70E#4497@0.55 0.3636x0.2849+0.0083
+    ^0.5377           kern 0.084 nulldelimiter
+    ^0.5377       hlist 0.2989x0.7637+0.4025 right
+    ^0.5377         ^-0.0084 glyph U+0029#1315@0.7 0.2989x0.7721+0.3941
+    ^0.5377     kern 0 italic-correction
+    ^0.5377     ^0.6027 hlist 0.2882x0.3691+0 superscript
+    ^0.5377     ^0.6027   glyph U+0032#4275@0.55 0.2882x0.3691+0
+    ^0.5377     kern 0.028 space-after-script
+    kern 0.04 space-after-script
+
+== display: P(A \mid B) = \frac{P(B \mid A)\, P(A)}{P(B)}
+hlist 10.5803x1.376+0.858 formula
+  hlist 0.604x0.657+0 char
+    glyph U+1D443#3315@1 0.569x0.657+0
+    kern 0.035 italic-correction
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  glyph U+1D434#3300@1 0.681x0.661+0
+  kern 0.2778 space:ord-rel
+  glyph U+2223#1684@1 0.272x0.706+0.194
+  kern 0.2778 space:rel-ord
+  hlist 0.623x0.657+0 char
+    glyph U+1D435#3301@1 0.593x0.657+0
+    kern 0.03 italic-correction
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.2778 space:close-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 5.8552x1.376+0.858 frac
+    kern 0.12 nulldelimiter
+    vlist 5.6152x1.376+0.858 fraction
+      @0,0.258 rule 5.6152x0.034+0.034 fraction-rule
+      @0,0.64 hlist 5.6152x0.736+0.196 numerator
+      @0,0.64   hlist 0.604x0.657+0 char
+      @0,0.64     glyph U+1D443#3315@1 0.569x0.657+0
+      @0,0.64     kern 0.035 italic-correction
+      @0,0.64   glyph U+0028#1064@1 0.357x0.736+0.196
+      @0,0.64   hlist 0.623x0.657+0 char
+      @0,0.64     glyph U+1D435#3301@1 0.593x0.657+0
+      @0,0.64     kern 0.03 italic-correction
+      @0,0.64   kern 0.2778 space:ord-rel
+      @0,0.64   glyph U+2223#1684@1 0.272x0.706+0.194
+      @0,0.64   kern 0.2778 space:rel-ord
+      @0,0.64   glyph U+1D434#3300@1 0.681x0.661+0
+      @0,0.64   glyph U+0029#1065@1 0.357x0.736+0.196
+      @0,0.64   kern 0.1667 space
+      @0,0.64   hlist 0.604x0.657+0 char
+      @0,0.64     glyph U+1D443#3315@1 0.569x0.657+0
+      @0,0.64     kern 0.035 italic-correction
+      @0,0.64   glyph U+0028#1064@1 0.357x0.736+0.196
+      @0,0.64   glyph U+1D434#3300@1 0.681x0.661+0
+      @0,0.64   glyph U+0029#1065@1 0.357x0.736+0.196
+      @1.8371,-0.662 hlist 1.941x0.736+0.196 denominator
+      @1.8371,-0.662   hlist 0.604x0.657+0 char
+      @1.8371,-0.662     glyph U+1D443#3315@1 0.569x0.657+0
+      @1.8371,-0.662     kern 0.035 italic-correction
+      @1.8371,-0.662   glyph U+0028#1064@1 0.357x0.736+0.196
+      @1.8371,-0.662   hlist 0.623x0.657+0 char
+      @1.8371,-0.662     glyph U+1D435#3301@1 0.593x0.657+0
+      @1.8371,-0.662     kern 0.03 italic-correction
+      @1.8371,-0.662   glyph U+0029#1065@1 0.357x0.736+0.196
+    kern 0.12 nulldelimiter
+
+== display: f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}
+hlist 12.0789x1.403+0.6791 formula
+  hlist 0.8862x0.7289+0.225 scripts
+    glyph U+1D453#3331@1 0.577x0.711+0.225
+    kern 0.02 italic-correction
+    ^0.36 hlist 0.2492x0.3689+0 superscript
+    ^0.36   glyph U+2032#4515@0.7 0.2492x0.3689+0
+    kern 0.04 space-after-script
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.2778 space:close-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-op
+  vlist 1.5596x0.706+0.6791 limits
+    @0.0698,0 hlist 1.42x0.706+0 operator-name
+    @0.0698,0   glyph U+006C#267@1 0.283x0.706+0
+    @0.0698,0   glyph U+0069#263@1 0.285x0.673+0
+    @0.0698,0   glyph U+006D#268@1 0.852x0.485+0
+    @0,-0.67 hlist 1.5596x0.5229+0.0091 subscript
+    @0,-0.67   glyph U+210E#4429@0.7 0.4508x0.5229+0.007
+    @0,-0.67   glyph U+2192#6096@0.7 0.7028x0.3661+0
+    @0,-0.67   glyph U+0030#4273@0.7 0.406x0.4683+0.0091
+  kern 0.1667 space:op-inner
+  hlist 6.9079x1.403+0.65 frac
+    kern 0.12 nulldelimiter
+    vlist 6.6679x1.403+0.65 fraction
+      @0,0.258 rule 6.6679x0.034+0.034 fraction-rule
+      @0,0.667 hlist 6.6679x0.736+0.225 numerator
+      @0,0.667   hlist 0.597x0.711+0.225 char
+      @0,0.667     glyph U+1D453#3331@1 0.577x0.711+0.225
+      @0,0.667     kern 0.02 italic-correction
+      @0,0.667   glyph U+0028#1064@1 0.357x0.736+0.196
+      @0,0.667   hlist 0.569x0.479+0.01 char
+      @0,0.667     glyph U+1D465#3354@1 0.559x0.479+0.01
+      @0,0.667     kern 0.01 italic-correction
+      @0,0.667   kern 0.2222 space:ord-bin
+      @0,0.667   glyph U+002B#1196@1 0.72x0.558+0.04
+      @0,0.667   kern 0.2222 space:bin-ord
+      @0,0.667   hlist 0.579x0.706+0.01 char
+      @0,0.667     glyph U+210E#1224@1 0.569x0.706+0.01
+      @0,0.667     kern 0.01 italic-correction
+      @0,0.667   glyph U+0029#1065@1 0.357x0.736+0.196
+      @0,0.667   kern 0.2222 space:close-bin
+      @0,0.667   glyph U+2212#1197@1 0.72x0.293+0
+      @0,0.667   kern 0.2222 space:bin-ord
+      @0,0.667   hlist 0.597x0.711+0.225 char
+      @0,0.667     glyph U+1D453#3331@1 0.577x0.711+0.225
+      @0,0.667     kern 0.02 italic-correction
+      @0,0.667   glyph U+0028#1064@1 0.357x0.736+0.196
+      @0,0.667   hlist 0.569x0.479+0.01 char
+      @0,0.667     glyph U+1D465#3354@1 0.559x0.479+0.01
+      @0,0.667     kern 0.01 italic-correction
+      @0,0.667   glyph U+0029#1065@1 0.357x0.736+0.196
+      @3.0444,-0.64 hlist 0.579x0.706+0.01 denominator
+      @3.0444,-0.64   hlist 0.579x0.706+0.01 char
+      @3.0444,-0.64     glyph U+210E#1224@1 0.569x0.706+0.01
+      @3.0444,-0.64     kern 0.01 italic-correction
+    kern 0.12 nulldelimiter
+
+== display: \int_{\partial \Omega} \omega = \int_{\Omega} d\omega
+hlist 6.2223x1.431+1.0855 formula
+  hlist 1.5792x1.431+1.0855 scripts
+    hlist 1.032x1.431+0.915 axis-centered
+      ^0.002 glyph U+222B#1699@1 1.032x1.429+0.917 big-operator
+    kern -0.54 script-kern
+    ^-1.075 hlist 1.0472x0.5152+0.0105 subscript
+    ^-1.075   hlist 0.441x0.5152+0.0105 char
+    ^-1.075     glyph U+1D715#4505@0.7 0.4305x0.5152+0.0105
+    ^-1.075     kern 0.0105 italic-correction
+    ^-1.075   glyph U+03A9#4369@0.7 0.6062x0.5012+0
+    kern 0.04 space-after-script
+  kern 0.1667 space:op-ord
+  glyph U+1D714#4039@1 0.66x0.477+0.011
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-op
+  hlist 1.1382x1.431+1.075 scripts
+    hlist 1.032x1.431+0.915 axis-centered
+      ^0.002 glyph U+222B#1699@1 1.032x1.429+0.917 big-operator
+    kern -0.54 script-kern
+    ^-1.075 hlist 0.6062x0.5012+0 subscript
+    ^-1.075   glyph U+03A9#4369@0.7 0.6062x0.5012+0
+    kern 0.04 space-after-script
+  kern 0.1667 space:op-ord
+  hlist 0.576x0.705+0.012 char
+    glyph U+1D451#3329@1 0.556x0.705+0.012
+    kern 0.02 italic-correction
+  glyph U+1D714#4039@1 0.66x0.477+0.011
+
+== display: \iiint_V (\nabla \cdot \mathbf{F})\,dV = \iint_{S} \mathbf{F} \cdot \mathbf{n}\,dS
+hlist 12.4952x1.431+1.0862 formula
+  hlist 2.0333x1.431+1.0792 scripts
+    hlist 1.946x1.431+0.915 axis-centered
+      ^0.002 glyph U+222D#1711@1 1.946x1.429+0.917 big-operator
+    kern -0.54 script-kern
+    ^-1.075 hlist 0.5873x0.4921+0.0042 subscript
+    ^-1.075   hlist 0.5873x0.4921+0.0042 char
+    ^-1.075     glyph U+1D449#4416@0.7 0.5103x0.4921+0.0042
+    ^-1.075     kern 0.077 italic-correction
+    kern 0.04 space-after-script
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  glyph U+2207#1628@1 0.748x0.678+0.013
+  kern 0.2222 space:ord-bin
+  glyph U+22C5#1938@1 0.293x0.32+0
+  kern 0.2222 space:bin-ord
+  glyph U+1D405#3251@1 0.618x0.657+0
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.1667 space
+  hlist 0.576x0.705+0.012 char
+    glyph U+1D451#3329@1 0.556x0.705+0.012
+    kern 0.02 italic-correction
+  hlist 0.74x0.657+0.005 char
+    glyph U+1D449#3321@1 0.64x0.657+0.005
+    kern 0.1 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-op
+  hlist 1.4265x1.431+1.0862 scripts
+    hlist 1.489x1.431+0.915 axis-centered
+      ^0.002 glyph U+222C#1705@1 1.489x1.429+0.917 big-operator
+    kern -0.54 script-kern
+    ^-1.075 hlist 0.4375x0.5005+0.0112 subscript
+    ^-1.075   hlist 0.4375x0.5005+0.0112 char
+    ^-1.075     glyph U+1D446#4413@0.7 0.4165x0.5005+0.0112
+    ^-1.075     kern 0.021 italic-correction
+    kern 0.04 space-after-script
+  kern 0.1667 space:op-ord
+  glyph U+1D405#3251@1 0.618x0.657+0
+  kern 0.2222 space:ord-bin
+  glyph U+22C5#1938@1 0.293x0.32+0
+  kern 0.2222 space:bin-ord
+  glyph U+1D427#3287@1 0.631x0.485+0
+  kern 0.1667 space
+  hlist 0.576x0.705+0.012 char
+    glyph U+1D451#3329@1 0.556x0.705+0.012
+    kern 0.02 italic-correction
+  hlist 0.564x0.667+0.015 char
+    glyph U+1D446#3318@1 0.534x0.667+0.015
+    kern 0.03 italic-correction
+
+== display: \mathbb{Q} = \left\{ \frac{p}{q} \;\middle|\; p \in \mathbb{Z},\ q \in \mathbb{N} \right\}
+hlist 10.2289x1.3305+0.86 formula
+  glyph U+211A#1233@1 0.751x0.669+0.065
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 8.2023x1.3305+0.86 leftright
+    hlist 0.437x1.3305+0.8145 left
+      ^-0.0115 glyph U+007B#1353@1 0.437x1.342+0.803
+    hlist 1.1158x1.141+0.86 delimited
+      hlist 0.838x1.141+0.86 frac
+        kern 0.12 nulldelimiter
+        vlist 0.598x1.141+0.86 fraction
+          @0,0.258 rule 0.598x0.034+0.034 fraction-rule
+          @0,0.662 hlist 0.598x0.479+0.22 numerator
+          @0,0.662   glyph U+1D45D#3343@1 0.598x0.479+0.22
+          @0.0405,-0.64 hlist 0.517x0.479+0.22 denominator
+          @0.0405,-0.64   glyph U+1D45E#3344@1 0.517x0.479+0.22
+        kern 0.12 nulldelimiter
+      kern 0.2778 space
+    hlist 0.267x1.2653+0.7493 middle
+      ^-0.7493 vlist 0.267x2.0146+0 assembly
+      ^-0.7493   @0,0.22 glyph U+007C#1062@1 0.267x0.706+0.22
+      ^-0.7493   @0,0.7638 glyph U+007C#1062@1 0.267x0.706+0.22
+      ^-0.7493   @0,1.3076 glyph U+007C#1062@1 0.267x0.706+0.22
+    hlist 5.9456x0.657+0.22 delimited
+      kern 0.2778 space
+      glyph U+1D45D#3343@1 0.598x0.479+0.22
+      kern 0.2778 space:ord-rel
+      glyph U+2208#1629@1 0.72x0.543+0.026
+      kern 0.2778 space:rel-ord
+      glyph U+2124#1238@1 0.648x0.657+0
+      glyph U+002C#1048@1 0.245x0.121+0.132
+      kern 0.25 space
+      kern 0.1667 space:punct-ord
+      glyph U+1D45E#3344@1 0.517x0.479+0.22
+      kern 0.2778 space:ord-rel
+      glyph U+2208#1629@1 0.72x0.543+0.026
+      kern 0.2778 space:rel-ord
+      glyph U+2115#1230@1 0.692x0.657+0
+    hlist 0.437x1.3305+0.8145 right
+      ^-0.0115 glyph U+007D#1365@1 0.437x1.342+0.803
+
+== display: \Biggl( \biggl( \Bigl( \bigl( x \bigr) \Bigr) \biggr) \Biggr)
+hlist 3.799x1.211+0.695 formula
+  hlist 0.45x1.211+0.695 axis-centered
+    ^-0.012 glyph U+0028#1304@1 0.45x1.223+0.683
+  hlist 0.427x1.091+0.575 axis-centered
+    ^-0.012 glyph U+0028#1303@1 0.427x1.103+0.563
+  hlist 0.381x0.851+0.335 axis-centered
+    ^-0.012 glyph U+0028#1301@1 0.381x0.863+0.323
+  hlist 0.357x0.724+0.208 axis-centered
+    ^-0.012 glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  hlist 0.357x0.724+0.208 axis-centered
+    ^-0.012 glyph U+0029#1065@1 0.357x0.736+0.196
+  hlist 0.381x0.851+0.335 axis-centered
+    ^-0.012 glyph U+0029#1313@1 0.381x0.863+0.323
+  hlist 0.427x1.091+0.575 axis-centered
+    ^-0.012 glyph U+0029#1315@1 0.427x1.103+0.563
+  hlist 0.45x1.211+0.695 axis-centered
+    ^-0.012 glyph U+0029#1316@1 0.45x1.223+0.683
+
+== display: \left( \frac{\frac{a}{b}}{\frac{c}{d}} \right) \left[ \sum_{i=1}^{n} \frac{x_i}{\sqrt{y_i}} \right]
+hlist 6.368x1.983+1.4677 formula
+  hlist 2.0936x1.983+1.4677 leftright
+    hlist 0.587x1.928+1.412 left
+      ^-0.012 glyph U+0028#1310@1 0.587x1.94+1.4
+    hlist 0.9196x1.983+1.4677 delimited
+      hlist 0.9196x1.983+1.4677 frac
+        kern 0.12 nulldelimiter
+        vlist 0.6796x1.983+1.4677 fraction
+          @0,0.258 rule 0.6796x0.034+0.034 fraction-rule
+          @0.0066,1.0361 hlist 0.6663x0.9469+0.5941 numerator
+          @0.0066,1.0361   hlist 0.6663x0.9469+0.5941 frac
+          @0.0066,1.0361     kern 0.12 nulldelimiter
+          @0.0066,1.0361     vlist 0.4263x0.9469+0.5941 fraction
+          @0.0066,1.0361       @0,0.258 rule 0.4263x0.034+0.034 fraction-rule
+          @0.0066,1.0361       @0,0.585 hlist 0.4263x0.3619+0.0098 numerator
+          @0.0066,1.0361       @0,0.585   glyph U+1D44E#4421@0.7 0.4263x0.3619+0.0098
+          @0.0066,1.0361       @0.006,-0.585 hlist 0.4144x0.5222+0.0091 denominator
+          @0.0066,1.0361       @0.006,-0.585   glyph U+1D44F#4422@0.7 0.4144x0.5222+0.0091
+          @0.0066,1.0361     kern 0.12 nulldelimiter
+          @0,-0.8729 hlist 0.6796x0.9469+0.5948 denominator
+          @0,-0.8729   hlist 0.6796x0.9469+0.5948 frac
+          @0,-0.8729     kern 0.12 nulldelimiter
+          @0,-0.8729     vlist 0.4396x0.9469+0.5948 fraction
+          @0,-0.8729       @0,0.258 rule 0.4396x0.034+0.034 fraction-rule
+          @0,-0.8729       @0.0518,0.585 hlist 0.336x0.3619+0.0098 numerator
+          @0,-0.8729       @0.0518,0.585   glyph U+1D450#4423@0.7 0.336x0.3619+0.0098
+          @0,-0.8729       @0,-0.585 hlist 0.4396x0.5222+0.0098 denominator
+          @0,-0.8729       @0,-0.585   hlist 0.4396x0.5222+0.0098 char
+          @0,-0.8729       @0,-0.585     glyph U+1D451#4424@0.7 0.4256x0.5222+0.0098
+          @0,-0.8729       @0,-0.585     kern 0.014 italic-correction
+          @0,-0.8729     kern 0.12 nulldelimiter
+        kern 0.12 nulldelimiter
+    hlist 0.587x1.928+1.412 right
+      ^-0.012 glyph U+0029#1322@1 0.587x1.94+1.4
+  kern 0.1667 space:inner-inner
+  hlist 4.1078x1.5824+1.191 leftright
+    hlist 0.488x1.5705+1.0545 left
+      ^-0.0115 glyph U+005B#1331@1 0.488x1.582+1.043
+    hlist 3.1318x1.5824+1.191 delimited
+      vlist 1.1389x1.5824+1.0808 limits
+        @0.0134,0 hlist 1.112x0.9205+0.4045 axis-centered
+        @0.0134,0   ^0.0015 glyph U+2211#1647@1 1.112x0.919+0.406 big-operator
+        @0.3406,1.2205 hlist 0.4578x0.3619+0.007 superscript
+        @0.3406,1.2205   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+        @0,-1.0745 hlist 1.1389x0.5033+0.0063 subscript
+        @0,-1.0745   hlist 0.2422x0.5033+0.0063 char
+        @0,-1.0745     glyph U+1D456#4430@0.7 0.2282x0.5033+0.0063
+        @0,-1.0745     kern 0.014 italic-correction
+        @0,-1.0745   glyph U+003D#4285@0.7 0.5404x0.2989+0
+        @0,-1.0745   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      kern 0.1667 space:op-inner
+      hlist 1.8262x1.1373+1.191 frac
+        kern 0.12 nulldelimiter
+        vlist 1.5862x1.1373+1.191 fraction
+          @0,0.258 rule 1.5862x0.034+0.034 fraction-rule
+          @0.3725,0.6583 hlist 0.8412x0.479+0.2163 numerator
+          @0.3725,0.6583   hlist 0.8412x0.479+0.2163 scripts
+          @0.3725,0.6583     glyph U+1D465#3354@1 0.559x0.479+0.01
+          @0.3725,0.6583     kern 0 script-kern
+          @0.3725,0.6583     ^-0.21 hlist 0.2422x0.5033+0.0063 subscript
+          @0.3725,0.6583     ^-0.21   hlist 0.2422x0.5033+0.0063 char
+          @0.3725,0.6583     ^-0.21     glyph U+1D456#4430@0.7 0.2282x0.5033+0.0063
+          @0.3725,0.6583     ^-0.21     kern 0.014 italic-correction
+          @0.3725,0.6583     kern 0.04 space-after-script
+          @0,-0.805 hlist 1.5862x0.879+0.386 denominator
+          @0,-0.805   hlist 1.5862x0.879+0.386 radical
+          @0,-0.805     ^-0.121 glyph U+221A#1657@1 0.794x0.922+0.265
+          @0,-0.805     vlist 0.7922x0.879+0.22 radical-body
+          @0,-0.805       @0,0 hlist 0.7922x0.482+0.22 radicand
+          @0,-0.805       @0,0   hlist 0.7922x0.482+0.22 scripts
+          @0,-0.805       @0,0     glyph U+1D466#3355@1 0.51x0.482+0.22
+          @0,-0.805       @0,0     kern 0 script-kern
+          @0,-0.805       @0,0     ^-0.21 hlist 0.2422x0.5033+0.0063 subscript
+          @0,-0.805       @0,0     ^-0.21   hlist 0.2422x0.5033+0.0063 char
+          @0,-0.805       @0,0     ^-0.21     glyph U+1D456#4430@0.7 0.2282x0.5033+0.0063
+          @0,-0.805       @0,0     ^-0.21     kern 0.014 italic-correction
+          @0,-0.805       @0,0     kern 0.04 space-after-script
+          @0,-0.805       @0,0.733 rule 0.7922x0.068+0 radical-rule
+          @0,-0.805       @0,0.879 kern 0
+        kern 0.12 nulldelimiter
+    hlist 0.488x1.5705+1.0545 right
+      ^-0.0115 glyph U+005D#1343@1 0.488x1.582+1.043
+
+== display: \hat{a}\ \tilde{n}\ \bar{x}\ \vec{v}\ \dot{y}\ \ddot{z}\ \check{c}\ \breve{u}\ \acute{e}\ \grave{a}
+hlist 7.394x0.843+0.22 formula
+  vlist 0.555x0.674+0.012 accent
+    @0,0 glyph U+1D44E#3326@1 0.555x0.479+0.012
+    @0.57,0 glyph U+0302#732@1 0x0.674+0
+  kern 0.25 space
+  vlist 0.565x0.642+0.01 accent
+    @0,0 glyph U+1D45B#3341@1 0.565x0.479+0.01
+    @0.57,0 glyph U+0303#742@1 0x0.642+0
+  kern 0.25 space
+  vlist 0.559x0.61+0.01 accent
+    @0,0 glyph U+1D465#3354@1 0.559x0.479+0.01
+    @0.575,0 glyph U+0304#744@1 0x0.61+0
+  kern 0.25 space
+  vlist 0.504x0.843+0.009 accent
+    @0,0 glyph U+1D463#3350@1 0.504x0.479+0.009
+    @0.55,0 glyph U+20D7#1277@1 0x0.843+0
+  kern 0.25 space
+  vlist 0.51x0.675+0.22 accent
+    @0,0 glyph U+1D466#3355@1 0.51x0.482+0.22
+    @0.56,0.002 glyph U+0307#758@1 0x0.673+0
+  kern 0.25 space
+  vlist 0.493x0.672+0 accent
+    @0,0 glyph U+1D467#3356@1 0.493x0.467+0
+    @0.54,0 glyph U+0308#760@1 0x0.672+0
+  kern 0.25 space
+  vlist 0.414x0.678+0.012 accent
+    @0,0 glyph U+1D450#3328@1 0.414x0.479+0.012
+    @0.52,0 glyph U+030C#768@1 0x0.678+0
+  kern 0.25 space
+  vlist 0.565x0.683+0.01 accent
+    @0,0 glyph U+1D462#3348@1 0.565x0.477+0.01
+    @0.565,0 glyph U+0306#748@1 0x0.683+0
+  kern 0.25 space
+  vlist 0.424x0.674+0.012 accent
+    @0,0 glyph U+1D452#3330@1 0.424x0.479+0.012
+    @0.53,0 glyph U+0301#730@1 0x0.674+0
+  kern 0.25 space
+  vlist 0.555x0.674+0.012 accent
+    @0,0 glyph U+1D44E#3326@1 0.555x0.479+0.012
+    @0.57,0 glyph U+0300#728@1 0x0.674+0
+
+== display: \widehat{xyz} + \widetilde{abc} = \overline{AB} + \underline{CD}
+hlist 9.4254x0.986+0.322 formula
+  vlist 1.597x0.758+0.22 accent
+    @0,0 hlist 1.597x0.482+0.22 accentee
+    @0,0   hlist 0.569x0.479+0.01 char
+    @0,0     glyph U+1D465#3354@1 0.559x0.479+0.01
+    @0,0     kern 0.01 italic-correction
+    @0,0   hlist 0.525x0.482+0.22 char
+    @0,0     glyph U+1D466#3355@1 0.51x0.482+0.22
+    @0,0     kern 0.015 italic-correction
+    @0,0   hlist 0.503x0.467+0 char
+    @0,0     glyph U+1D467#3356@1 0.493x0.467+0
+    @0,0     kern 0.01 italic-correction
+    @-0.167,0.002 glyph U+0302#1398@1 1.931x0.756+0
+  kern 0.2222 space:ord-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-ord
+  vlist 1.492x0.986+0.012 accent
+    @0,0 hlist 1.492x0.705+0.012 accentee
+    @0,0   glyph U+1D44E#3326@1 0.555x0.479+0.012
+    @0,0   hlist 0.523x0.705+0.012 char
+    @0,0     glyph U+1D44F#3327@1 0.518x0.705+0.012
+    @0,0     kern 0.005 italic-correction
+    @0,0   glyph U+1D450#3328@1 0.414x0.479+0.012
+    @-0.0015,0.225 glyph U+0303#1407@1 1.495x0.761+0
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-ord
+  vlist 1.304x0.972+0 overline
+    @0,0 hlist 1.304x0.661+0 overlined
+    @0,0   glyph U+1D434#3300@1 0.681x0.661+0
+    @0,0   hlist 0.623x0.657+0 char
+    @0,0     glyph U+1D435#3301@1 0.593x0.657+0
+    @0,0     kern 0.03 italic-correction
+    @0,0.836 rule 1.304x0.068+0 overbar
+  kern 0.2222 space:ord-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-ord
+  vlist 1.428x0.67+0.322 underline
+    @0,0 hlist 1.428x0.67+0.011 underlined
+    @0,0   hlist 0.706x0.67+0.011 char
+    @0,0     glyph U+1D436#3302@1 0.656x0.67+0.011
+    @0,0     kern 0.05 italic-correction
+    @0,0   hlist 0.722x0.657+0 char
+    @0,0     glyph U+1D437#3303@1 0.702x0.657+0
+    @0,0     kern 0.02 italic-correction
+    @0,-0.254 rule 1.428x0.068+0 underbar
+
+== display: \overbrace{1 + 2 + \cdots + n}^{n \text{ terms}} = \frac{n(n+1)}{2}
+hlist 11.0203x1.974+0.64 formula
+  vlist 6.0013x1.974+0.04 limits
+    @0,0 vlist 6.0013x1.247+0.04 overbrace
+    @0,0   @0,0 hlist 6.0013x0.644+0.04 braced
+    @0,0   @0,0   glyph U+0031#1138@1 0.495x0.639+0
+    @0,0   @0,0   kern 0.2222 space:ord-bin
+    @0,0   @0,0   glyph U+002B#1196@1 0.72x0.558+0.04
+    @0,0   @0,0   kern 0.2222 space:bin-ord
+    @0,0   @0,0   glyph U+0032#1139@1 0.495x0.644+0
+    @0,0   @0,0   kern 0.2222 space:ord-bin
+    @0,0   @0,0   glyph U+002B#1196@1 0.72x0.558+0.04
+    @0,0   @0,0   kern 0.2222 space:bin-ord
+    @0,0   @0,0   glyph U+22EF#1986@1 0.953x0.318+0
+    @0,0   @0,0   kern 0.2222 space:ord-bin
+    @0,0   @0,0   glyph U+002B#1196@1 0.72x0.558+0.04
+    @0,0   @0,0   kern 0.2222 space:bin-ord
+    @0,0   @0,0   glyph U+1D45B#3341@1 0.565x0.479+0.01
+    @0,0   @0,0.277 hlist 6.0013x0.97+0 hstretch
+    @0,0   @0,0.277   vlist 6.0013x0.97+0 assembly
+    @0,0   @0,0.277     @0,0 glyph U+23DE#2106@1 0.956x0.876+0
+    @0,0   @0,0.277     @0.7868,0 glyph U+23DE#2073@1 0.75x0.876+0
+    @0,0   @0,0.277     @1.3676,0 glyph U+23DE#2073@1 0.75x0.876+0
+    @0,0   @0,0.277     @1.9484,0 glyph U+23DE#2073@1 0.75x0.876+0
+    @0,0   @0,0.277     @2.5292,0 glyph U+23DE#2107@1 0.942x0.97+0
+    @0,0   @0,0.277     @3.302,0 glyph U+23DE#2073@1 0.75x0.876+0
+    @0,0   @0,0.277     @3.8828,0 glyph U+23DE#2073@1 0.75x0.876+0
+    @0,0   @0,0.277     @4.4635,0 glyph U+23DE#2073@1 0.75x0.876+0
+    @0,0   @0,0.277     @5.0443,0 glyph U+23DE#2108@1 0.956x0.876+0
+    @1.8474,1.547 hlist 2.3065x0.427+0.0077 superscript
+    @1.8474,1.547   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    @1.8474,1.547   hlist 1.8487x0.427+0.0077 text
+    @1.8474,1.547     kern 0.1645 space
+    @1.8474,1.547     glyph U+0074#275@0.7 0.2205x0.427+0.007
+    @1.8474,1.547     glyph U+0065#259@0.7 0.3248x0.3395+0.007
+    @1.8474,1.547     glyph U+0072#273@0.7 0.266x0.3416+0
+    @1.8474,1.547     glyph U+006D#268@0.7 0.5964x0.3395+0
+    @1.8474,1.547     glyph U+0073#274@0.7 0.2765x0.3395+0.0077
+  kern 0.2778 space:op-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 3.7434x1.376+0.64 frac
+    kern 0.12 nulldelimiter
+    vlist 3.5034x1.376+0.64 fraction
+      @0,0.258 rule 3.5034x0.034+0.034 fraction-rule
+      @0,0.64 hlist 3.5034x0.736+0.196 numerator
+      @0,0.64   glyph U+1D45B#3341@1 0.565x0.479+0.01
+      @0,0.64   glyph U+0028#1064@1 0.357x0.736+0.196
+      @0,0.64   glyph U+1D45B#3341@1 0.565x0.479+0.01
+      @0,0.64   kern 0.2222 space:ord-bin
+      @0,0.64   glyph U+002B#1196@1 0.72x0.558+0.04
+      @0,0.64   kern 0.2222 space:bin-ord
+      @0,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,0.64   glyph U+0029#1065@1 0.357x0.736+0.196
+      @1.5042,-0.64 hlist 0.495x0.644+0 denominator
+      @1.5042,-0.64   glyph U+0032#1139@1 0.495x0.644+0
+    kern 0.12 nulldelimiter
+
+== display: \mathbb{R}\ \mathcal{L}\ \mathfrak{g}\ \mathrm{d}\ \mathbf{v}\ \mathsf{T}\ \mathtt{x}\ \boldsymbol{\alpha}
+hlist 6.452x0.706+0.231 formula
+  glyph U+211D#1236@1 0.729x0.657+0
+  kern 0.25 space
+  hlist 0.709x0.669+0.009 char
+    glyph U+2112#1228@1 0.699x0.669+0.009
+    kern 0.01 italic-correction
+  kern 0.25 space
+  glyph U+1D524#3536@1 0.486x0.487+0.231
+  kern 0.25 space
+  glyph U+0064#258@1 0.539x0.706+0.008
+  kern 0.25 space
+  glyph U+1D42F#3295@1 0.566x0.473+0.007
+  kern 0.25 space
+  glyph U+1D5B3#3678@1 0.549x0.657+0
+  kern 0.25 space
+  glyph U+1D6A1#3926@1 0.54x0.456+0
+  kern 0.25 space
+  glyph U+1D736#4073@1 0.584x0.481+0.012
+
+== display: \alpha\beta\gamma\delta\epsilon\zeta\eta\theta\iota\kappa\lambda\mu\nu\xi\pi\rho\sigma\tau\upsilon\phi\chi\psi\omega
+hlist 12.295x0.764+0.22 formula
+  glyph U+1D6FC#4015@1 0.585x0.479+0.014
+  hlist 0.58x0.717+0.216 char
+    glyph U+1D6FD#4016@1 0.55x0.717+0.216
+    kern 0.03 italic-correction
+  glyph U+1D6FE#4017@1 0.5x0.475+0.214
+  hlist 0.539x0.71+0.014 char
+    glyph U+1D6FF#4018@1 0.519x0.71+0.014
+    kern 0.02 italic-correction
+  glyph U+1D716#4041@1 0.411x0.481+0.014
+  hlist 0.498x0.75+0.22 char
+    glyph U+1D701#4020@1 0.478x0.75+0.22
+    kern 0.02 italic-correction
+  glyph U+1D702#4021@1 0.509x0.481+0.217
+  hlist 0.539x0.717+0.014 char
+    glyph U+1D703#4022@1 0.514x0.717+0.014
+    kern 0.025 italic-correction
+  glyph U+1D704#4023@1 0.249x0.473+0.009
+  hlist 0.52x0.479+0.011 char
+    glyph U+1D705#4024@1 0.51x0.479+0.011
+    kern 0.01 italic-correction
+  glyph U+1D706#4025@1 0.525x0.705+0.012
+  glyph U+1D707#4026@1 0.588x0.473+0.217
+  glyph U+1D708#4027@1 0.496x0.479+0.007
+  hlist 0.515x0.764+0.22 char
+    glyph U+1D709#4028@1 0.49x0.764+0.22
+    kern 0.025 italic-correction
+  glyph U+1D70B#4030@1 0.634x0.473+0.009
+  glyph U+1D70C#4031@1 0.547x0.481+0.216
+  glyph U+1D70E#4033@1 0.57x0.473+0.014
+  glyph U+1D70F#4034@1 0.464x0.473+0.008
+  glyph U+1D710#4035@1 0.506x0.482+0.01
+  glyph U+1D719#4044@1 0.587x0.695+0.216
+  glyph U+1D712#4037@1 0.641x0.479+0.208
+  glyph U+1D713#4038@1 0.632x0.695+0.217
+  glyph U+1D714#4039@1 0.66x0.477+0.011
+
+== display: \Gamma\Delta\Theta\Lambda\Xi\Pi\Sigma\Upsilon\Phi\Psi\Omega
+hlist 7.557x0.669+0.013 formula
+  glyph U+0393#847@1 0.569x0.657+0
+  glyph U+0394#848@1 0.667x0.662+0
+  glyph U+0398#852@1 0.738x0.668+0.013
+  glyph U+039B#855@1 0.71x0.662+0
+  glyph U+039E#858@1 0.648x0.657+0
+  glyph U+03A0#860@1 0.759x0.657+0
+  glyph U+03A3#862@1 0.604x0.657+0
+  glyph U+03A5#864@1 0.647x0.657+0
+  glyph U+03A6#865@1 0.718x0.657+0
+  glyph U+03A8#867@1 0.72x0.657+0
+  glyph U+03A9#868@1 0.777x0.669+0
+
+== display: x_i^2 + y_{i,j}^{k+1} + z^{a^{b^c}} + f_{n_{k_m}}
+hlist 9.7584x1.0944+0.4837 formula
+  hlist 0.9758x0.8497+0.2796 scripts
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0 script-kern
+    vlist 0.3768x0.8497+0.2796 scripts
+      @0.01,0.38 hlist 0.3668x0.4697+0 superscript
+      @0.01,0.38   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      @0,-0.2733 hlist 0.2422x0.5033+0.0063 subscript
+      @0,-0.2733   hlist 0.2422x0.5033+0.0063 char
+      @0,-0.2733     glyph U+1D456#4430@0.7 0.2282x0.5033+0.0063
+      @0,-0.2733     kern 0.014 italic-correction
+    kern 0.04 space-after-script
+  kern 0.2222 space:ord-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-ord
+  hlist 1.8922x0.9344+0.4315 scripts
+    glyph U+1D466#3355@1 0.51x0.482+0.22
+    kern 0 script-kern
+    vlist 1.3422x0.9344+0.4315 scripts
+      @0.015,0.4122 hlist 1.3272x0.5222+0.0322 superscript
+      @0.015,0.4122   glyph U+1D458#4434@0.7 0.4305x0.5222+0.0091
+      @0.015,0.4122   glyph U+002B#4283@0.7 0.5404x0.4053+0.0322
+      @0.015,0.4122   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      @0,-0.2733 hlist 0.8008x0.5033+0.1582 subscript
+      @0,-0.2733   hlist 0.2422x0.5033+0.0063 char
+      @0,-0.2733     glyph U+1D456#4430@0.7 0.2282x0.5033+0.0063
+      @0,-0.2733     kern 0.014 italic-correction
+      @0,-0.2733   glyph U+002C#4512@0.7 0.1995x0.0987+0.105
+      @0,-0.2733   hlist 0.3591x0.5033+0.1582 char
+      @0,-0.2733     glyph U+1D457#4432@0.7 0.3241x0.5033+0.1582
+      @0,-0.2733     kern 0.035 italic-correction
+    kern 0.04 space-after-script
+  kern 0.2222 space:ord-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-ord
+  hlist 1.6089x1.0944+0 scripts
+    glyph U+1D467#3356@1 0.493x0.467+0
+    kern 0.01 italic-correction
+    ^0.36 hlist 1.0659x0.7344+0.0098 superscript
+    ^0.36   hlist 1.0659x0.7344+0.0098 scripts
+    ^0.36     glyph U+1D44E#4421@0.7 0.4263x0.3619+0.0098
+    ^0.36     kern 0 italic-correction
+    ^0.36     ^0.252 hlist 0.6116x0.4824+0.0072 superscript
+    ^0.36     ^0.252   hlist 0.6116x0.4824+0.0072 scripts
+    ^0.36     ^0.252     glyph U+1D44F#4422@0.55 0.3256x0.4103+0.0072
+    ^0.36     ^0.252     kern 0 italic-correction
+    ^0.36     ^0.252     ^0.198 hlist 0.264x0.2844+0.0077 superscript
+    ^0.36     ^0.252     ^0.198   glyph U+1D450#4423@0.55 0.264x0.2844+0.0077
+    ^0.36     ^0.252     kern 0.022 space-after-script
+    ^0.36     kern 0.028 space-after-script
+    kern 0.04 space-after-script
+  kern 0.2222 space:ord-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-ord
+  hlist 1.7882x0.711+0.4837 scripts
+    glyph U+1D453#3331@1 0.577x0.711+0.225
+    kern -0.199 script-kern
+    ^-0.21 hlist 1.3702x0.3619+0.2737 subscript
+    ^-0.21   hlist 1.3702x0.3619+0.2737 scripts
+    ^-0.21     glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    ^-0.21     kern 0 script-kern
+    ^-0.21     ^-0.1527 hlist 0.8844x0.4103+0.121 subscript
+    ^-0.21     ^-0.1527   hlist 0.8844x0.4103+0.121 scripts
+    ^-0.21     ^-0.1527     glyph U+1D458#4434@0.55 0.3383x0.4103+0.0072
+    ^-0.21     ^-0.1527     kern 0 script-kern
+    ^-0.21     ^-0.1527     ^-0.1155 hlist 0.5242x0.2844+0.0055 subscript
+    ^-0.21     ^-0.1527     ^-0.1155   glyph U+1D45A#4436@0.55 0.5242x0.2844+0.0055
+    ^-0.21     ^-0.1527     kern 0.022 space-after-script
+    ^-0.21     kern 0.028 space-after-script
+    kern 0.04 space-after-script
+
+== display: f'(x) + g''(x) = h'''(x)^2
+hlist 9.7394x0.8297+0.225 formula
+  hlist 0.8862x0.7289+0.225 scripts
+    glyph U+1D453#3331@1 0.577x0.711+0.225
+    kern 0.02 italic-correction
+    ^0.36 hlist 0.2492x0.3689+0 superscript
+    ^0.36   glyph U+2032#4515@0.7 0.2492x0.3689+0
+    kern 0.04 space-after-script
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.2222 space:close-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-ord
+  hlist 0.9595x0.7289+0.225 scripts
+    glyph U+1D454#3332@1 0.503x0.479+0.225
+    kern 0 italic-correction
+    ^0.36 hlist 0.4165x0.3689+0 superscript
+    ^0.36   glyph U+2033#4516@0.7 0.4165x0.3689+0
+    kern 0.04 space-after-script
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.2778 space:close-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-ord
+  hlist 1.1979x0.7289+0.01 scripts
+    glyph U+210E#1224@1 0.569x0.706+0.01
+    kern 0.01 italic-correction
+    ^0.36 hlist 0.5789x0.3689+0 superscript
+    ^0.36   glyph U+2034#4518@0.7 0.5789x0.3689+0
+    kern 0.04 space-after-script
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  hlist 0.7638x0.8297+0.196 scripts
+    glyph U+0029#1065@1 0.357x0.736+0.196
+    kern 0 italic-correction
+    ^0.36 hlist 0.3668x0.4697+0 superscript
+    ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.04 space-after-script
+
+== display: \binom{n}{k} = \frac{n!}{k!\,(n-k)!}
+hlist 7.3707x1.57+1.054 formula
+  hlist 1.603x1.57+1.054 stack
+    hlist 0.519x1.57+1.054 axis-centered
+      ^-0.012 glyph U+0028#1307@1 0.519x1.582+1.042
+    vlist 0.565x1.259+0.7 fraction
+      @0,0.78 hlist 0.565x0.479+0.01 numerator
+      @0,0.78   glyph U+1D45B#3341@1 0.565x0.479+0.01
+      @0.0135,-0.69 hlist 0.538x0.705+0.01 denominator
+      @0.0135,-0.69   hlist 0.538x0.705+0.01 char
+      @0.0135,-0.69     glyph U+1D458#3338@1 0.533x0.705+0.01
+      @0.0135,-0.69     kern 0.005 italic-correction
+    hlist 0.519x1.57+1.054 axis-centered
+      ^-0.012 glyph U+0029#1319@1 0.519x1.582+1.042
+  kern 0.2778 space:inner-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 4.4921x1.309+0.858 frac
+    kern 0.12 nulldelimiter
+    vlist 4.2521x1.309+0.858 fraction
+      @0,0.258 rule 4.2521x0.034+0.034 fraction-rule
+      @1.7021,0.64 hlist 0.848x0.669+0.01 numerator
+      @1.7021,0.64   glyph U+1D45B#3341@1 0.565x0.479+0.01
+      @1.7021,0.64   glyph U+0021#1054@1 0.283x0.669+0.008
+      @0,-0.662 hlist 4.2521x0.736+0.196 denominator
+      @0,-0.662   hlist 0.538x0.705+0.01 char
+      @0,-0.662     glyph U+1D458#3338@1 0.533x0.705+0.01
+      @0,-0.662     kern 0.005 italic-correction
+      @0,-0.662   glyph U+0021#1054@1 0.283x0.669+0.008
+      @0,-0.662   kern 0.1667 space
+      @0,-0.662   glyph U+0028#1064@1 0.357x0.736+0.196
+      @0,-0.662   glyph U+1D45B#3341@1 0.565x0.479+0.01
+      @0,-0.662   kern 0.2222 space:ord-bin
+      @0,-0.662   glyph U+2212#1197@1 0.72x0.293+0
+      @0,-0.662   kern 0.2222 space:bin-ord
+      @0,-0.662   hlist 0.538x0.705+0.01 char
+      @0,-0.662     glyph U+1D458#3338@1 0.533x0.705+0.01
+      @0,-0.662     kern 0.005 italic-correction
+      @0,-0.662   glyph U+0029#1065@1 0.357x0.736+0.196
+      @0,-0.662   glyph U+0021#1054@1 0.283x0.669+0.008
+    kern 0.12 nulldelimiter
+
+== display: \textstyle \frac{1}{2} + \sum_{i=1}^n i = \frac{n(n+1)}{2}
+hlist 8.2585x1.1359+0.585 formula
+  hlist 0.6068x1.0519+0.585 frac
+    kern 0.12 nulldelimiter
+    vlist 0.3668x1.0519+0.585 fraction
+      @0,0.258 rule 0.3668x0.034+0.034 fraction-rule
+      @0.0053,0.585 hlist 0.3563x0.4669+0 numerator
+      @0.0053,0.585   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      @0,-0.585 hlist 0.3668x0.4697+0 denominator
+      @0,-0.585   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.12 nulldelimiter
+  kern 0.2222 space:inner-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-op
+  hlist 2.1149x0.9049+0.4233 scripts
+    hlist 0.936x0.773+0.257 axis-centered
+      ^-0.009 glyph U+2211#1646@1 0.936x0.782+0.248 big-operator
+    kern 0 script-kern
+    vlist 1.1389x0.9049+0.4233 scripts
+      @0,0.543 hlist 0.4578x0.3619+0.007 superscript
+      @0,0.543   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+      @0,-0.417 hlist 1.1389x0.5033+0.0063 subscript
+      @0,-0.417   hlist 0.2422x0.5033+0.0063 char
+      @0,-0.417     glyph U+1D456#4430@0.7 0.2282x0.5033+0.0063
+      @0,-0.417     kern 0.014 italic-correction
+      @0,-0.417   glyph U+003D#4285@0.7 0.5404x0.2989+0
+      @0,-0.417   glyph U+0031#4274@0.7 0.3563x0.4669+0
+    kern 0.04 space-after-script
+  kern 0.1667 space:op-ord
+  hlist 0.294x0.665+0.009 char
+    glyph U+1D456#3334@1 0.274x0.665+0.009
+    kern 0.02 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 2.6361x1.1359+0.585 frac
+    kern 0.12 nulldelimiter
+    vlist 2.3961x1.1359+0.585 fraction
+      @0,0.258 rule 2.3961x0.034+0.034 fraction-rule
+      @0,0.585 hlist 2.3961x0.5509+0.1435 numerator
+      @0,0.585   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+      @0,0.585   glyph U+0028#4286@0.7 0.2919x0.5509+0.1435
+      @0,0.585   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+      @0,0.585   glyph U+002B#4283@0.7 0.5404x0.4053+0.0322
+      @0,0.585   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      @0,0.585   glyph U+0029#4287@0.7 0.2919x0.5509+0.1435
+      @1.0147,-0.585 hlist 0.3668x0.4697+0 denominator
+      @1.0147,-0.585   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.12 nulldelimiter
+
+== display: \sin^2\theta + \cos^2\theta = 1, \quad \log_b x = \frac{\ln x}{\ln b}
+hlist 14.7639x1.346+0.652 formula
+  hlist 1.6628x0.9127+0.011 scripts
+    hlist 1.256x0.673+0.011 operator-name
+      glyph U+0073#274@1 0.395x0.485+0.011
+      glyph U+0069#263@1 0.285x0.673+0
+      glyph U+006E#269@1 0.576x0.485+0
+    kern 0 italic-correction
+    ^0.443 hlist 0.3668x0.4697+0 superscript
+    ^0.443   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.04 space-after-script
+  kern 0.1667 space:op-ord
+  hlist 0.539x0.717+0.014 char
+    glyph U+1D703#4022@1 0.514x0.717+0.014
+    kern 0.025 italic-correction
+  kern 0.2222 space:ord-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-op
+  hlist 1.7618x0.8297+0.011 scripts
+    hlist 1.355x0.485+0.011 operator-name
+      glyph U+0063#257@1 0.446x0.485+0.01
+      glyph U+006F#270@1 0.514x0.485+0.01
+      glyph U+0073#274@1 0.395x0.485+0.011
+    kern 0 italic-correction
+    ^0.36 hlist 0.3668x0.4697+0 superscript
+    ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.04 space-after-script
+  kern 0.1667 space:op-ord
+  hlist 0.539x0.717+0.014 char
+    glyph U+1D703#4022@1 0.514x0.717+0.014
+    kern 0.025 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-ord
+  glyph U+0031#1138@1 0.495x0.639+0
+  glyph U+002C#1048@1 0.245x0.121+0.132
+  kern 1 space
+  kern 0.1667 space:punct-op
+  hlist 1.7354x0.706+0.4041 scripts
+    hlist 1.281x0.706+0.235 operator-name
+      glyph U+006C#267@1 0.283x0.706+0
+      glyph U+006F#270@1 0.514x0.485+0.01
+      glyph U+0067#261@1 0.484x0.485+0.235
+    kern 0 script-kern
+    ^-0.395 hlist 0.4144x0.5222+0.0091 subscript
+    ^-0.395   glyph U+1D44F#4422@0.7 0.4144x0.5222+0.0091
+    kern 0.04 space-after-script
+  kern 0.1667 space:op-ord
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 1.8347x1.346+0.652 frac
+    kern 0.12 nulldelimiter
+    vlist 1.5947x1.346+0.652 fraction
+      @0,0.258 rule 1.5947x0.034+0.034 fraction-rule
+      @0,0.64 hlist 1.5947x0.706+0.01 numerator
+      @0,0.64   hlist 0.859x0.706+0 operator-name
+      @0,0.64     glyph U+006C#267@1 0.283x0.706+0
+      @0,0.64     glyph U+006E#269@1 0.576x0.485+0
+      @0,0.64   kern 0.1667 space:op-ord
+      @0,0.64   hlist 0.569x0.479+0.01 char
+      @0,0.64     glyph U+1D465#3354@1 0.559x0.479+0.01
+      @0,0.64     kern 0.01 italic-correction
+      @0.023,-0.64 hlist 1.5487x0.706+0.012 denominator
+      @0.023,-0.64   hlist 0.859x0.706+0 operator-name
+      @0.023,-0.64     glyph U+006C#267@1 0.283x0.706+0
+      @0.023,-0.64     glyph U+006E#269@1 0.576x0.485+0
+      @0.023,-0.64   kern 0.1667 space:op-ord
+      @0.023,-0.64   hlist 0.523x0.705+0.012 char
+      @0.023,-0.64     glyph U+1D44F#3327@1 0.518x0.705+0.012
+      @0.023,-0.64     kern 0.005 italic-correction
+    kern 0.12 nulldelimiter
+
+== display: \limsup_{n\to\infty} a_n \geq \liminf_{n\to\infty} a_n, \quad \max_{x \in X} f(x)
+hlist 14.9638x0.736+0.897 formula
+  vlist 3.157x0.706+0.897 limits
+    @0,0 hlist 3.157x0.706+0.22 operator-name
+    @0,0   glyph U+006C#267@1 0.283x0.706+0
+    @0,0   glyph U+0069#263@1 0.285x0.673+0
+    @0,0   glyph U+006D#268@1 0.852x0.485+0
+    @0,0   kern 0.235 space
+    @0,0   glyph U+0073#274@1 0.395x0.485+0.011
+    @0,0   glyph U+0075#276@1 0.57x0.478+0.01
+    @0,0   glyph U+0070#271@1 0.537x0.485+0.22
+    @0.6352,-0.89 hlist 1.8865x0.3661+0.007 subscript
+    @0.6352,-0.89   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    @0.6352,-0.89   glyph U+2192#6096@0.7 0.7028x0.3661+0
+    @0.6352,-0.89   glyph U+221E#6126@0.7 0.7259x0.3283+0
+  kern 0.1667 space:op-ord
+  hlist 1.0528x0.479+0.217 scripts
+    glyph U+1D44E#3326@1 0.555x0.479+0.012
+    kern 0 script-kern
+    ^-0.21 hlist 0.4578x0.3619+0.007 subscript
+    ^-0.21   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    kern 0.04 space-after-script
+  kern 0.2778 space:ord-rel
+  glyph U+2265#1812@1 0.72x0.623+0.106
+  kern 0.2778 space:rel-op
+  vlist 2.823x0.713+0.677 limits
+    @0,0 hlist 2.823x0.713+0 operator-name
+    @0,0   glyph U+006C#267@1 0.283x0.706+0
+    @0,0   glyph U+0069#263@1 0.285x0.673+0
+    @0,0   glyph U+006D#268@1 0.852x0.485+0
+    @0,0   kern 0.235 space
+    @0,0   glyph U+0069#263@1 0.285x0.673+0
+    @0,0   glyph U+006E#269@1 0.576x0.485+0
+    @0,0   glyph U+0066#260@1 0.307x0.713+0
+    @0.4682,-0.67 hlist 1.8865x0.3661+0.007 subscript
+    @0.4682,-0.67   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    @0.4682,-0.67   glyph U+2192#6096@0.7 0.7028x0.3661+0
+    @0.4682,-0.67   glyph U+221E#6126@0.7 0.7259x0.3283+0
+  kern 0.1667 space:op-ord
+  hlist 1.0528x0.479+0.217 scripts
+    glyph U+1D44E#3326@1 0.555x0.479+0.012
+    kern 0 script-kern
+    ^-0.21 hlist 0.4578x0.3619+0.007 subscript
+    ^-0.21   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    kern 0.04 space-after-script
+  glyph U+002C#1048@1 0.245x0.121+0.132
+  kern 1 space
+  kern 0.1667 space:punct-op
+  vlist 1.811x0.485+0.6973 limits
+    @0,0 hlist 1.811x0.485+0.007 operator-name
+    @0,0   glyph U+006D#268@1 0.852x0.485+0
+    @0,0   glyph U+0061#255@1 0.48x0.485+0.007
+    @0,0   glyph U+0078#279@1 0.479x0.473+0
+    @0.118,-0.677 hlist 1.575x0.4921+0.0203 subscript
+    @0.118,-0.677   hlist 0.4515x0.3619+0.007 char
+    @0.118,-0.677     glyph U+1D465#4450@0.7 0.4445x0.3619+0.007
+    @0.118,-0.677     kern 0.007 italic-correction
+    @0.118,-0.677   glyph U+2208#6114@0.7 0.525x0.3934+0.0203
+    @0.118,-0.677   hlist 0.5985x0.4921+0 char
+    @0.118,-0.677     glyph U+1D44B#4418@0.7 0.5425x0.4921+0
+    @0.118,-0.677     kern 0.056 italic-correction
+  kern 0.1667 space:op-ord
+  hlist 0.597x0.711+0.225 char
+    glyph U+1D453#3331@1 0.577x0.711+0.225
+    kern 0.02 italic-correction
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  glyph U+0029#1065@1 0.357x0.736+0.196
+
+== display: \operatorname{rank}(A) + \operatorname{nullity}(A) = n
+hlist 10.568x0.736+0.235 formula
+  hlist 1.978x0.706+0.007 operator-name
+    glyph U+0072#273@1 0.38x0.488+0
+    glyph U+0061#255@1 0.48x0.485+0.007
+    glyph U+006E#269@1 0.576x0.485+0
+    glyph U+006B#266@1 0.542x0.706+0
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  glyph U+1D434#3300@1 0.681x0.661+0
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.2222 space:close-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-op
+  hlist 2.795x0.706+0.235 operator-name
+    glyph U+006E#269@1 0.576x0.485+0
+    glyph U+0075#276@1 0.57x0.478+0.01
+    glyph U+006C#267@1 0.283x0.706+0
+    glyph U+006C#267@1 0.283x0.706+0
+    glyph U+0069#263@1 0.285x0.673+0
+    glyph U+0074#275@1 0.315x0.61+0.01
+    glyph U+0079#280@1 0.483x0.473+0.235
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  glyph U+1D434#3300@1 0.681x0.661+0
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.2778 space:close-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-ord
+  glyph U+1D45B#3341@1 0.565x0.479+0.01
+
+== display: \int_a^b f\,dx \quad \iint_D g\,dA \quad \oint_C \mathbf{F}\cdot d\mathbf{r} \quad \int\limits_0^1 h
+hlist 16.1111x2.1979+1.5941 formula
+  hlist 1.4864x1.7232+1.0848 scripts
+    hlist 1.032x1.431+0.915 axis-centered
+      ^0.002 glyph U+222B#1699@1 1.032x1.429+0.917 big-operator
+    kern -0.54 script-kern
+    vlist 0.9544x1.7232+1.0848 scripts
+      @0.54,1.201 hlist 0.4144x0.5222+0.0091 superscript
+      @0.54,1.201   glyph U+1D44F#4422@0.7 0.4144x0.5222+0.0091
+      @0,-1.075 hlist 0.4263x0.3619+0.0098 subscript
+      @0,-1.075   glyph U+1D44E#4421@0.7 0.4263x0.3619+0.0098
+    kern 0.04 space-after-script
+  kern 0.1667 space:op-ord
+  hlist 0.597x0.711+0.225 char
+    glyph U+1D453#3331@1 0.577x0.711+0.225
+    kern 0.02 italic-correction
+  kern 0.1667 space
+  hlist 0.576x0.705+0.012 char
+    glyph U+1D451#3329@1 0.556x0.705+0.012
+    kern 0.02 italic-correction
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  kern 1 space
+  kern 0.1667 space:ord-op
+  hlist 1.5833x1.431+1.075 scripts
+    hlist 1.489x1.431+0.915 axis-centered
+      ^0.002 glyph U+222C#1705@1 1.489x1.429+0.917 big-operator
+    kern -0.54 script-kern
+    ^-1.075 hlist 0.5943x0.4921+0 subscript
+    ^-1.075   hlist 0.5943x0.4921+0 char
+    ^-1.075     glyph U+1D437#4398@0.7 0.5803x0.4921+0
+    ^-1.075     kern 0.014 italic-correction
+    kern 0.04 space-after-script
+  kern 0.1667 space:op-ord
+  glyph U+1D454#3332@1 0.503x0.479+0.225
+  kern 0.1667 space
+  hlist 0.576x0.705+0.012 char
+    glyph U+1D451#3329@1 0.556x0.705+0.012
+    kern 0.02 italic-correction
+  glyph U+1D434#3300@1 0.681x0.661+0
+  kern 1 space
+  kern 0.1667 space:ord-op
+  hlist 1.067x1.431+1.0834 scripts
+    hlist 1.007x1.431+0.915 axis-centered
+      ^0.002 glyph U+222E#1717@1 1.007x1.429+0.917 big-operator
+    kern -0.54 script-kern
+    ^-1.075 hlist 0.56x0.5019+0.0084 subscript
+    ^-1.075   hlist 0.56x0.5019+0.0084 char
+    ^-1.075     glyph U+1D436#4397@0.7 0.525x0.5019+0.0084
+    ^-1.075     kern 0.035 italic-correction
+    kern 0.04 space-after-script
+  kern 0.1667 space:op-ord
+  glyph U+1D405#3251@1 0.618x0.657+0
+  kern 0.2222 space:ord-bin
+  glyph U+22C5#1938@1 0.293x0.32+0
+  kern 0.2222 space:bin-ord
+  hlist 0.576x0.705+0.012 char
+    glyph U+1D451#3329@1 0.556x0.705+0.012
+    kern 0.02 italic-correction
+  glyph U+1D42B#3291@1 0.43x0.488+0
+  kern 1 space
+  kern 0.1667 space:ord-op
+  vlist 1.032x2.1979+1.5941 limits
+    @0,0 hlist 1.032x1.431+0.915 axis-centered
+    @0,0   ^0.002 glyph U+222B#1699@1 1.032x1.429+0.917 big-operator
+    @0.6079,1.731 hlist 0.3563x0.4669+0 superscript
+    @0.6079,1.731   glyph U+0031#4274@0.7 0.3563x0.4669+0
+    @0.043,-1.585 hlist 0.406x0.4683+0.0091 subscript
+    @0.043,-1.585   glyph U+0030#4273@0.7 0.406x0.4683+0.0091
+  kern 0.1667 space:op-ord
+  hlist 0.579x0.706+0.01 char
+    glyph U+210E#1224@1 0.569x0.706+0.01
+    kern 0.01 italic-correction
+
+== display: \bigcup_{i=1}^n A_i \quad \bigcap_{j} B_j \quad \bigoplus_{k} V_k \quad \prod_{p\ \text{prime}} p
+hlist 14.4493x1.6879+1.3432 formula
+  vlist 1.295x1.6879+1.1863 limits
+    @0,0 hlist 1.295x1.026+0.51 axis-centered
+    @0,0   ^-0.51 glyph U+22C3#1936@1 1.295x1.536+0 big-operator
+    @0.4186,1.326 hlist 0.4578x0.3619+0.007 superscript
+    @0.4186,1.326   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    @0.078,-1.18 hlist 1.1389x0.5033+0.0063 subscript
+    @0.078,-1.18   hlist 0.2422x0.5033+0.0063 char
+    @0.078,-1.18     glyph U+1D456#4430@0.7 0.2282x0.5033+0.0063
+    @0.078,-1.18     kern 0.014 italic-correction
+    @0.078,-1.18   glyph U+003D#4285@0.7 0.5404x0.2989+0
+    @0.078,-1.18   glyph U+0031#4274@0.7 0.3563x0.4669+0
+  kern 0.1667 space:op-ord
+  hlist 0.9632x0.661+0.2163 scripts
+    glyph U+1D434#3300@1 0.681x0.661+0
+    kern 0 script-kern
+    ^-0.21 hlist 0.2422x0.5033+0.0063 subscript
+    ^-0.21   hlist 0.2422x0.5033+0.0063 char
+    ^-0.21     glyph U+1D456#4430@0.7 0.2282x0.5033+0.0063
+    ^-0.21     kern 0.014 italic-correction
+    kern 0.04 space-after-script
+  kern 1 space
+  kern 0.1667 space:ord-op
+  vlist 1.295x1.031+1.3432 limits
+    @0,0 hlist 1.295x1.031+0.515 axis-centered
+    @0,0   ^-0.515 glyph U+22C2#1934@1 1.295x1.546+0 big-operator
+    @0.468,-1.185 hlist 0.3591x0.5033+0.1582 subscript
+    @0.468,-1.185   hlist 0.3591x0.5033+0.1582 char
+    @0.468,-1.185     glyph U+1D457#4432@0.7 0.3241x0.5033+0.1582
+    @0.468,-1.185     kern 0.035 italic-correction
+  kern 0.1667 space:op-ord
+  hlist 0.9921x0.657+0.3682 scripts
+    glyph U+1D435#3301@1 0.593x0.657+0
+    kern 0 script-kern
+    ^-0.21 hlist 0.3591x0.5033+0.1582 subscript
+    ^-0.21   hlist 0.3591x0.5033+0.1582 char
+    ^-0.21     glyph U+1D457#4432@0.7 0.3241x0.5033+0.1582
+    ^-0.21     kern 0.035 italic-correction
+    kern 0.04 space-after-script
+  kern 1 space
+  kern 0.1667 space:ord-op
+  vlist 1.592x1.0185+1.1816 limits
+    @0,0 hlist 1.592x1.0185+0.5025 axis-centered
+    @0,0   ^-0.5025 glyph U+2A01#2811@1 1.592x1.521+0 big-operator
+    @0.5808,-1.1725 hlist 0.4305x0.5222+0.0091 subscript
+    @0.5808,-1.1725   glyph U+1D458#4434@0.7 0.4305x0.5222+0.0091
+  kern 0.1667 space:op-ord
+  hlist 1.1105x0.657+0.2191 scripts
+    glyph U+1D449#3321@1 0.64x0.657+0.005
+    kern 0 script-kern
+    ^-0.21 hlist 0.4305x0.5222+0.0091 subscript
+    ^-0.21   glyph U+1D458#4434@0.7 0.4305x0.5222+0.0091
+    kern 0.04 space-after-script
+  kern 1 space
+  kern 0.1667 space:ord-op
+  vlist 2.4368x0.923+1.2387 limits
+    @0.5099,0 hlist 1.417x0.923+0.407 axis-centered
+    @0.5099,0   ^0.004 glyph U+220F#1641@1 1.417x0.919+0.411 big-operator
+    @0,-1.077 hlist 2.4368x0.4711+0.1617 subscript
+    @0,-1.077   glyph U+1D45D#4439@0.7 0.4242x0.3619+0.1617
+    @0,-1.077   kern 0.25 space
+    @0,-1.077   hlist 1.7626x0.4711+0.154 text
+    @0,-1.077     glyph U+0070#271@0.7 0.3759x0.3395+0.154
+    @0,-1.077     glyph U+0072#273@0.7 0.266x0.3416+0
+    @0,-1.077     glyph U+0069#263@0.7 0.1995x0.4711+0
+    @0,-1.077     glyph U+006D#268@0.7 0.5964x0.3395+0
+    @0,-1.077     glyph U+0065#259@0.7 0.3248x0.3395+0.007
+  kern 0.1667 space:op-ord
+  glyph U+1D45D#3343@1 0.598x0.479+0.22
+
+== display: \left[\begin{array}{lcr} 1 & 22 & 333 \\ 4444 & 5 & 6 \end{array}\right]
+hlist 7.393x1.458+0.942 formula
+  hlist 7.393x1.458+0.942 leftright
+    hlist 0.469x1.4505+0.9345 left
+      ^-0.0115 glyph U+005B#1330@1 0.469x1.462+0.923
+    hlist 6.455x1.458+0.942 delimited
+      hlist 6.455x1.458+0.942 array
+        hlist 6.455x1.458+0.942 array-body
+          ^0.618 vlist 6.455x0.84+1.56 array
+          ^0.618   @0,0 hlist 6.455x0.84+0.36 row
+          ^0.618   @0,0   kern 0 cell-pad
+          ^0.618   @0,0   hlist 0.495x0.639+0 cell
+          ^0.618   @0,0     glyph U+0031#1138@1 0.495x0.639+0
+          ^0.618   @0,0   kern 1.485 cell-pad
+          ^0.618   @0,0   kern 1 column-sep
+          ^0.618   @0,0   kern 0 cell-pad
+          ^0.618   @0,0   hlist 0.99x0.644+0 cell
+          ^0.618   @0,0     glyph U+0032#1139@1 0.495x0.644+0
+          ^0.618   @0,0     glyph U+0032#1139@1 0.495x0.644+0
+          ^0.618   @0,0   kern 0 cell-pad
+          ^0.618   @0,0   kern 1 column-sep
+          ^0.618   @0,0   kern 0 cell-pad
+          ^0.618   @0,0   hlist 1.485x0.644+0.013 cell
+          ^0.618   @0,0     glyph U+0033#1140@1 0.495x0.644+0.013
+          ^0.618   @0,0     glyph U+0033#1140@1 0.495x0.644+0.013
+          ^0.618   @0,0     glyph U+0033#1140@1 0.495x0.644+0.013
+          ^0.618   @0,0   kern 0 cell-pad
+          ^0.618   @0,-1.2 hlist 6.455x0.84+0.36 row
+          ^0.618   @0,-1.2   kern 0 cell-pad
+          ^0.618   @0,-1.2   hlist 1.98x0.645+0 cell
+          ^0.618   @0,-1.2     glyph U+0034#1141@1 0.495x0.645+0
+          ^0.618   @0,-1.2     glyph U+0034#1141@1 0.495x0.645+0
+          ^0.618   @0,-1.2     glyph U+0034#1141@1 0.495x0.645+0
+          ^0.618   @0,-1.2     glyph U+0034#1141@1 0.495x0.645+0
+          ^0.618   @0,-1.2   kern 0 cell-pad
+          ^0.618   @0,-1.2   kern 1 column-sep
+          ^0.618   @0,-1.2   kern 0.2475 cell-pad
+          ^0.618   @0,-1.2   hlist 0.495x0.63+0.013 cell
+          ^0.618   @0,-1.2     glyph U+0035#1142@1 0.495x0.63+0.013
+          ^0.618   @0,-1.2   kern 0.2475 cell-pad
+          ^0.618   @0,-1.2   kern 1 column-sep
+          ^0.618   @0,-1.2   kern 0.99 cell-pad
+          ^0.618   @0,-1.2   hlist 0.495x0.646+0.012 cell
+          ^0.618   @0,-1.2     glyph U+0036#1143@1 0.495x0.646+0.012
+          ^0.618   @0,-1.2   kern 0 cell-pad
+    hlist 0.469x1.4505+0.9345 right
+      ^-0.0115 glyph U+005D#1342@1 0.469x1.462+0.923
+
+== display: \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix} \begin{Bmatrix} x \\ y \end{Bmatrix}
+hlist 4.5797x1.458+0.942 formula
+  hlist 2.928x1.458+0.942 bmatrix
+    hlist 0.469x1.4505+0.9345 axis-centered
+      ^-0.0115 glyph U+005B#1330@1 0.469x1.462+0.923
+    kern 0
+    hlist 1.99x1.458+0.942 array-body
+      ^0.618 vlist 1.99x0.84+1.56 array
+      ^0.618   @0,0 hlist 1.99x0.84+0.36 row
+      ^0.618   @0,0   kern 0 cell-pad
+      ^0.618   @0,0   hlist 0.495x0.639+0 cell
+      ^0.618   @0,0     glyph U+0031#1138@1 0.495x0.639+0
+      ^0.618   @0,0   kern 0 cell-pad
+      ^0.618   @0,0   kern 1 column-sep
+      ^0.618   @0,0   kern 0 cell-pad
+      ^0.618   @0,0   hlist 0.495x0.642+0.011 cell
+      ^0.618   @0,0     glyph U+0030#1137@1 0.495x0.642+0.011
+      ^0.618   @0,0   kern 0 cell-pad
+      ^0.618   @0,-1.2 hlist 1.99x0.84+0.36 row
+      ^0.618   @0,-1.2   kern 0 cell-pad
+      ^0.618   @0,-1.2   hlist 0.495x0.642+0.011 cell
+      ^0.618   @0,-1.2     glyph U+0030#1137@1 0.495x0.642+0.011
+      ^0.618   @0,-1.2   kern 0 cell-pad
+      ^0.618   @0,-1.2   kern 1 column-sep
+      ^0.618   @0,-1.2   kern 0 cell-pad
+      ^0.618   @0,-1.2   hlist 0.495x0.639+0 cell
+      ^0.618   @0,-1.2     glyph U+0031#1138@1 0.495x0.639+0
+      ^0.618   @0,-1.2   kern 0 cell-pad
+    kern 0
+    hlist 0.469x1.4505+0.9345 axis-centered
+      ^-0.0115 glyph U+005D#1342@1 0.469x1.462+0.923
+  kern 0.1667 space:inner-inner
+  hlist 1.485x1.458+0.942 Bmatrix
+    hlist 0.458x1.4505+0.9345 axis-centered
+      ^-0.0115 glyph U+007B#1354@1 0.458x1.462+0.923
+    kern 0
+    hlist 0.569x1.458+0.942 array-body
+      ^0.618 vlist 0.569x0.84+1.56 array
+      ^0.618   @0,0 hlist 0.569x0.84+0.36 row
+      ^0.618   @0,0   kern 0 cell-pad
+      ^0.618   @0,0   hlist 0.569x0.479+0.01 cell
+      ^0.618   @0,0     hlist 0.569x0.479+0.01 char
+      ^0.618   @0,0       glyph U+1D465#3354@1 0.559x0.479+0.01
+      ^0.618   @0,0       kern 0.01 italic-correction
+      ^0.618   @0,0   kern 0 cell-pad
+      ^0.618   @0,-1.2 hlist 0.569x0.84+0.36 row
+      ^0.618   @0,-1.2   kern 0.022 cell-pad
+      ^0.618   @0,-1.2   hlist 0.525x0.482+0.22 cell
+      ^0.618   @0,-1.2     hlist 0.525x0.482+0.22 char
+      ^0.618   @0,-1.2       glyph U+1D466#3355@1 0.51x0.482+0.22
+      ^0.618   @0,-1.2       kern 0.015 italic-correction
+      ^0.618   @0,-1.2   kern 0.022 cell-pad
+    kern 0
+    hlist 0.458x1.4505+0.9345 axis-centered
+      ^-0.0115 glyph U+007D#1366@1 0.458x1.462+0.923
+
+== display: \begin{aligned} (a+b)^2 &= a^2 + 2ab + b^2 \\ &\geq 4ab \end{aligned}
+hlist 10.4323x1.608+1.092 formula
+  hlist 10.4323x1.608+1.092 aligned
+    hlist 10.4323x1.608+1.092 array-body
+      ^0.768 vlist 10.4323x0.84+1.86 array
+      ^0.768   @0,0 hlist 10.4323x0.84+0.36 row
+      ^0.768   @0,0   kern 0 cell-pad
+      ^0.768   @0,0   hlist 3.3632x0.8297+0.196 cell
+      ^0.768   @0,0     glyph U+0028#1064@1 0.357x0.736+0.196
+      ^0.768   @0,0     glyph U+1D44E#3326@1 0.555x0.479+0.012
+      ^0.768   @0,0     kern 0.2222 space:ord-bin
+      ^0.768   @0,0     glyph U+002B#1196@1 0.72x0.558+0.04
+      ^0.768   @0,0     kern 0.2222 space:bin-ord
+      ^0.768   @0,0     hlist 0.523x0.705+0.012 char
+      ^0.768   @0,0       glyph U+1D44F#3327@1 0.518x0.705+0.012
+      ^0.768   @0,0       kern 0.005 italic-correction
+      ^0.768   @0,0     hlist 0.7638x0.8297+0.196 scripts
+      ^0.768   @0,0       glyph U+0029#1065@1 0.357x0.736+0.196
+      ^0.768   @0,0       kern 0 italic-correction
+      ^0.768   @0,0       ^0.36 hlist 0.3668x0.4697+0 superscript
+      ^0.768   @0,0       ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      ^0.768   @0,0       kern 0.04 space-after-script
+      ^0.768   @0,0   kern 0 cell-pad
+      ^0.768   @0,0   kern 0 column-sep
+      ^0.768   @0,0   kern 0 cell-pad
+      ^0.768   @0,0   hlist 7.069x0.8297+0.04 cell
+      ^0.768   @0,0     hlist 0x0+0 group
+      ^0.768   @0,0     kern 0.2778 space:ord-rel
+      ^0.768   @0,0     glyph U+003D#1202@1 0.72x0.395+0
+      ^0.768   @0,0     kern 0.2778 space:rel-ord
+      ^0.768   @0,0     hlist 0.9618x0.8297+0.012 scripts
+      ^0.768   @0,0       glyph U+1D44E#3326@1 0.555x0.479+0.012
+      ^0.768   @0,0       kern 0 italic-correction
+      ^0.768   @0,0       ^0.36 hlist 0.3668x0.4697+0 superscript
+      ^0.768   @0,0       ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      ^0.768   @0,0       kern 0.04 space-after-script
+      ^0.768   @0,0     kern 0.2222 space:ord-bin
+      ^0.768   @0,0     glyph U+002B#1196@1 0.72x0.558+0.04
+      ^0.768   @0,0     kern 0.2222 space:bin-ord
+      ^0.768   @0,0     glyph U+0032#1139@1 0.495x0.644+0
+      ^0.768   @0,0     glyph U+1D44E#3326@1 0.555x0.479+0.012
+      ^0.768   @0,0     hlist 0.523x0.705+0.012 char
+      ^0.768   @0,0       glyph U+1D44F#3327@1 0.518x0.705+0.012
+      ^0.768   @0,0       kern 0.005 italic-correction
+      ^0.768   @0,0     kern 0.2222 space:ord-bin
+      ^0.768   @0,0     glyph U+002B#1196@1 0.72x0.558+0.04
+      ^0.768   @0,0     kern 0.2222 space:bin-ord
+      ^0.768   @0,0     hlist 0.9298x0.8297+0.012 scripts
+      ^0.768   @0,0       glyph U+1D44F#3327@1 0.518x0.705+0.012
+      ^0.768   @0,0       kern 0.005 italic-correction
+      ^0.768   @0,0       ^0.36 hlist 0.3668x0.4697+0 superscript
+      ^0.768   @0,0       ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      ^0.768   @0,0       kern 0.04 space-after-script
+      ^0.768   @0,0   kern 0 cell-pad
+      ^0.768   @0,-1.5 hlist 10.4323x0.84+0.36 row
+      ^0.768   @0,-1.5   kern 3.3632 cell-pad
+      ^0.768   @0,-1.5   hlist 0x0+0 cell
+      ^0.768   @0,-1.5   kern 0 cell-pad
+      ^0.768   @0,-1.5   kern 0 column-sep
+      ^0.768   @0,-1.5   kern 0 cell-pad
+      ^0.768   @0,-1.5   hlist 2.8486x0.705+0.106 cell
+      ^0.768   @0,-1.5     hlist 0x0+0 group
+      ^0.768   @0,-1.5     kern 0.2778 space:ord-rel
+      ^0.768   @0,-1.5     glyph U+2265#1812@1 0.72x0.623+0.106
+      ^0.768   @0,-1.5     kern 0.2778 space:rel-ord
+      ^0.768   @0,-1.5     glyph U+0034#1141@1 0.495x0.645+0
+      ^0.768   @0,-1.5     glyph U+1D44E#3326@1 0.555x0.479+0.012
+      ^0.768   @0,-1.5     hlist 0.523x0.705+0.012 char
+      ^0.768   @0,-1.5       glyph U+1D44F#3327@1 0.518x0.705+0.012
+      ^0.768   @0,-1.5       kern 0.005 italic-correction
+      ^0.768   @0,-1.5   kern 4.2205 cell-pad
+
+== display: \left\lfloor \frac{n}{2} \right\rfloor + \left\lceil \frac{n}{2} \right\rceil = n
+hlist 6.251x1.119+0.64 formula
+  hlist 1.623x1.119+0.64 leftright
+    hlist 0.409x1.089+0.573 left
+      ^-0.014 glyph U+230A#2020@1 0.409x1.103+0.559
+    hlist 0.805x1.119+0.64 delimited
+      hlist 0.805x1.119+0.64 frac
+        kern 0.12 nulldelimiter
+        vlist 0.565x1.119+0.64 fraction
+          @0,0.258 rule 0.565x0.034+0.034 fraction-rule
+          @0,0.64 hlist 0.565x0.479+0.01 numerator
+          @0,0.64   glyph U+1D45B#3341@1 0.565x0.479+0.01
+          @0.035,-0.64 hlist 0.495x0.644+0 denominator
+          @0.035,-0.64   glyph U+0032#1139@1 0.495x0.644+0
+        kern 0.12 nulldelimiter
+    hlist 0.409x1.089+0.573 right
+      ^-0.014 glyph U+230B#2025@1 0.409x1.103+0.559
+  kern 0.2222 space:inner-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-inner
+  hlist 1.623x1.119+0.64 leftright
+    hlist 0.409x1.089+0.573 left
+      ^-0.014 glyph U+2308#2010@1 0.409x1.103+0.559
+    hlist 0.805x1.119+0.64 delimited
+      hlist 0.805x1.119+0.64 frac
+        kern 0.12 nulldelimiter
+        vlist 0.565x1.119+0.64 fraction
+          @0,0.258 rule 0.565x0.034+0.034 fraction-rule
+          @0,0.64 hlist 0.565x0.479+0.01 numerator
+          @0,0.64   glyph U+1D45B#3341@1 0.565x0.479+0.01
+          @0.035,-0.64 hlist 0.495x0.644+0 denominator
+          @0.035,-0.64   glyph U+0032#1139@1 0.495x0.644+0
+        kern 0.12 nulldelimiter
+    hlist 0.409x1.089+0.573 right
+      ^-0.014 glyph U+2309#2015@1 0.409x1.103+0.559
+  kern 0.2778 space:inner-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-ord
+  glyph U+1D45B#3341@1 0.565x0.479+0.01
+
+== display: \left\langle u, v \right\rangle \leq \left\| u \right\| \left\| v \right\|
+hlist 6.4079x0.724+0.208 formula
+  hlist 2.1737x0.724+0.208 leftright
+    hlist 0.339x0.724+0.208 left
+      ^-0.012 glyph U+27E8#2492@1 0.339x0.736+0.196
+    hlist 1.4957x0.479+0.132 delimited
+      glyph U+1D462#3348@1 0.565x0.477+0.01
+      glyph U+002C#1048@1 0.245x0.121+0.132
+      kern 0.1667 space:punct-ord
+      hlist 0.519x0.479+0.009 char
+        glyph U+1D463#3350@1 0.504x0.479+0.009
+        kern 0.015 italic-correction
+    hlist 0.339x0.724+0.208 right
+      ^-0.012 glyph U+27E9#2497@1 0.339x0.736+0.196
+  kern 0.2778 space:inner-rel
+  glyph U+2264#1811@1 0.72x0.623+0.106
+  kern 0.2778 space:rel-inner
+  hlist 1.419x0.721+0.205 leftright
+    hlist 0.427x0.721+0.205 left
+      ^0.015 glyph U+2016#1063@1 0.427x0.706+0.22
+    hlist 0.565x0.477+0.01 delimited
+      glyph U+1D462#3348@1 0.565x0.477+0.01
+    hlist 0.427x0.721+0.205 right
+      ^0.015 glyph U+2016#1063@1 0.427x0.706+0.22
+  kern 0.1667 space:inner-inner
+  hlist 1.373x0.721+0.205 leftright
+    hlist 0.427x0.721+0.205 left
+      ^0.015 glyph U+2016#1063@1 0.427x0.706+0.22
+    hlist 0.519x0.479+0.009 delimited
+      hlist 0.519x0.479+0.009 char
+        glyph U+1D463#3350@1 0.504x0.479+0.009
+        kern 0.015 italic-correction
+    hlist 0.427x0.721+0.205 right
+      ^0.015 glyph U+2016#1063@1 0.427x0.706+0.22
+
+== display: \sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p} \left(1 - \frac{1}{p^s}\right)^{-1}
+hlist 10.2895x1.5669+1.2387 formula
+  vlist 1.3545x1.5488+1.0815 limits
+    @0.1212,0 hlist 1.112x0.9205+0.4045 axis-centered
+    @0.1212,0   ^0.0015 glyph U+2211#1647@1 1.112x0.919+0.406 big-operator
+    @0.3143,1.2205 hlist 0.7259x0.3283+0 superscript
+    @0.3143,1.2205   glyph U+221E#6126@0.7 0.7259x0.3283+0
+    @0,-1.0745 hlist 1.3545x0.4669+0.007 subscript
+    @0,-1.0745   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    @0,-1.0745   glyph U+003D#4285@0.7 0.5404x0.2989+0
+    @0,-1.0745   glyph U+0031#4274@0.7 0.3563x0.4669+0
+  kern 0.1667 space:op-inner
+  hlist 1.167x1.279+0.65 frac
+    kern 0.12 nulldelimiter
+    vlist 0.927x1.279+0.65 fraction
+      @0,0.258 rule 0.927x0.034+0.034 fraction-rule
+      @0.216,0.64 hlist 0.495x0.639+0 numerator
+      @0.216,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-0.64 hlist 0.927x0.6139+0.01 denominator
+      @0,-0.64   hlist 0.927x0.6139+0.01 scripts
+      @0,-0.64     glyph U+1D45B#3341@1 0.565x0.479+0.01
+      @0,-0.64     kern 0 italic-correction
+      @0,-0.64     ^0.252 hlist 0.322x0.3619+0.0091 superscript
+      @0,-0.64     ^0.252   glyph U+1D460#4442@0.7 0.322x0.3619+0.0091
+      @0,-0.64     kern 0.04 space-after-script
+    kern 0.12 nulldelimiter
+  kern 0.2778 space:inner-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-op
+  vlist 1.417x0.923+1.2387 limits
+    @0,0 hlist 1.417x0.923+0.407 axis-centered
+    @0,0   ^0.004 glyph U+220F#1641@1 1.417x0.919+0.411 big-operator
+    @0.4964,-1.077 hlist 0.4242x0.3619+0.1617 subscript
+    @0.4964,-1.077   glyph U+1D45D#4439@0.7 0.4242x0.3619+0.1617
+  kern 0.1667 space:op-inner
+  hlist 4.7421x1.5669+0.86 scripts
+    hlist 3.8054x1.33+0.86 leftright
+      hlist 0.473x1.33+0.814 left
+        ^-0.012 glyph U+0028#1305@1 0.473x1.342+0.802
+      hlist 2.8594x1.279+0.86 delimited
+        glyph U+0031#1138@1 0.495x0.639+0
+        kern 0.2222 space:ord-bin
+        glyph U+2212#1197@1 0.72x0.293+0
+        kern 0.2222 space:bin-inner
+        hlist 1.2x1.279+0.86 frac
+          kern 0.12 nulldelimiter
+          vlist 0.96x1.279+0.86 fraction
+            @0,0.258 rule 0.96x0.034+0.034 fraction-rule
+            @0.2325,0.64 hlist 0.495x0.639+0 numerator
+            @0.2325,0.64   glyph U+0031#1138@1 0.495x0.639+0
+            @0,-0.64 hlist 0.96x0.6139+0.22 denominator
+            @0,-0.64   hlist 0.96x0.6139+0.22 scripts
+            @0,-0.64     glyph U+1D45D#3343@1 0.598x0.479+0.22
+            @0,-0.64     kern 0 italic-correction
+            @0,-0.64     ^0.252 hlist 0.322x0.3619+0.0091 superscript
+            @0,-0.64     ^0.252   glyph U+1D460#4442@0.7 0.322x0.3619+0.0091
+            @0,-0.64     kern 0.04 space-after-script
+          kern 0.12 nulldelimiter
+      hlist 0.473x1.33+0.814 right
+        ^-0.012 glyph U+0029#1317@1 0.473x1.342+0.802
+    kern 0 italic-correction
+    ^1.1 hlist 0.8967x0.4669+0 superscript
+    ^1.1   glyph U+2212#4284@0.7 0.5404x0.2135+0
+    ^1.1   glyph U+0031#4274@0.7 0.3563x0.4669+0
+    kern 0.04 space-after-script
+
+== display: \oint_\gamma f(z)\,dz = 2\pi i \sum_{k} \operatorname{Res}(f, a_k)
+hlist 12.5424x1.431+1.2346 formula
+  hlist 0.906x1.431+1.2346 scripts
+    hlist 1.007x1.431+0.915 axis-centered
+      ^0.002 glyph U+222E#1717@1 1.007x1.429+0.917 big-operator
+    kern -0.54 script-kern
+    ^-1.075 hlist 0.399x0.3647+0.1596 subscript
+    ^-1.075   glyph U+1D6FE#4482@0.7 0.399x0.3647+0.1596
+    kern 0.04 space-after-script
+  kern 0.1667 space:op-ord
+  hlist 0.597x0.711+0.225 char
+    glyph U+1D453#3331@1 0.577x0.711+0.225
+    kern 0.02 italic-correction
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.503x0.467+0 char
+    glyph U+1D467#3356@1 0.493x0.467+0
+    kern 0.01 italic-correction
+  glyph U+0029#1065@1 0.357x0.736+0.196
+  kern 0.1667 space
+  hlist 0.576x0.705+0.012 char
+    glyph U+1D451#3329@1 0.556x0.705+0.012
+    kern 0.02 italic-correction
+  hlist 0.503x0.467+0 char
+    glyph U+1D467#3356@1 0.493x0.467+0
+    kern 0.01 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-ord
+  glyph U+0032#1139@1 0.495x0.644+0
+  glyph U+1D70B#4030@1 0.634x0.473+0.009
+  hlist 0.294x0.665+0.009 char
+    glyph U+1D456#3334@1 0.274x0.665+0.009
+    kern 0.02 italic-correction
+  kern 0.1667 space:ord-op
+  vlist 1.112x0.9205+1.0836 limits
+    @0,0 hlist 1.112x0.9205+0.4045 axis-centered
+    @0,0   ^0.0015 glyph U+2211#1647@1 1.112x0.919+0.406 big-operator
+    @0.3408,-1.0745 hlist 0.4305x0.5222+0.0091 subscript
+    @0.3408,-1.0745   glyph U+1D458#4434@0.7 0.4305x0.5222+0.0091
+  kern 0.1667 space:op-op
+  hlist 1.518x0.657+0.011 operator-name
+    glyph U+0052#20@1 0.659x0.657+0
+    glyph U+0065#259@1 0.464x0.485+0.01
+    glyph U+0073#274@1 0.395x0.485+0.011
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.597x0.711+0.225 char
+    glyph U+1D453#3331@1 0.577x0.711+0.225
+    kern 0.02 italic-correction
+  glyph U+002C#1048@1 0.245x0.121+0.132
+  kern 0.1667 space:punct-ord
+  hlist 1.0255x0.479+0.2191 scripts
+    glyph U+1D44E#3326@1 0.555x0.479+0.012
+    kern 0 script-kern
+    ^-0.21 hlist 0.4305x0.5222+0.0091 subscript
+    ^-0.21   glyph U+1D458#4434@0.7 0.4305x0.5222+0.0091
+    kern 0.04 space-after-script
+  glyph U+0029#1065@1 0.357x0.736+0.196
+
+== display: E = mc^2, \quad \gamma = \frac{1}{\sqrt{1 - v^2/c^2}}
+hlist 11.5836x1.279+1.191 formula
+  hlist 0.644x0.657+0 char
+    glyph U+1D438#3304@1 0.614x0.657+0
+    kern 0.03 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-ord
+  glyph U+1D45A#3340@1 0.83x0.479+0.01
+  hlist 0.8208x0.8297+0.012 scripts
+    glyph U+1D450#3328@1 0.414x0.479+0.012
+    kern 0 italic-correction
+    ^0.36 hlist 0.3668x0.4697+0 superscript
+    ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.04 space-after-script
+  glyph U+002C#1048@1 0.245x0.121+0.132
+  kern 1 space
+  kern 0.1667 space:punct-ord
+  glyph U+1D6FE#4017@1 0.5x0.475+0.214
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-inner
+  hlist 4.826x1.279+1.191 frac
+    kern 0.12 nulldelimiter
+    vlist 4.586x1.279+1.191 fraction
+      @0,0.258 rule 4.586x0.034+0.034 fraction-rule
+      @2.0455,0.64 hlist 0.495x0.639+0 numerator
+      @2.0455,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-0.9903 hlist 4.586x1.0644+0.2007 denominator
+      @0,-0.9903   hlist 4.586x1.0644+0.2007 radical
+      @0,-0.9903     ^0.0644 glyph U+221A#1657@1 0.794x0.922+0.265
+      @0,-0.9903     vlist 3.792x1.0644+0.089 radical-body
+      @0,-0.9903       @0,0 hlist 3.792x0.7217+0.089 radicand
+      @0,-0.9903       @0,0   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-0.9903       @0,0   kern 0.2222 space:ord-bin
+      @0,-0.9903       @0,0   glyph U+2212#1197@1 0.72x0.293+0
+      @0,-0.9903       @0,0   kern 0.2222 space:bin-ord
+      @0,-0.9903       @0,0   hlist 0.9258x0.7217+0.009 scripts
+      @0,-0.9903       @0,0     glyph U+1D463#3350@1 0.504x0.479+0.009
+      @0,-0.9903       @0,0     kern 0.015 italic-correction
+      @0,-0.9903       @0,0     ^0.252 hlist 0.3668x0.4697+0 superscript
+      @0,-0.9903       @0,0     ^0.252   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      @0,-0.9903       @0,0     kern 0.04 space-after-script
+      @0,-0.9903       @0,0   glyph U+002F#1060@1 0.386x0.709+0.089
+      @0,-0.9903       @0,0   hlist 0.8208x0.7217+0.012 scripts
+      @0,-0.9903       @0,0     glyph U+1D450#3328@1 0.414x0.479+0.012
+      @0,-0.9903       @0,0     kern 0 italic-correction
+      @0,-0.9903       @0,0     ^0.252 hlist 0.3668x0.4697+0 superscript
+      @0,-0.9903       @0,0     ^0.252   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      @0,-0.9903       @0,0     kern 0.04 space-after-script
+      @0,-0.9903       @0,0.9184 rule 3.792x0.068+0 radical-rule
+      @0,-0.9903       @0,1.0644 kern 0
+    kern 0.12 nulldelimiter
+
+== display: A \to B \Rightarrow C \iff D \mapsto E \longrightarrow F
+hlist 12.8088x0.67+0.046 formula
+  glyph U+1D434#3300@1 0.681x0.661+0
+  kern 0.2778 space:ord-rel
+  glyph U+2192#1510@1 0.948x0.459+0
+  kern 0.2778 space:rel-ord
+  hlist 0.623x0.657+0 char
+    glyph U+1D435#3301@1 0.593x0.657+0
+    kern 0.03 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+21D2#1579@1 0.887x0.564+0.046
+  kern 0.2778 space:rel-ord
+  hlist 0.706x0.67+0.011 char
+    glyph U+1D436#3302@1 0.656x0.67+0.011
+    kern 0.05 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+27FA#2527@1 1.612x0.529+0.01
+  kern 0.2778 space:rel-ord
+  hlist 0.722x0.657+0 char
+    glyph U+1D437#3303@1 0.702x0.657+0
+    kern 0.02 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+21A6#1532@1 0.948x0.461+0
+  kern 0.2778 space:rel-ord
+  hlist 0.644x0.657+0 char
+    glyph U+1D438#3304@1 0.614x0.657+0
+    kern 0.03 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+27F6#2523@1 1.612x0.46+0
+  kern 0.2778 space:rel-ord
+  hlist 0.648x0.657+0 char
+    glyph U+1D439#3305@1 0.583x0.657+0
+    kern 0.065 italic-correction
+
+== display: a \leq b \neq c \approx d \equiv e \subseteq F \in G \sim h
+hlist 13.3699x0.706+0.16 formula
+  glyph U+1D44E#3326@1 0.555x0.479+0.012
+  kern 0.2778 space:ord-rel
+  glyph U+2264#1811@1 0.72x0.623+0.106
+  kern 0.2778 space:rel-ord
+  hlist 0.523x0.705+0.012 char
+    glyph U+1D44F#3327@1 0.518x0.705+0.012
+    kern 0.005 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+2260#1805@1 0.72x0.678+0.16
+  kern 0.2778 space:rel-ord
+  glyph U+1D450#3328@1 0.414x0.479+0.012
+  kern 0.2778 space:ord-rel
+  glyph U+2248#1779@1 0.72x0.486+0
+  kern 0.2778 space:rel-ord
+  hlist 0.576x0.705+0.012 char
+    glyph U+1D451#3329@1 0.556x0.705+0.012
+    kern 0.02 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+2261#1807@1 0.72x0.489+0
+  kern 0.2778 space:rel-ord
+  glyph U+1D452#3330@1 0.424x0.479+0.012
+  kern 0.2778 space:ord-rel
+  glyph U+2286#1862@1 0.72x0.621+0.106
+  kern 0.2778 space:rel-ord
+  hlist 0.648x0.657+0 char
+    glyph U+1D439#3305@1 0.583x0.657+0
+    kern 0.065 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+2208#1629@1 0.72x0.543+0.026
+  kern 0.2778 space:rel-ord
+  hlist 0.722x0.67+0.011 char
+    glyph U+1D43A#3306@1 0.697x0.67+0.011
+    kern 0.025 italic-correction
+  kern 0.2778 space:ord-rel
+  glyph U+223C#1760@1 0.72x0.37+0
+  kern 0.2778 space:rel-ord
+  hlist 0.579x0.706+0.01 char
+    glyph U+210E#1224@1 0.569x0.706+0.01
+    kern 0.01 italic-correction
+
+== display: a\,b\:c\;d\quad e\qquad f\!g \phantom{xyz} h
+hlist 9.268x0.711+0.225 formula
+  glyph U+1D44E#3326@1 0.555x0.479+0.012
+  kern 0.1667 space
+  hlist 0.523x0.705+0.012 char
+    glyph U+1D44F#3327@1 0.518x0.705+0.012
+    kern 0.005 italic-correction
+  kern 0.2222 space
+  glyph U+1D450#3328@1 0.414x0.479+0.012
+  kern 0.2778 space
+  hlist 0.576x0.705+0.012 char
+    glyph U+1D451#3329@1 0.556x0.705+0.012
+    kern 0.02 italic-correction
+  kern 1 space
+  glyph U+1D452#3330@1 0.424x0.479+0.012
+  kern 2 space
+  hlist 0.597x0.711+0.225 char
+    glyph U+1D453#3331@1 0.577x0.711+0.225
+    kern 0.02 italic-correction
+  kern -0.1667 space
+  glyph U+1D454#3332@1 0.503x0.479+0.225
+  hlist 1.597x0.482+0.22 phantom hidden
+  hlist 0.579x0.706+0.01 char
+    glyph U+210E#1224@1 0.569x0.706+0.01
+    kern 0.01 italic-correction
+
+== display: \newcommand{\norm}[1]{\left\lVert #1 \right\rVert} \norm{\frac{x}{2}} \leq \norm{x}
+hlist 4.3616x1.135+0.64 formula
+  hlist 1.663x1.135+0.64 leftright
+    hlist 0.427x1.135+0.619 left
+      ^-0.619 vlist 0.427x1.754+0 assembly
+      ^-0.619   @0,0.22 glyph U+2016#1063@1 0.427x0.706+0.22
+      ^-0.619   @0,1.047 glyph U+2016#1063@1 0.427x0.706+0.22
+    hlist 0.809x1.119+0.64 delimited
+      hlist 0.809x1.119+0.64 frac
+        kern 0.12 nulldelimiter
+        vlist 0.569x1.119+0.64 fraction
+          @0,0.258 rule 0.569x0.034+0.034 fraction-rule
+          @0,0.64 hlist 0.569x0.479+0.01 numerator
+          @0,0.64   hlist 0.569x0.479+0.01 char
+          @0,0.64     glyph U+1D465#3354@1 0.559x0.479+0.01
+          @0,0.64     kern 0.01 italic-correction
+          @0.037,-0.64 hlist 0.495x0.644+0 denominator
+          @0.037,-0.64   glyph U+0032#1139@1 0.495x0.644+0
+        kern 0.12 nulldelimiter
+    hlist 0.427x1.135+0.619 right
+      ^-0.619 vlist 0.427x1.754+0 assembly
+      ^-0.619   @0,0.22 glyph U+2016#1063@1 0.427x0.706+0.22
+      ^-0.619   @0,1.047 glyph U+2016#1063@1 0.427x0.706+0.22
+  kern 0.2778 space:inner-rel
+  glyph U+2264#1811@1 0.72x0.623+0.106
+  kern 0.2778 space:rel-inner
+  hlist 1.423x0.721+0.205 leftright
+    hlist 0.427x0.721+0.205 left
+      ^0.015 glyph U+2016#1063@1 0.427x0.706+0.22
+    hlist 0.569x0.479+0.01 delimited
+      hlist 0.569x0.479+0.01 char
+        glyph U+1D465#3354@1 0.559x0.479+0.01
+        kern 0.01 italic-correction
+    hlist 0.427x0.721+0.205 right
+      ^0.015 glyph U+2016#1063@1 0.427x0.706+0.22
+
+== display: \frac{1}{1 + \frac{1}{1 + \frac{1}{1 + \frac{1}{x}}}}
+hlist 4.3954x1.279+2.5049 formula
+  hlist 4.3954x1.279+2.5049 frac
+    kern 0.12 nulldelimiter
+    vlist 4.1554x1.279+2.5049 fraction
+      @0,0.258 rule 4.1554x0.034+0.034 fraction-rule
+      @1.8302,0.64 hlist 0.495x0.639+0 numerator
+      @1.8302,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-0.9779 hlist 4.1554x1.0519+1.527 denominator
+      @0,-0.9779   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-0.9779   kern 0.2222 space:ord-bin
+      @0,-0.9779   glyph U+002B#1196@1 0.72x0.558+0.04
+      @0,-0.9779   kern 0.2222 space:bin-inner
+      @0,-0.9779   hlist 2.496x1.0519+1.527 frac
+      @0,-0.9779     kern 0.12 nulldelimiter
+      @0,-0.9779     vlist 2.256x1.0519+1.527 fraction
+      @0,-0.9779       @0,0.258 rule 2.256x0.034+0.034 fraction-rule
+      @0,-0.9779       @0.9499,0.585 hlist 0.3563x0.4669+0 numerator
+      @0,-0.9779       @0.9499,0.585   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      @0,-0.9779       @0,-0.6204 hlist 2.256x0.7764+0.9067 denominator
+      @0,-0.9779       @0,-0.6204   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      @0,-0.9779       @0,-0.6204   glyph U+002B#4283@0.7 0.5404x0.4053+0.0322
+      @0,-0.9779       @0,-0.6204   hlist 1.3593x0.7764+0.9067 frac
+      @0,-0.9779       @0,-0.6204     kern 0.084 nulldelimiter
+      @0,-0.9779       @0,-0.6204     vlist 1.1913x0.7764+0.9067 fraction
+      @0,-0.9779       @0,-0.6204       @0,0.1806 rule 1.1913x0.0238+0.0238 fraction-rule
+      @0,-0.9779       @0,-0.6204       @0.4557,0.4095 hlist 0.28x0.3669+0 numerator
+      @0,-0.9779       @0,-0.6204       @0.4557,0.4095   glyph U+0031#4274@0.55 0.28x0.3669+0
+      @0,-0.9779       @0,-0.6204       @0,-0.5794 hlist 1.1913x0.6886+0.3273 denominator
+      @0,-0.9779       @0,-0.6204       @0,-0.5794   glyph U+0031#4274@0.55 0.28x0.3669+0
+      @0,-0.9779       @0,-0.6204       @0,-0.5794   glyph U+002B#4283@0.55 0.4246x0.3185+0.0253
+      @0,-0.9779       @0,-0.6204       @0,-0.5794   hlist 0.4868x0.6886+0.3273 frac
+      @0,-0.9779       @0,-0.6204       @0,-0.5794     kern 0.066 nulldelimiter
+      @0,-0.9779       @0,-0.6204       @0,-0.5794     vlist 0.3548x0.6886+0.3273 fraction
+      @0,-0.9779       @0,-0.6204       @0,-0.5794       @0,0.1419 rule 0.3548x0.0187+0.0187 fraction-rule
+      @0,-0.9779       @0,-0.6204       @0,-0.5794       @0.0374,0.3218 hlist 0.28x0.3669+0 numerator
+      @0,-0.9779       @0,-0.6204       @0,-0.5794       @0.0374,0.3218   glyph U+0031#4274@0.55 0.28x0.3669+0
+      @0,-0.9779       @0,-0.6204       @0,-0.5794       @0,-0.3217 hlist 0.3548x0.2844+0.0055 denominator
+      @0,-0.9779       @0,-0.6204       @0,-0.5794       @0,-0.3217   hlist 0.3548x0.2844+0.0055 char
+      @0,-0.9779       @0,-0.6204       @0,-0.5794       @0,-0.3217     glyph U+1D465#4450@0.55 0.3493x0.2844+0.0055
+      @0,-0.9779       @0,-0.6204       @0,-0.5794       @0,-0.3217     kern 0.0055 italic-correction
+      @0,-0.9779       @0,-0.6204       @0,-0.5794     kern 0.066 nulldelimiter
+      @0,-0.9779       @0,-0.6204     kern 0.084 nulldelimiter
+      @0,-0.9779     kern 0.12 nulldelimiter
+    kern 0.12 nulldelimiter
+
+== display: \sqrt{x} \sqrt{y} \sqrt{\frac{a}{b}} \sqrt{\sum_{i=1}^n x_i^2}
+hlist 8.1474x1.8984+1.0808 formula
+  hlist 1.363x1.025+0.24 radical
+    ^0.025 glyph U+221A#1657@1 0.794x0.922+0.265
+    vlist 0.569x1.025+0.01 radical-body
+      @0,0 hlist 0.569x0.479+0.01 radicand
+      @0,0   hlist 0.569x0.479+0.01 char
+      @0,0     glyph U+1D465#3354@1 0.559x0.479+0.01
+      @0,0     kern 0.01 italic-correction
+      @0,0.879 rule 0.569x0.068+0 radical-rule
+      @0,1.025 kern 0
+  hlist 1.319x0.9215+0.3435 radical
+    ^-0.0785 glyph U+221A#1657@1 0.794x0.922+0.265
+    vlist 0.525x0.9215+0.22 radical-body
+      @0,0 hlist 0.525x0.482+0.22 radicand
+      @0,0   hlist 0.525x0.482+0.22 char
+      @0,0     glyph U+1D466#3355@1 0.51x0.482+0.22
+      @0,0     kern 0.015 italic-correction
+      @0,0.7755 rule 0.525x0.068+0 radical-rule
+      @0,0.9215 kern 0
+  hlist 1.972x1.6155+0.8325 radical
+    ^-0.5675 glyph U+221A#1659@1 1.177x2.105+0.265
+    vlist 0.795x1.6155+0.652 radical-body
+      @0,0 hlist 0.795x1.119+0.652 radicand
+      @0,0   hlist 0.795x1.119+0.652 frac
+      @0,0     kern 0.12 nulldelimiter
+      @0,0     vlist 0.555x1.119+0.652 fraction
+      @0,0       @0,0.258 rule 0.555x0.034+0.034 fraction-rule
+      @0,0       @0,0.64 hlist 0.555x0.479+0.012 numerator
+      @0,0       @0,0.64   glyph U+1D44E#3326@1 0.555x0.479+0.012
+      @0,0       @0.016,-0.64 hlist 0.523x0.705+0.012 denominator
+      @0,0       @0.016,-0.64   hlist 0.523x0.705+0.012 char
+      @0,0       @0.016,-0.64     glyph U+1D44F#3327@1 0.518x0.705+0.012
+      @0,0       @0.016,-0.64     kern 0.005 italic-correction
+      @0,0     kern 0.12 nulldelimiter
+      @0,1.4695 rule 0.795x0.068+0 radical-rule
+      @0,1.6155 kern 0
+  hlist 3.4934x1.8984+1.0808 radical
+    ^-1.0808 vlist 1.212x2.9012+0 assembly
+    ^-1.0808   @0,0.005 glyph U+221A#1661@1 1.212x1.899+0.005
+    ^-1.0808   @0,1.7566 glyph U+221A#1664@1 1.212x0.65+0
+    ^-1.0808   @0,2.2592 glyph U+221A#1662@1 1.212x0.641+0
+    vlist 2.2814x1.8984+1.0808 radical-body
+      @0,0 hlist 2.2814x1.5824+1.0808 radicand
+      @0,0   vlist 1.1389x1.5824+1.0808 limits
+      @0,0     @0.0134,0 hlist 1.112x0.9205+0.4045 axis-centered
+      @0,0     @0.0134,0   ^0.0015 glyph U+2211#1647@1 1.112x0.919+0.406 big-operator
+      @0,0     @0.3406,1.2205 hlist 0.4578x0.3619+0.007 superscript
+      @0,0     @0.3406,1.2205   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+      @0,0     @0,-1.0745 hlist 1.1389x0.5033+0.0063 subscript
+      @0,0     @0,-1.0745   hlist 0.2422x0.5033+0.0063 char
+      @0,0     @0,-1.0745     glyph U+1D456#4430@0.7 0.2282x0.5033+0.0063
+      @0,0     @0,-1.0745     kern 0.014 italic-correction
+      @0,0     @0,-1.0745   glyph U+003D#4285@0.7 0.5404x0.2989+0
+      @0,0     @0,-1.0745   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      @0,0   kern 0.1667 space:op-ord
+      @0,0   hlist 0.9758x0.8497+0.2796 scripts
+      @0,0     glyph U+1D465#3354@1 0.559x0.479+0.01
+      @0,0     kern 0 script-kern
+      @0,0     vlist 0.3768x0.8497+0.2796 scripts
+      @0,0       @0.01,0.38 hlist 0.3668x0.4697+0 superscript
+      @0,0       @0.01,0.38   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      @0,0       @0,-0.2733 hlist 0.2422x0.5033+0.0063 subscript
+      @0,0       @0,-0.2733   hlist 0.2422x0.5033+0.0063 char
+      @0,0       @0,-0.2733     glyph U+1D456#4430@0.7 0.2282x0.5033+0.0063
+      @0,0       @0,-0.2733     kern 0.014 italic-correction
+      @0,0     kern 0.04 space-after-script
+      @0,1.7524 rule 2.2814x0.068+0 radical-rule
+      @0,1.8984 kern 0
+
+== display: \frac{a}{b} + \unknowncommand + c
+hlist 12.2849x1.119+0.652 formula
+  hlist 0.795x1.119+0.652 frac
+    kern 0.12 nulldelimiter
+    vlist 0.555x1.119+0.652 fraction
+      @0,0.258 rule 0.555x0.034+0.034 fraction-rule
+      @0,0.64 hlist 0.555x0.479+0.012 numerator
+      @0,0.64   glyph U+1D44E#3326@1 0.555x0.479+0.012
+      @0.016,-0.64 hlist 0.523x0.705+0.012 denominator
+      @0.016,-0.64   hlist 0.523x0.705+0.012 char
+      @0.016,-0.64     glyph U+1D44F#3327@1 0.518x0.705+0.012
+      @0.016,-0.64     kern 0.005 italic-correction
+    kern 0.12 nulldelimiter
+  kern 0.2222 space:inner-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-ord
+  hlist 8.747x0.709+0.089 error error
+    glyph U+005C#1061@1 0.385x0.709+0.089
+    glyph U+0075#276@1 0.57x0.478+0.01
+    glyph U+006E#269@1 0.576x0.485+0
+    glyph U+006B#266@1 0.542x0.706+0
+    glyph U+006E#269@1 0.576x0.485+0
+    glyph U+006F#270@1 0.514x0.485+0.01
+    glyph U+0077#278@1 0.749x0.473+0.006
+    glyph U+006E#269@1 0.576x0.485+0
+    glyph U+0063#257@1 0.446x0.485+0.01
+    glyph U+006F#270@1 0.514x0.485+0.01
+    glyph U+006D#268@1 0.852x0.485+0
+    glyph U+006D#268@1 0.852x0.485+0
+    glyph U+0061#255@1 0.48x0.485+0.007
+    glyph U+006E#269@1 0.576x0.485+0
+    glyph U+0064#258@1 0.539x0.706+0.008
+  kern 0.2222 space:ord-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-ord
+  glyph U+1D450#3328@1 0.414x0.479+0.012
+
+== display: x
+hlist 0.569x0.479+0.01 formula
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+
+== display: x^2
+hlist 0.9758x0.8297+0.01 formula
+  hlist 0.9758x0.8297+0.01 scripts
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+    ^0.36 hlist 0.3668x0.4697+0 superscript
+    ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.04 space-after-script
+
+== display: x_2
+hlist 0.9658x0.479+0.21 formula
+  hlist 0.9658x0.479+0.21 scripts
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0 script-kern
+    ^-0.21 hlist 0.3668x0.4697+0 subscript
+    ^-0.21   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.04 space-after-script
+
+== display: x_i^2
+hlist 0.9758x0.8497+0.2796 formula
+  hlist 0.9758x0.8497+0.2796 scripts
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0 script-kern
+    vlist 0.3768x0.8497+0.2796 scripts
+      @0.01,0.38 hlist 0.3668x0.4697+0 superscript
+      @0.01,0.38   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      @0,-0.2733 hlist 0.2422x0.5033+0.0063 subscript
+      @0,-0.2733   hlist 0.2422x0.5033+0.0063 char
+      @0,-0.2733     glyph U+1D456#4430@0.7 0.2282x0.5033+0.0063
+      @0,-0.2733     kern 0.014 italic-correction
+    kern 0.04 space-after-script
+
+== display: \frac{1}{2}
+hlist 0.735x1.279+0.64 formula
+  hlist 0.735x1.279+0.64 frac
+    kern 0.12 nulldelimiter
+    vlist 0.495x1.279+0.64 fraction
+      @0,0.258 rule 0.495x0.034+0.034 fraction-rule
+      @0,0.64 hlist 0.495x0.639+0 numerator
+      @0,0.64   glyph U+0031#1138@1 0.495x0.639+0
+      @0,-0.64 hlist 0.495x0.644+0 denominator
+      @0,-0.64   glyph U+0032#1139@1 0.495x0.644+0
+    kern 0.12 nulldelimiter
+
+== display: \tfrac{1}{2}
+hlist 0.6068x1.0519+0.585 formula
+  hlist 0.6068x1.0519+0.585 frac
+    kern 0.12 nulldelimiter
+    vlist 0.3668x1.0519+0.585 fraction
+      @0,0.258 rule 0.3668x0.034+0.034 fraction-rule
+      @0.0053,0.585 hlist 0.3563x0.4669+0 numerator
+      @0.0053,0.585   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      @0,-0.585 hlist 0.3668x0.4697+0 denominator
+      @0,-0.585   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.12 nulldelimiter
+
+== display: \dfrac{a}{b}
+hlist 0.795x1.119+0.652 formula
+  hlist 0.795x1.119+0.652 frac
+    kern 0.12 nulldelimiter
+    vlist 0.555x1.119+0.652 fraction
+      @0,0.258 rule 0.555x0.034+0.034 fraction-rule
+      @0,0.64 hlist 0.555x0.479+0.012 numerator
+      @0,0.64   glyph U+1D44E#3326@1 0.555x0.479+0.012
+      @0.016,-0.64 hlist 0.523x0.705+0.012 denominator
+      @0.016,-0.64   hlist 0.523x0.705+0.012 char
+      @0.016,-0.64     glyph U+1D44F#3327@1 0.518x0.705+0.012
+      @0.016,-0.64     kern 0.005 italic-correction
+    kern 0.12 nulldelimiter
+
+== display: a \over b
+hlist 0.795x1.119+0.652 formula
+  hlist 0.795x1.119+0.652 frac
+    kern 0.12 nulldelimiter
+    vlist 0.555x1.119+0.652 fraction
+      @0,0.258 rule 0.555x0.034+0.034 fraction-rule
+      @0,0.64 hlist 0.555x0.479+0.012 numerator
+      @0,0.64   glyph U+1D44E#3326@1 0.555x0.479+0.012
+      @0.016,-0.64 hlist 0.523x0.705+0.012 denominator
+      @0.016,-0.64   hlist 0.523x0.705+0.012 char
+      @0.016,-0.64     glyph U+1D44F#3327@1 0.518x0.705+0.012
+      @0.016,-0.64     kern 0.005 italic-correction
+    kern 0.12 nulldelimiter
+
+== display: {n \choose k}
+hlist 1.603x1.57+1.054 formula
+  hlist 1.603x1.57+1.054 group
+    hlist 1.603x1.57+1.054 stack
+      hlist 0.519x1.57+1.054 axis-centered
+        ^-0.012 glyph U+0028#1307@1 0.519x1.582+1.042
+      vlist 0.565x1.259+0.7 fraction
+        @0,0.78 hlist 0.565x0.479+0.01 numerator
+        @0,0.78   glyph U+1D45B#3341@1 0.565x0.479+0.01
+        @0.0135,-0.69 hlist 0.538x0.705+0.01 denominator
+        @0.0135,-0.69   hlist 0.538x0.705+0.01 char
+        @0.0135,-0.69     glyph U+1D458#3338@1 0.533x0.705+0.01
+        @0.0135,-0.69     kern 0.005 italic-correction
+      hlist 0.519x1.57+1.054 axis-centered
+        ^-0.012 glyph U+0029#1319@1 0.519x1.582+1.042
+
+== display: \sqrt{2}
+hlist 1.289x1.1125+0.1525 formula
+  hlist 1.289x1.1125+0.1525 radical
+    ^0.1125 glyph U+221A#1657@1 0.794x0.922+0.265
+    vlist 0.495x1.1125+0 radical-body
+      @0,0 hlist 0.495x0.644+0 radicand
+      @0,0   glyph U+0032#1139@1 0.495x0.644+0
+      @0,0.9665 rule 0.495x0.068+0 radical-rule
+      @0,1.1125 kern 0
+
+== display: \sqrt[n]{x}
+hlist 1.4527x1.025+0.24 formula
+  hlist 1.4527x1.025+0.24 radical
+    kern 0.065 kern-before-degree
+    ^0.4184 hlist 0.3597x0.2844+0.0055 degree
+    ^0.4184   glyph U+1D45B#4437@0.55 0.3597x0.2844+0.0055
+    kern -0.335 kern-after-degree
+    ^0.025 glyph U+221A#1657@1 0.794x0.922+0.265
+    vlist 0.569x1.025+0.01 radical-body
+      @0,0 hlist 0.569x0.479+0.01 radicand
+      @0,0   hlist 0.569x0.479+0.01 char
+      @0,0     glyph U+1D465#3354@1 0.559x0.479+0.01
+      @0,0     kern 0.01 italic-correction
+      @0,0.879 rule 0.569x0.068+0 radical-rule
+      @0,1.025 kern 0
+
+== display: \left( x \right)
+hlist 1.283x0.724+0.208 formula
+  hlist 1.283x0.724+0.208 leftright
+    hlist 0.357x0.724+0.208 left
+      ^-0.012 glyph U+0028#1064@1 0.357x0.736+0.196
+    hlist 0.569x0.479+0.01 delimited
+      hlist 0.569x0.479+0.01 char
+        glyph U+1D465#3354@1 0.559x0.479+0.01
+        kern 0.01 italic-correction
+    hlist 0.357x0.724+0.208 right
+      ^-0.012 glyph U+0029#1065@1 0.357x0.736+0.196
+
+== display: \left[ \frac{a}{b} \right]
+hlist 1.613x1.119+0.652 formula
+  hlist 1.613x1.119+0.652 leftright
+    hlist 0.409x1.091+0.575 left
+      ^-0.012 glyph U+005B#1327@1 0.409x1.103+0.563
+    hlist 0.795x1.119+0.652 delimited
+      hlist 0.795x1.119+0.652 frac
+        kern 0.12 nulldelimiter
+        vlist 0.555x1.119+0.652 fraction
+          @0,0.258 rule 0.555x0.034+0.034 fraction-rule
+          @0,0.64 hlist 0.555x0.479+0.012 numerator
+          @0,0.64   glyph U+1D44E#3326@1 0.555x0.479+0.012
+          @0.016,-0.64 hlist 0.523x0.705+0.012 denominator
+          @0.016,-0.64   hlist 0.523x0.705+0.012 char
+          @0.016,-0.64     glyph U+1D44F#3327@1 0.518x0.705+0.012
+          @0.016,-0.64     kern 0.005 italic-correction
+        kern 0.12 nulldelimiter
+    hlist 0.409x1.091+0.575 right
+      ^-0.012 glyph U+005D#1339@1 0.409x1.103+0.563
+
+== display: \left. \frac{dy}{dx} \right|_{x=0}
+hlist 3.2099x1.367+0.9103 formula
+  hlist 3.2099x1.367+0.9103 scripts
+    hlist 1.772x1.367+0.7412 leftright
+      hlist 0.12x0+0 left
+        ^0.258 kern 0.12 nulldelimiter
+      hlist 1.385x1.367+0.652 delimited
+        hlist 1.385x1.367+0.652 frac
+          kern 0.12 nulldelimiter
+          vlist 1.145x1.367+0.652 fraction
+            @0,0.258 rule 1.145x0.034+0.034 fraction-rule
+            @0.022,0.662 hlist 1.101x0.705+0.22 numerator
+            @0.022,0.662   hlist 0.576x0.705+0.012 char
+            @0.022,0.662     glyph U+1D451#3329@1 0.556x0.705+0.012
+            @0.022,0.662     kern 0.02 italic-correction
+            @0.022,0.662   hlist 0.525x0.482+0.22 char
+            @0.022,0.662     glyph U+1D466#3355@1 0.51x0.482+0.22
+            @0.022,0.662     kern 0.015 italic-correction
+            @0,-0.64 hlist 1.145x0.705+0.012 denominator
+            @0,-0.64   hlist 0.576x0.705+0.012 char
+            @0,-0.64     glyph U+1D451#3329@1 0.556x0.705+0.012
+            @0,-0.64     kern 0.02 italic-correction
+            @0,-0.64   hlist 0.569x0.479+0.01 char
+            @0,-0.64     glyph U+1D465#3354@1 0.559x0.479+0.01
+            @0,-0.64     kern 0.01 italic-correction
+          kern 0.12 nulldelimiter
+      hlist 0.267x1.2572+0.7412 right
+        ^-0.7412 vlist 0.267x1.9984+0 assembly
+        ^-0.7412   @0,0.22 glyph U+007C#1062@1 0.267x0.706+0.22
+        ^-0.7412   @0,0.7557 glyph U+007C#1062@1 0.267x0.706+0.22
+        ^-0.7412   @0,1.2914 glyph U+007C#1062@1 0.267x0.706+0.22
+    kern 0 script-kern
+    ^-0.9012 hlist 1.3979x0.4683+0.0091 subscript
+    ^-0.9012   hlist 0.4515x0.3619+0.007 char
+    ^-0.9012     glyph U+1D465#4450@0.7 0.4445x0.3619+0.007
+    ^-0.9012     kern 0.007 italic-correction
+    ^-0.9012   glyph U+003D#4285@0.7 0.5404x0.2989+0
+    ^-0.9012   glyph U+0030#4273@0.7 0.406x0.4683+0.0091
+    kern 0.04 space-after-script
+
+== display: \bigl( x \bigr)
+hlist 1.283x0.724+0.208 formula
+  hlist 0.357x0.724+0.208 axis-centered
+    ^-0.012 glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  hlist 0.357x0.724+0.208 axis-centered
+    ^-0.012 glyph U+0029#1065@1 0.357x0.736+0.196
+
+== display: \sum_{i=1}^n
+hlist 1.1389x1.5824+1.0808 formula
+  vlist 1.1389x1.5824+1.0808 limits
+    @0.0134,0 hlist 1.112x0.9205+0.4045 axis-centered
+    @0.0134,0   ^0.0015 glyph U+2211#1647@1 1.112x0.919+0.406 big-operator
+    @0.3406,1.2205 hlist 0.4578x0.3619+0.007 superscript
+    @0.3406,1.2205   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+    @0,-1.0745 hlist 1.1389x0.5033+0.0063 subscript
+    @0,-1.0745   hlist 0.2422x0.5033+0.0063 char
+    @0,-1.0745     glyph U+1D456#4430@0.7 0.2282x0.5033+0.0063
+    @0,-1.0745     kern 0.014 italic-correction
+    @0,-1.0745   glyph U+003D#4285@0.7 0.5404x0.2989+0
+    @0,-1.0745   glyph U+0031#4274@0.7 0.3563x0.4669+0
+
+== display: \int_0^1
+hlist 1.4283x1.6679+1.0841 formula
+  hlist 1.4283x1.6679+1.0841 scripts
+    hlist 1.032x1.431+0.915 axis-centered
+      ^0.002 glyph U+222B#1699@1 1.032x1.429+0.917 big-operator
+    kern -0.54 script-kern
+    vlist 0.8963x1.6679+1.0841 scripts
+      @0.54,1.201 hlist 0.3563x0.4669+0 superscript
+      @0.54,1.201   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      @0,-1.075 hlist 0.406x0.4683+0.0091 subscript
+      @0,-1.075   glyph U+0030#4273@0.7 0.406x0.4683+0.0091
+    kern 0.04 space-after-script
+
+== display: \prod_{k}
+hlist 1.417x0.923+1.0861 formula
+  vlist 1.417x0.923+1.0861 limits
+    @0,0 hlist 1.417x0.923+0.407 axis-centered
+    @0,0   ^0.004 glyph U+220F#1641@1 1.417x0.919+0.411 big-operator
+    @0.4933,-1.077 hlist 0.4305x0.5222+0.0091 subscript
+    @0.4933,-1.077   glyph U+1D458#4434@0.7 0.4305x0.5222+0.0091
+
+== display: \lim_{x \to 0}
+hlist 1.5603x0.706+0.6791 formula
+  vlist 1.5603x0.706+0.6791 limits
+    @0.0701,0 hlist 1.42x0.706+0 operator-name
+    @0.0701,0   glyph U+006C#267@1 0.283x0.706+0
+    @0.0701,0   glyph U+0069#263@1 0.285x0.673+0
+    @0.0701,0   glyph U+006D#268@1 0.852x0.485+0
+    @0,-0.67 hlist 1.5603x0.4683+0.0091 subscript
+    @0,-0.67   hlist 0.4515x0.3619+0.007 char
+    @0,-0.67     glyph U+1D465#4450@0.7 0.4445x0.3619+0.007
+    @0,-0.67     kern 0.007 italic-correction
+    @0,-0.67   glyph U+2192#6096@0.7 0.7028x0.3661+0
+    @0,-0.67   glyph U+0030#4273@0.7 0.406x0.4683+0.0091
+
+== display: \hat{x}
+hlist 0.559x0.674+0.01 formula
+  vlist 0.559x0.674+0.01 accent
+    @0,0 glyph U+1D465#3354@1 0.559x0.479+0.01
+    @0.575,0 glyph U+0302#732@1 0x0.674+0
+
+== display: \vec{v}
+hlist 0.504x0.843+0.009 formula
+  vlist 0.504x0.843+0.009 accent
+    @0,0 glyph U+1D463#3350@1 0.504x0.479+0.009
+    @0.55,0 glyph U+20D7#1277@1 0x0.843+0
+
+== display: \widehat{AB}
+hlist 1.304x0.937+0 formula
+  vlist 1.304x0.937+0 accent
+    @0,0 hlist 1.304x0.661+0 accentee
+    @0,0   glyph U+1D434#3300@1 0.681x0.661+0
+    @0,0   hlist 0.623x0.657+0 char
+    @0,0     glyph U+1D435#3301@1 0.593x0.657+0
+    @0,0     kern 0.03 italic-correction
+    @-0.0955,0.181 glyph U+0302#1397@1 1.495x0.756+0
+
+== display: \overline{z}
+hlist 0.503x0.778+0 formula
+  vlist 0.503x0.778+0 overline
+    @0,0 hlist 0.503x0.467+0 overlined
+    @0,0   hlist 0.503x0.467+0 char
+    @0,0     glyph U+1D467#3356@1 0.493x0.467+0
+    @0,0     kern 0.01 italic-correction
+    @0,0.642 rule 0.503x0.068+0 overbar
+
+== display: \underline{w}
+hlist 0.742x0.479+0.32 formula
+  vlist 0.742x0.479+0.32 underline
+    @0,0 hlist 0.742x0.479+0.009 underlined
+    @0,0   hlist 0.742x0.479+0.009 char
+    @0,0     glyph U+1D464#3352@1 0.727x0.479+0.009
+    @0,0     kern 0.015 italic-correction
+    @0,-0.252 rule 0.742x0.068+0 underbar
+
+== display: \overbrace{abc}
+hlist 1.5x1.127+0.012 formula
+  vlist 1.5x1.127+0.012 overbrace
+    @0.004,0 hlist 1.492x0.705+0.012 braced
+    @0.004,0   glyph U+1D44E#3326@1 0.555x0.479+0.012
+    @0.004,0   hlist 0.523x0.705+0.012 char
+    @0.004,0     glyph U+1D44F#3327@1 0.518x0.705+0.012
+    @0.004,0     kern 0.005 italic-correction
+    @0.004,0   glyph U+1D450#3328@1 0.414x0.479+0.012
+    @0,0.292 glyph U+23DE#2110@1 1.5x0.835+0
+
+== display: \underbrace{a+b}_{2}
+hlist 2.6x0.705+1.132 formula
+  vlist 2.6x0.705+1.132 limits
+    @0,0 vlist 2.6x0.705+0.462 underbrace
+    @0,0   @0.1788,0 hlist 2.2424x0.705+0.04 braced
+    @0,0   @0.1788,0   glyph U+1D44E#3326@1 0.555x0.479+0.012
+    @0,0   @0.1788,0   kern 0.2222 space:ord-bin
+    @0,0   @0.1788,0   glyph U+002B#1196@1 0.72x0.558+0.04
+    @0,0   @0.1788,0   kern 0.2222 space:bin-ord
+    @0,0   @0.1788,0   hlist 0.523x0.705+0.012 char
+    @0,0   @0.1788,0     glyph U+1D44F#3327@1 0.518x0.705+0.012
+    @0,0   @0.1788,0     kern 0.005 italic-correction
+    @0,0   @0,-0.162 glyph U+23DF#2122@1 2.6x0+0.3
+    @1.1166,-1.132 hlist 0.3668x0.4697+0 subscript
+    @1.1166,-1.132   glyph U+0032#4275@0.7 0.3668x0.4697+0
+
+== display: \mathbb{N}
+hlist 0.692x0.657+0 formula
+  glyph U+2115#1230@1 0.692x0.657+0
+
+== display: \mathcal{F}
+hlist 0.773x0.684+0.016 formula
+  hlist 0.773x0.684+0.016 char
+    glyph U+2131#1249@1 0.713x0.684+0.016
+    kern 0.06 italic-correction
+
+== display: \mathfrak{A}
+hlist 0.697x0.671+0.023 formula
+  glyph U+1D504#3509@1 0.697x0.671+0.023
+
+== display: \text{for all } x
+hlist 3.286x0.713+0.01 formula
+  hlist 2.717x0.713+0.01 text
+    glyph U+0066#260@1 0.307x0.713+0
+    glyph U+006F#270@1 0.514x0.485+0.01
+    glyph U+0072#273@1 0.38x0.488+0
+    kern 0.235 space
+    glyph U+0061#255@1 0.48x0.485+0.007
+    glyph U+006C#267@1 0.283x0.706+0
+    glyph U+006C#267@1 0.283x0.706+0
+    kern 0.235 space
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+
+== display: \operatorname{tr} A
+hlist 1.5427x0.661+0.01 formula
+  hlist 0.695x0.61+0.01 operator-name
+    glyph U+0074#275@1 0.315x0.61+0.01
+    glyph U+0072#273@1 0.38x0.488+0
+  kern 0.1667 space:op-ord
+  glyph U+1D434#3300@1 0.681x0.661+0
+
+== display: a + b - c
+hlist 3.8209x0.705+0.04 formula
+  glyph U+1D44E#3326@1 0.555x0.479+0.012
+  kern 0.2222 space:ord-bin
+  glyph U+002B#1196@1 0.72x0.558+0.04
+  kern 0.2222 space:bin-ord
+  hlist 0.523x0.705+0.012 char
+    glyph U+1D44F#3327@1 0.518x0.705+0.012
+    kern 0.005 italic-correction
+  kern 0.2222 space:ord-bin
+  glyph U+2212#1197@1 0.72x0.293+0
+  kern 0.2222 space:bin-ord
+  glyph U+1D450#3328@1 0.414x0.479+0.012
+
+== display: a = b
+hlist 2.3536x0.705+0.012 formula
+  glyph U+1D44E#3326@1 0.555x0.479+0.012
+  kern 0.2778 space:ord-rel
+  glyph U+003D#1202@1 0.72x0.395+0
+  kern 0.2778 space:rel-ord
+  hlist 0.523x0.705+0.012 char
+    glyph U+1D44F#3327@1 0.518x0.705+0.012
+    kern 0.005 italic-correction
+
+== display: a, b; c
+hlist 2.3153x0.705+0.132 formula
+  glyph U+1D44E#3326@1 0.555x0.479+0.012
+  glyph U+002C#1048@1 0.245x0.121+0.132
+  kern 0.1667 space:punct-ord
+  hlist 0.523x0.705+0.012 char
+    glyph U+1D44F#3327@1 0.518x0.705+0.012
+    kern 0.005 italic-correction
+  glyph U+003B#1049@1 0.245x0.478+0.132
+  kern 0.1667 space:punct-ord
+  glyph U+1D450#3328@1 0.414x0.479+0.012
+
+== display: -a
+hlist 1.275x0.479+0.012 formula
+  glyph U+2212#1197@1 0.72x0.293+0
+  glyph U+1D44E#3326@1 0.555x0.479+0.012
+
+== display: a \cdot b \times c
+hlist 3.3939x0.705+0.026 formula
+  glyph U+1D44E#3326@1 0.555x0.479+0.012
+  kern 0.2222 space:ord-bin
+  glyph U+22C5#1938@1 0.293x0.32+0
+  kern 0.2222 space:bin-ord
+  hlist 0.523x0.705+0.012 char
+    glyph U+1D44F#3327@1 0.518x0.705+0.012
+    kern 0.005 italic-correction
+  kern 0.2222 space:ord-bin
+  glyph U+00D7#1200@1 0.72x0.541+0.026
+  kern 0.2222 space:bin-ord
+  glyph U+1D450#3328@1 0.414x0.479+0.012
+
+== display: f(x)
+hlist 1.88x0.736+0.225 formula
+  hlist 0.597x0.711+0.225 char
+    glyph U+1D453#3331@1 0.577x0.711+0.225
+    kern 0.02 italic-correction
+  glyph U+0028#1064@1 0.357x0.736+0.196
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+  glyph U+0029#1065@1 0.357x0.736+0.196
+
+== display: x'
+hlist 0.8582x0.7289+0.01 formula
+  hlist 0.8582x0.7289+0.01 scripts
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+    ^0.36 hlist 0.2492x0.3689+0 superscript
+    ^0.36   glyph U+2032#4515@0.7 0.2492x0.3689+0
+    kern 0.04 space-after-script
+
+== display: x''
+hlist 1.0255x0.7289+0.01 formula
+  hlist 1.0255x0.7289+0.01 scripts
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+    ^0.36 hlist 0.4165x0.3689+0 superscript
+    ^0.36   glyph U+2033#4516@0.7 0.4165x0.3689+0
+    kern 0.04 space-after-script
+
+== display: \alpha^\beta_\gamma
+hlist 1.0863x1.0751+0.2943 formula
+  hlist 1.0863x1.0751+0.2943 scripts
+    glyph U+1D6FC#4015@1 0.585x0.479+0.014
+    kern 0 script-kern
+    vlist 0.4613x1.0751+0.2943 scripts
+      @0,0.541 hlist 0.4613x0.5341+0.161 superscript
+      @0,0.541   hlist 0.4613x0.5341+0.161 char
+      @0,0.541     glyph U+1D6FD#4481@0.7 0.4403x0.5341+0.161
+      @0,0.541     kern 0.021 italic-correction
+      @0,-0.1347 hlist 0.399x0.3647+0.1596 subscript
+      @0,-0.1347   glyph U+1D6FE#4482@0.7 0.399x0.3647+0.1596
+    kern 0.04 space-after-script
+
+== display: e^{-x^2/2}
+hlist 2.4357x0.9811+0.012 formula
+  hlist 2.4357x0.9811+0.012 scripts
+    glyph U+1D452#3330@1 0.424x0.479+0.012
+    kern 0 italic-correction
+    ^0.36 hlist 1.9717x0.6211+0.0553 superscript
+    ^0.36   glyph U+2212#4284@0.7 0.5404x0.2135+0
+    ^0.36   hlist 0.7677x0.6211+0.007 scripts
+    ^0.36     glyph U+1D465#4450@0.7 0.4445x0.3619+0.007
+    ^0.36     kern 0.007 italic-correction
+    ^0.36     ^0.252 hlist 0.2882x0.3691+0 superscript
+    ^0.36     ^0.252   glyph U+0032#4275@0.55 0.2882x0.3691+0
+    ^0.36     kern 0.028 space-after-script
+    ^0.36   glyph U+002F#6081@0.7 0.2968x0.5495+0.0553
+    ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.04 space-after-script
+
+== text: x
+hlist 0.569x0.479+0.01 formula
+  hlist 0.569x0.479+0.01 char
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+
+== text: x^2
+hlist 0.9758x0.8297+0.01 formula
+  hlist 0.9758x0.8297+0.01 scripts
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0.01 italic-correction
+    ^0.36 hlist 0.3668x0.4697+0 superscript
+    ^0.36   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.04 space-after-script
+
+== text: x_2
+hlist 0.9658x0.479+0.21 formula
+  hlist 0.9658x0.479+0.21 scripts
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0 script-kern
+    ^-0.21 hlist 0.3668x0.4697+0 subscript
+    ^-0.21   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.04 space-after-script
+
+== text: x_i^2
+hlist 0.9758x0.8497+0.2796 formula
+  hlist 0.9758x0.8497+0.2796 scripts
+    glyph U+1D465#3354@1 0.559x0.479+0.01
+    kern 0 script-kern
+    vlist 0.3768x0.8497+0.2796 scripts
+      @0.01,0.38 hlist 0.3668x0.4697+0 superscript
+      @0.01,0.38   glyph U+0032#4275@0.7 0.3668x0.4697+0
+      @0,-0.2733 hlist 0.2422x0.5033+0.0063 subscript
+      @0,-0.2733   hlist 0.2422x0.5033+0.0063 char
+      @0,-0.2733     glyph U+1D456#4430@0.7 0.2282x0.5033+0.0063
+      @0,-0.2733     kern 0.014 italic-correction
+    kern 0.04 space-after-script
+
+== text: \frac{1}{2}
+hlist 0.6068x1.0519+0.585 formula
+  hlist 0.6068x1.0519+0.585 frac
+    kern 0.12 nulldelimiter
+    vlist 0.3668x1.0519+0.585 fraction
+      @0,0.258 rule 0.3668x0.034+0.034 fraction-rule
+      @0.0053,0.585 hlist 0.3563x0.4669+0 numerator
+      @0.0053,0.585   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      @0,-0.585 hlist 0.3668x0.4697+0 denominator
+      @0,-0.585   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.12 nulldelimiter
+
+== text: \tfrac{1}{2}
+hlist 0.6068x1.0519+0.585 formula
+  hlist 0.6068x1.0519+0.585 frac
+    kern 0.12 nulldelimiter
+    vlist 0.3668x1.0519+0.585 fraction
+      @0,0.258 rule 0.3668x0.034+0.034 fraction-rule
+      @0.0053,0.585 hlist 0.3563x0.4669+0 numerator
+      @0.0053,0.585   glyph U+0031#4274@0.7 0.3563x0.4669+0
+      @0,-0.585 hlist 0.3668x0.4697+0 denominator
+      @0,-0.585   glyph U+0032#4275@0.7 0.3668x0.4697+0
+    kern 0.12 nulldelimiter
+
+== text: \dfrac{a}{b}
+hlist 0.795x1.119+0.652 formula
+  hlist 0.795x1.119+0.652 frac
+    kern 0.12 nulldelimiter
+    vlist 0.555x1.119+0.652 fraction
+      @0,0.258 rule 0.555x0.034+0.034 fraction-rule
+      @0,0.64 hlist 0.555x0.479+0.012 numerator
+      @0,0.64   glyph U+1D44E#3326@1 0.555x0.479+0.012
+      @0.016,-0.64 hlist 0.523x0.705+0.012 denominator
+      @0.016,-0.64   hlist 0.523x0.705+0.012 char
+      @0.016,-0.64     glyph U+1D44F#3327@1 0.518x0.705+0.012
+      @0.016,-0.64     kern 0.005 italic-correction
+    kern 0.12 nulldelimiter
+
+== text: a \over b
+hlist 0.6663x0.9469+0.5941 formula
+  hlist 0.6663x0.9469+0.5941 frac
+    kern 0.12 nulldelimiter
+    vlist 0.4263x0.9469+0.5941 fraction
+      @0,0.258 rule 0.4263x0.034+0.034 fraction-rule
+      @0,0.585 hlist 0.4263x0.3619+0.0098 numerator
+      @0,0.585   glyph U+1D44E#4421@0.7 0.4263x0.3619+0.0098
+      @0.006,-0.585 hlist 0.4144x0.5222+0.0091 denominator
+      @0.006,-0.585   glyph U+1D44F#4422@0.7 0.4144x0.5222+0.0091
+    kern 0.12 nulldelimiter
+
+== text: {n \choose k}
+hlist 1.2198x0.851+0.3941 formula
+  hlist 1.2198x0.851+0.3941 group
+    hlist 1.2198x0.851+0.3941 stack
+      hlist 0.381x0.851+0.335 axis-centered
+        ^-0.012 glyph U+0028#1301@1 0.381x0.863+0.323
+      vlist 0.4578x0.8319+0.3941 fraction
+        @0,0.47 hlist 0.4578x0.3619+0.007 numerator
+        @0,0.47   glyph U+1D45B#4437@0.7 0.4578x0.3619+0.007
+        @0.0136,-0.385 hlist 0.4305x0.5222+0.0091 denominator
+        @0.0136,-0.385   glyph U+1D458#4434@0.7 0.4305x0.5222+0.0091
+      hlist 0.381x0.851+0.335 axis-centered
+        ^-0.012 glyph U+0029#1313@1 0.381x0.863+0.323
+
+== text: \sqrt{2}
+hlist 1.289x1.07+0.195 formula
+  hlist 1.289x1.07+0.195 radical
+    ^0.07 glyph U+221A#1657@1 0.794x0.922+0.265
+    vlist 0.495x1.07+0 radical-body
+      @0,0 hlist 0.495x0.644+0 radicand
+      @0,0   glyph U+0032#1139@1 0.495x0.644+0
+      @0,0.924 rule 0.495x0.068+0 radical-rule
+      @0,1.07 kern 0

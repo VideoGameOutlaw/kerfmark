@@ -1,0 +1,42 @@
+:root { --ink: #1d1b16; --paper: #f7f4ec; --line: #d8d1bf; --accent: #8a3b12; --muted: #6b6457; }
+* { box-sizing: border-box; }
+html, body { margin: 0; overflow-x: hidden; }
+body { font: 15px/1.45 Verdana, Geneva, sans-serif; color: var(--ink); background: var(--paper); }
+header, main, footer { max-width: 1100px; margin: 0 auto; padding: 0 14px; }
+header { padding-top: 18px; }
+h1 { margin: 0; font-size: 26px; letter-spacing: 0.02em; }
+h2 { margin: 0 0 8px; font-size: 17px; }
+header p { margin: 4px 0 10px; color: var(--muted); }
+.panel { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 12px; margin: 12px 0; min-width: 0; }
+label { display: block; font-size: 13px; color: var(--muted); }
+textarea { width: 100%; min-width: 0; margin: 4px 0 0; font: 14px/1.4 Menlo, Consolas, monospace; padding: 8px; border: 1px solid var(--line); border-radius: 4px; resize: vertical; }
+.row { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; margin: 8px 0; }
+.check { display: inline-flex; gap: 6px; align-items: center; color: var(--ink); }
+.check input { margin: 0; }
+#timing { color: var(--muted); font-size: 13px; }
+.out { overflow-x: auto; overflow-y: hidden; padding: 10px 4px; min-height: 60px; border-top: 1px dashed var(--line); border-bottom: 1px dashed var(--line); }
+.out svg { display: block; margin: 0 auto; max-width: none; }
+/* A styled scrollbar is always drawn (no overlay scrollbar that hides until
+   scrolled), so a formula wider than its area visibly continues. */
+.out::-webkit-scrollbar { height: 10px; }
+.out::-webkit-scrollbar-track { background: var(--paper); }
+.out::-webkit-scrollbar-thumb { background: var(--line); border-radius: 5px; }
+.out.scrolls { box-shadow: inset -12px 0 10px -10px rgba(0, 0, 0, 0.25); }
+.errors { list-style: none; padding: 0; margin: 6px 0; color: #b71c1c; font-size: 13px; overflow-wrap: anywhere; }
+.errors code { background: #fdecea; padding: 0 3px; }
+.muted { color: var(--muted); font-size: 13px; margin: 6px 0; overflow-wrap: anywhere; }
+.mathml { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; background: var(--paper); padding: 8px; max-height: 200px; overflow-y: auto; }
+.insp { position: relative; }
+.insp svg .hl { fill: none; stroke-width: 2px; vector-effect: non-scaling-stroke; }
+.key { display: inline-block; padding: 0 6px; border: 2px solid; border-radius: 3px; font-size: 12px; }
+.k-h { border-color: #1565c0; } .k-v { border-color: #2e7d32; } .k-k { border-color: #c2185b; }
+.crumb { font-size: 13px; min-height: 1.5em; overflow-wrap: anywhere; margin: 6px 0; }
+.tree { font: 12px/1.5 Menlo, Consolas, monospace; max-height: 260px; overflow: auto; margin: 0; padding: 0 0 0 4px; list-style: none; }
+.tree li { white-space: pre; cursor: default; }
+.tree li:hover, .tree li.on { background: #fff3d6; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 8px; }
+.card { border: 1px solid var(--line); border-radius: 4px; background: #fff; padding: 8px 6px 4px; overflow: hidden; cursor: pointer; text-align: left; font: inherit; color: inherit; min-width: 0; }
+.card:hover, .card:focus-visible { border-color: var(--accent); outline: none; }
+.card svg { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+.card span { display: block; font-size: 12px; color: var(--muted); margin-top: 4px; }
+footer { color: var(--muted); font-size: 12px; padding-bottom: 24px; }
